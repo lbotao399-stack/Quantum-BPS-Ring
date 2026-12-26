@@ -8,7 +8,7 @@ Let $\mathfrak h$ be the Cartan of the gauge algebra and $W$ its Weyl group. Let
 $$
  \mathcal R:H\longrightarrow \mathcal A[[\hbar]] .
 $$
-All assertions on power series are at fixed charges. Use ordinary multiplication of first jets. It descends by the equations, and equals the ordered marked product here. Indeed [the positive product forests](../../centralizer_20261222/CHAIN.md#marked-multiplication) have only $2n$ edges at order $n>0$. They cannot use the $3n$ scalar slots needed from the insertions, since each first jet supplies at most one and each edge touches at most one input letter at an insertion unless it directly joins the two insertions. In the forest rule each tree has an interaction vertex and the unmarked physical edges run through those vertices. Equivalently the two insertions are already joined by the auxiliary mark and the graph has no parallel edge.
+All assertions on power series are at fixed charges. Use ordinary multiplication of first jets. It descends by the equations, and equals the ordered marked product here. In the [product forest theorem](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dce551d92bb68944579064e256fbc07a797deca6/main.tex#L3690-L3731) the auxiliary edge joins the two insertions, so a parallel physical edge is zero. At order $n>0$ the $2n$ physical edges can meet at most $2n$ input letters, insufficient for $3n$ scalar slots on first jets. Equivalently the theorem's antifield formula subtracts at least $n$ from the number of $b,\beta$ fields in the inputs. That number starts at zero.
 
 | Gauge group | Classical diagonal restriction | Regular kernel of $\mathcal R$ |
 |---|---|---|
