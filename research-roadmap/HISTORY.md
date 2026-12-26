@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Flavoured Schur indices of dual line pairs
+
+The [line comparison](../algorithms/duality_20261225/schur/README.md) uses a cyclic integral on the spherical double affine Hecke algebra. A [uniform lower bound](../algorithms/duality_20261225/schur/UNIQUE.md) forces its normalized duality. This gives the defining and spinor tests in all ranks, including the independent [42 direct comparisons](../algorithms/duality_20261225/schur/lines.txt) over types A–E. The bulk equality for the signed pair is an input from [Huang, Ren and Wang](https://arxiv.org/abs/2611.34487). Score unchanged.
+
 ## 2026-12-26 — The two-graviton threshold at level 64
 
 [Residue ranks and odd translation](../algorithms/duality_20261225/diagonal/EARLIER.md) give $97\to63\to63$, $113\to79\to78$ and $121\to87\to86$ in the specified signs at 62, 64 and 66. The indicated excited block coefficient is excluded on the first kernel through 62. At 68 independent scalar polarization raises the bound before translations to 270. The construction at excitation $m\ge2$ starts at $42+20m$. [Exact matrices](../algorithms/duality_20261225/diagonal/earlier.txt). Score unchanged.
