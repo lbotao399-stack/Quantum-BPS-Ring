@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Three independent Macdonald weights and the full index
+
+For every signed rank the [deformed Schur identity](../algorithms/duality_20261225/macdonald/README.md) follows partition by partition from [zeros at virtual rank](../algorithms/duality_20261225/macdonald/ZEROS.md). [Finite Laurent integrals](../algorithms/duality_20261225/macdonald/checks.txt) test 160 paired moments and 378 unpaired symplectic zeros. The [single-sum expansions](../algorithms/duality_20261225/giant/README.md) relate the full index to the orientifold determinant sector. The [physical rank polynomials](../algorithms/duality_20261225/giant/BALANCE.md) agree for every charge through level 56 and on unbounded scalar rays. The [replay](../algorithms/duality_20261225/giant/checks.txt) includes 2,084 scalar moments and 1,668 wrapping coefficients. These signed results do not count lifts. Score unchanged.
+
 ## 2026-12-26 — Flavoured Schur indices of dual line pairs
 
 The [line comparison](../algorithms/duality_20261225/schur/README.md) uses a cyclic integral on the spherical double affine Hecke algebra. A [uniform lower bound](../algorithms/duality_20261225/schur/UNIQUE.md) forces its normalized duality. This gives the defining and spinor tests in all ranks, including the independent [42 direct comparisons](../algorithms/duality_20261225/schur/lines.txt) over types A–E. The bulk equality for the signed pair is an input from [Huang, Ren and Wang](https://arxiv.org/abs/2611.34487). Score unchanged.

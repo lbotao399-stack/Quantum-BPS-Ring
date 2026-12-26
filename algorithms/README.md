@@ -12,6 +12,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Flavour-refined Macdonald duality](duality_20261225/macdonald/README.md) · [Virtual rank zeros](duality_20261225/macdonald/ZEROS.md) · [Direct integrals](duality_20261225/macdonald/CHECKS.md) | 2026-12-26 |
+| [Orientifold giant gravitons](duality_20261225/giant/README.md) · [All ranks through level 56](duality_20261225/giant/BALANCE.md) · [Independent tests](duality_20261225/giant/CHECKS.md) | 2026-12-26 |
 | [All-rank Schur line indices](duality_20261225/schur/README.md) · [Contour proof](duality_20261225/schur/TRACE.md) · [Trace uniqueness](duality_20261225/schur/UNIQUE.md) · [Direct coefficients](duality_20261225/schur/CHECKS.md) | 2026-12-26 |
 | [Minuscule lines and all pole instantons](duality_20261225/defect/README.md) · [Unitary screening](duality_20261225/defect/FIXED.md) · [Three-colour residue](duality_20261225/defect/CUBIC.md) · [All minuscule cubes](duality_20261225/defect/LIMIT.md) · [Checks](duality_20261225/defect/CHECKS.md) | 2026-12-26 |
 | [$SU(3)$ from level 64](duality_20261225/diagonal/README.md) · [First two-graviton signal](duality_20261225/diagonal/EARLIER.md) · [Classical redefinition](duality_20261225/diagonal/REGULAR.md) · [Least scalar power](duality_20261225/diagonal/RESIDUE.md) · [Both signs at 68 and 70](duality_20261225/diagonal/ORDINARY.md) · [Discriminant exponent](duality_20261225/diagonal/FIFTEEN.md) · [First quantum Cartan value](duality_20261225/diagonal/THRESHOLD.md) · [First rank](duality_20261225/diagonal/DESCENT.md) · [Replay](duality_20261225/diagonal/checks.txt) | 2026-12-26 |
