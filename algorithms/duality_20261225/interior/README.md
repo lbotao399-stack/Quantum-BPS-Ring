@@ -1,13 +1,13 @@
 # From a weak ray to generic inverse couplings
 
-[Question](../INTERIOR_TEST.md) · [Independent gauge integral](INDEX.md) · [Rank three](../RANK3.md) · [Rank four](../level34/WEAK.md) · [Growing range](../window/WEAK.md) · [Unitary groups](../../quantum_fortuity_20261224/CUSP.md)
+[Question](../INTERIOR_TEST.md) · [One ray and isolated jumps](CHIRAL.md) · [Exponential rates](CUSP.md) · [Leading powers](POWERS.md) · [Independent gauge integral](INDEX.md) · [Rank three](../RANK3.md) · [Rank four](../level34/WEAK.md) · [Growing range](../window/WEAK.md) · [Unitary groups](../../quantum_fortuity_20261224/CUSP.md)
 
 Consider local operators in undeformed four-dimensional $\mathcal N=4$ Yang–Mills. Use the coupling of [Kibe, van Leuven and Mathieson, (2.41)–(2.42)](https://arxiv.org/abs/2612.11948),
 $$
  \tau=\frac{\theta}{2\pi}+\frac{4\pi\mathrm i}{g_{\rm YM}^2},
  \qquad \operatorname{Im}\tau>0,\qquad \mathrm i^2=-1 .
 $$
-Here $\theta$ is the theta angle and $g_{\rm YM}$ the Yang–Mills coupling. The comparison below is conditional. It uses local analytic matrices in the interior. It needs no continuation of a specified normalized eigenvector, no power series at the cusp and no duality assumption.
+Here $\theta$ is the theta angle and $g_{\rm YM}$ the Yang–Mills coupling. The comparison below is conditional. It uses local analytic matrices in the interior. The [chiral version](CHIRAL.md) instead uses smooth frames with a Ward equation and reduces the exceptional locus to isolated points. It needs no continuation of a specified normalized eigenvector, no power series at the cusp and no duality assumption.
 
 For each conserved charge in the following ranges the two physical state dimensions agree at generic inverse couplings. So do the dimensions spanned by the protected trace multiplets and their products. At **every** interior point both the state dimension and the dimension outside that span are bounded **below**, charge by charge, by their weak values. At a point with the minimum state dimension the product rank is bounded **above** by its weak value. The table sums the bounds with all component multiplicities, the unit and descendants. Here $E$ is radial energy, $J_L,J_R$ are spin weights and $j=2(E+J_L)$.
 

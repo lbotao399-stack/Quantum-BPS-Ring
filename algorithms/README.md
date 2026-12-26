@@ -12,6 +12,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [The terminal BPS algebra](duality_20261225/terminal/README.md) · [All orthogonal orders bounded at fixed rank](duality_20261225/terminal/SHEARS.md) · [Pfaffian generators](duality_20261225/terminal/PFAFFIAN.md) · [Seven finite checks](duality_20261225/terminal/CHECKS.md) | 2026-12-26 |
+| [Physical perturbative charge](duality_20261225/connection/README.md) · [Products](duality_20261225/connection/PRODUCTS.md) · [All cubic forests](duality_20261225/connection/BINARY.md) · [State and product orders](duality_20261225/connection/RANKS.md) · [Isolated points](duality_20261225/interior/CHIRAL.md) · [Exponential rates and coupling powers](duality_20261225/interior/POWERS.md) · [Checks](duality_20261225/connection/CHECKS.md) | 2026-12-26 |
 | [Full index at fixed scalar and derivative weights](duality_20261225/elliptic/README.md) · [One adjoint insertion](duality_20261225/elliptic/PIERI.md) · [Rank derivative](duality_20261225/elliptic/WRAPPING.md) · [Ward equations](duality_20261225/elliptic/WARD.md) · [Polynomial and direct checks](duality_20261225/elliptic/CHECKS.md) | 2026-12-26 |
 | [Flavour-refined Macdonald duality](duality_20261225/macdonald/README.md) · [Virtual rank zeros](duality_20261225/macdonald/ZEROS.md) · [Direct integrals](duality_20261225/macdonald/CHECKS.md) | 2026-12-26 |
 | [Orientifold giant gravitons](duality_20261225/giant/README.md) · [All ranks through level 56](duality_20261225/giant/BALANCE.md) · [Independent tests](duality_20261225/giant/CHECKS.md) | 2026-12-26 |

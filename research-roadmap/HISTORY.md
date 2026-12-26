@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Terminal cohomology, chiral variation and instantons
+
+The [terminal algebra](../algorithms/duality_20261225/terminal/README.md) agrees after state torsion for all signed ranks and charges, with [independent Pfaffian generators](../algorithms/duality_20261225/terminal/PFAFFIAN.md) for the even orthogonal theories. The [chiral frame](../algorithms/duality_20261225/connection/README.md) compares the entire perturbative charge and [product](../algorithms/duality_20261225/connection/PRODUCTS.md) under the stated physical inputs. [The rank profile](../algorithms/duality_20261225/connection/RANKS.md) keeps the saturated incoming boundaries. [The periodic end](../algorithms/duality_20261225/interior/POWERS.md) quantizes the possible leading orders of a new gap. [Clean archived tests](../algorithms/duality_20261225/connection/CHECKS.md) include ten signed matrix factorizations, 870 forests and 37,543 exact polynomial minors. Score unchanged.
+
 ## 2026-12-26 — One adjoint insertion at all ranks
 
 The [Pieri calculation](../algorithms/duality_20261225/elliptic/PIERI.md) reduces the linear term at arbitrary scalar degree to two identities with one or two odd columns. The [first wrapping](../algorithms/duality_20261225/elliptic/WRAPPING.md) computes the rank derivative independently of the Ward equations. [Polynomial checks](../algorithms/duality_20261225/elliptic/COLUMNS.md) prove equality through $u^{10}v$ at independent $q,t$. Score unchanged.
