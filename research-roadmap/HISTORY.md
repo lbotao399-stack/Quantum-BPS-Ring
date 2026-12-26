@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — The two-graviton threshold at level 64
+
+[Residue ranks and odd translation](../algorithms/duality_20261225/diagonal/EARLIER.md) give $97\to63\to63$, $113\to79\to78$ and $121\to87\to86$ in the specified signs at 62, 64 and 66. The indicated excited block coefficient is excluded on the first kernel through 62. At 68 independent scalar polarization raises the bound before translations to 270. The construction at excitation $m\ge2$ starts at $42+20m$. [Exact matrices](../algorithms/duality_20261225/diagonal/earlier.txt). Score unchanged.
+
 ## 2026-12-26 — Exact scalar power for the three-colour tower
 
 The [companion-matrix residue](../algorithms/duality_20261225/diagonal/RESIDUE.md) fixes the classical threshold admixture for all excitations and graviton powers. At level 68 the coefficient is $-11/729$. The pure restriction needs one more central scalar. [Graph ranks, insertion and residue checks](../algorithms/duality_20261225/diagonal/residues.txt). Score unchanged.

@@ -1,15 +1,19 @@
-# Two-loop lifts at levels 68 and 70 in three colours
+# Two-loop lifts from level 64 in three colours
 
-[Formal setting](../README.md) · [Level 68](SHORT.md) · [Regular scalar slice](REGULAR.md) · [Both signs](ORDINARY.md) · [Scalar origin](ORIGIN.md) · [Least scalar power](RESIDUE.md) · [The fifteen-plet](FIFTEEN.md) · [Cartan test](THRESHOLD.md) · [Replay](#replay)
+[Formal setting](../README.md) · [Levels 62 to 66](EARLIER.md) · [Level 68](SHORT.md) · [Regular scalar slice](REGULAR.md) · [Both signs](ORDINARY.md) · [Scalar origin](ORIGIN.md) · [Least scalar power](RESIDUE.md) · [The fifteen-plet](FIFTEEN.md) · [Cartan test](THRESHOLD.md) · [Replay](#replay)
 
 In the [ordered relative complex](../../su3_window_20261221/RANKS.md#formal-differentials) of four-dimensional $\mathcal N=4$ $SU(3)$ Yang–Mills the following second differentials have rank one. The three flavour counts are followed by the two dotted orders, the subscript counts letters and $C$ acts by minus transpose. The level is $j=2(E+J_L)$ in [physical charges](../../../guide/duality.md).
 
-| $j$ | $C$ | Undotted source | Second target | Source dimensions across both signs |
+| $j$ | $C$ | Undotted source | Second target | Source dimensions, both signs unless marked |
 |---:|:---:|:---:|:---:|:---:|
+| [64](EARLIER.md) | $+$ | $(16,8,8;0,0)_{19}$ | $(14,6,6;2,2)_{18}$ | $113\to79\to78$ in $+$ |
+| [66](EARLIER.md) | $-$ | $(17,8,8;0,0)_{20}$ | $(15,6,6;2,2)_{19}$ | $121\to87\to86$ in $-$ |
 | [68](SHORT.md) | $+$ | $(18,8,8;0,0)_{21}$ | $(16,6,6;2,2)_{20}$ | $716\to682\to681$ |
 | [70](DESCENT.md) | $-$ | $(19,8,8;0,0)_{22}$ | $(17,6,6;2,2)_{21}$ | $844\to810\to809$ |
 
-At 68 the [scalar-origin calculation](ORIGIN.md) gives $124$ classical inputs in the positive sign. Of these, 34 pair at first order and one at second order. The [level-38 fifteen-plet](FIFTEEN.md) supplies the last of 89 polynomial threshold survivors. The crucial homogeneous correction [extends from the diagonal](REGULAR.md) but lies outside translated quadratic products. At 70 the negative-sign dimensions are $125\to91\to90$. All [90 threshold products](PRODUCTS.md) survive to every order. The [ordinary signs](ORDINARY.md) give 592 and 719 additional survivors respectively. With the [earlier tail calculation](../../quantum_fortuity_20261224/PAIR.md) this gives rank one at the specified pair at every even level starting at 68.
+The first two rows require [several threshold additions](EARLIER.md#three-adjacent-sources-and-the-exclusion-at-60). At 62 the corresponding negative-sign count is $97\to63\to63$. No lower first-closed input in this family has the specified excited block coefficient. At 64 an [odd translation](EARLIER.md#translating-the-first-obstruction) puts the possible first obstruction in a cochain degree where polynomial comparison is injective.
+
+At 68 the [scalar-origin calculation](ORIGIN.md) gives $124$ classical inputs in the positive sign. Of these, 34 pair at first order and one at second order. The [level-38 fifteen-plet](FIFTEEN.md) supplies the last of 89 polynomial threshold survivors. The crucial homogeneous correction [extends from the diagonal](REGULAR.md) but lies outside translated quadratic products. At 70 the negative-sign dimensions are $125\to91\to90$. All [90 threshold products](PRODUCTS.md) survive to every order. The [ordinary signs](ORDINARY.md) give 592 and 719 additional survivors respectively. With the [earlier tail calculation](../../quantum_fortuity_20261224/PAIR.md) this gives rank one at the specified pair in the indicated sign at every even level starting at 64.
 
 ## Pure block restriction at 70
 
@@ -38,12 +42,14 @@ The [shorter extension](SHORT.md) with a threshold adjustment gives $48+20m$. Th
 
 ## Polarization
 
-Use the [adjusted source](SHORT.md#flavour-components) at $\kappa=2b-8$, the pure source above at $\kappa+1$ and the [independent spectator argument](../../collision_multiplets_20261224/FLAVOUR.md#independent-spectator-flavours) thereafter. At $k=\kappa,\kappa+1$ the common flavour orbit gives $\binom{k+4}{2}$ images. At $k\ge\kappa+2$ independent central polarizations give $6\binom{k+2}{2}$.
+The [earlier adjusted sources](EARLIER.md#every-positive-excitation) start at 64 for the first excitation and $42+20m$ at $m\ge2$. Polarizing the two gravitons together with the scalar spectators gives the following [independent images](EARLIER.md#flavour-counts) before odd translations.
 
-| $m=1$ | $k$ | Independent second images before translations |
+| $m=1$ | $k$ | Independent second images |
 |---:|---:|---:|
-| 68 | 8 | 66 |
-| 70 | 9 | 78 |
+| 64 | 6 | 45 |
+| 66 | 7 | 55 |
+| 68 | 8 | 270 |
+| 70 | 9 | 330 |
 | 72 | 10 | 396 |
 | 74 | 11 | 468 |
 | 76 | 12 | 546 |
@@ -59,6 +65,11 @@ python3 -Bu check.py
 python3 -Bu cone.py
 set -eo pipefail
 python3 -Bu regular.py | diff -u regular.txt -
+for name in comparison earlier
+do
+    echo "$name.py"
+    python3 -Bu "$name.py"
+done | diff -u earlier.txt -
 for name in insertion graphs residue
 do
     echo "$name.py"

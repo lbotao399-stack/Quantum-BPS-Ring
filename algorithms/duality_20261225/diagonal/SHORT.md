@@ -1,6 +1,6 @@
 # Rank one at level 68
 
-[Both signs](ORDINARY.md) · [Classical extension](ORIGIN.md) · [First-order comparison](DESCENT.md) · [Regular scalar slice](REGULAR.md) · [Calculation](regular.py)
+[Earlier inputs and stronger polarization bounds](EARLIER.md) · [Both signs](ORDINARY.md) · [Classical extension](ORIGIN.md) · [First-order comparison](DESCENT.md) · [Regular scalar slice](REGULAR.md) · [Calculation](regular.py)
 
 In the ordered relative complex of $\mathcal N=4$ $SU(3)$ the second differential has rank one from
 $$

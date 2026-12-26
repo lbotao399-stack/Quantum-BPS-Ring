@@ -113,9 +113,13 @@ def pols(high):
     return out
 
 
-def table(high):
+def table(high, seeds=()):
     ops = [op for n in range(1, 4) for op in combinations_with_replacement(BITS, n)]
     E = pols(high)
+    for column in seeds:
+        key = weight(next(iter(column)))
+        assert all(weight(v) == key for v in column)
+        E[key].append(column)
 
     @cache
     def span(k):
