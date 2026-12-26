@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Finite-coupling products
+
+The [contour argument](../algorithms/duality_20261225/contour/README.md) fixes the [physical relations](../algorithms/duality_20261225/contour/RELATIONS.md) under the weak-rank and short Ward assumptions, with one additional block condition at four. Under the partial-vacuum and chiral hypotheses the [full rank-three product](../algorithms/duality_20261225/contour/MIXED.md) agrees at generic inverse couplings through 30. The [remaining ratio at four](../algorithms/duality_20261225/contour/FOURIER.md) has a common weak limit and a conditional Fourier expansion. [Replays](../algorithms/duality_20261225/contour/CHECKS.md) include both fields, all 6,762 rational two-plane checks and the constant restriction. Score unchanged.
+
 ## 2026-12-26 — Terminal cohomology, chiral variation and instantons
 
 The [terminal algebra](../algorithms/duality_20261225/terminal/README.md) agrees after state torsion for all signed ranks and charges, with [independent Pfaffian generators](../algorithms/duality_20261225/terminal/PFAFFIAN.md) for the even orthogonal theories. The [chiral frame](../algorithms/duality_20261225/connection/README.md) compares the entire perturbative charge and [product](../algorithms/duality_20261225/connection/PRODUCTS.md) under the stated physical inputs. [The rank profile](../algorithms/duality_20261225/connection/RANKS.md) keeps the saturated incoming boundaries. [The periodic end](../algorithms/duality_20261225/interior/POWERS.md) quantizes the possible leading orders of a new gap. [Clean archived tests](../algorithms/duality_20261225/connection/CHECKS.md) include ten signed matrix factorizations, 870 forests and 37,543 exact polynomial minors. Score unchanged.

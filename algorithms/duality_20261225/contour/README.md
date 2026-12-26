@@ -1,5 +1,7 @@
 # Descent contours on short trace multiplets at finite coupling
 
+[Physical products](MIXED.md) · [Marked kernels](RELATIONS.md) · [Primitives](PRIMITIVE.md) · [Two planes](CASCADE.md) · [Fourier test](FOURIER.md) · [Reproduction](CHECKS.md)
+
 [Question](../CONTOUR_TEST.md) · [Physical assumptions for the weak ranks](../level34/WEAK.md) · [Quartic plane coordinates](../../so9_sp4_marked_20261221/CURRENT.md)
 
 In undeformed four-dimensional $\mathcal N=4$ super Yang–Mills use $Q=Q^4_-$. Mark the polarized defining scalar traces, their short descendants and all their products. A **recipe** specifies the traces, the supersymmetry operations and the cohomological products before evaluation. Fix the scalar traces by their values in Coulomb vacua. Include redundant trace degrees if desired.
