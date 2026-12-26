@@ -13,7 +13,7 @@ import build as rational  # noqa: E402
 from basis import load, write, cat, ker, piv, find, take, factor, Q  # noqa: E402
 
 
-def construct():
+def construct(instrument=None):
     rational.base()
     base = Path.cwd()
     Path("chart").mkdir()
@@ -66,6 +66,8 @@ def construct():
     )
     shutil.copyfile(HERE / "paths.txt", "FECB.in")
     Path("FCCB.in").write_text("")
+    if instrument is not None:
+        instrument()
     rational.compile("planes")
     for key in ("source", "pick", "r7", "r4"):
         Path(key).mkdir()
