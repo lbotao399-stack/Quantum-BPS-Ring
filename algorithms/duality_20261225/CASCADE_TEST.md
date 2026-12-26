@@ -1,0 +1,11 @@
+# Rank descent of the mixed lines
+
+[Contour test](CONTOUR_TEST.md) · [Physical matching](contour/VACUUM.md) · [Three](../so7_sp3_mixed_20261223/README.md) · [Four](mixed/RIGID.md)
+
+Keep the first unmarked primitive at each of ranks three and four, with zero diagonal restriction. Use $L$ for the defining quadratic scalar. At rank three the two channels of the primitive times $L$ land in the zero-diagonal spaces at $EDCB_{12}, FCCB_{12}$. At rank four the last channel lands in the zero-diagonal space at $FECB_{14}$. Each ambient multiplicity is two. Determine to what extent **consistency under restriction alone** fixes all these columns, up to rescaling each primitive. First use constant, quadratic, quartic and higher coefficients when one plane is separated. Allow the removed plane to have free dotted letters, including both odd scalar superpartners. Then compare successive restrictions, allowing all lower zero-diagonal components and the exchange of two free planes. Use the signed rank-two $DCC_8$ space without introducing any new isolated rank-one scans.
+
+Specific tests follow.
+
+1. The joint one-quadratic deletion on $FECB_{14}$ previously had rank one over two residue fields. Predict rank one over the rationals and nonzero image in $EDCB_{12}$. Determine whether the four-singleton coefficient detects the missing column or also has a kernel.
+2. At rank three, compute the two projections of $EDCB_{12}, FCCB_{12}$ onto $DCC_8$ tensored with a free scalar power of degree four, and the restriction of the earlier marked $FCC_{10}$ to $DCC_8$ times a free quadratic. Test the possibility that both fourth-degree projections are injective. In that case the line at $EDCB_{12}$ and the ratios of the two horizontal projections could already fix both mixed channels. If either loses rank, retain its full kernel.
+3. Check the filtration and signs on the indicated intermediate operators. Use exact rational upper bounds. Match against the formal answers only after computing the image and kernel tests. Distinguish a necessary condition, a physical determination assuming soft matching, and a direct calculation at a fixed coupling. In the absence of detection test associativity with one more quadratic, keeping only identities already established at finite coupling as exact inputs.
