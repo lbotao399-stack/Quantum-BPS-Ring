@@ -6,6 +6,8 @@ For rank $n$ the local comparison is between $SO(2n+1)$ and $Sp(n)=USp(2n)$. At 
 
 [Which effects restore agreement?](../algorithms/duality_20261225/README.md) · [Index integrals](../algorithms/duality_20261225/interior/INDEX.md) · [Finite-coupling hypotheses](../algorithms/duality_20261225/interior/README.md) · [Integrated correlator at all instanton numbers](../algorithms/duality_20261225/fourpoint/README.md)
 
+For unitary gauge algebras take $\tau\mapsto-1/\tau$. The [physical product comparison](../algorithms/duality_20261225/unitary/README.md) covers the local algebra through level 35 in three colours and 31 in four under the stated inputs. An [order-one zero at level 34](../algorithms/duality_20261225/unitary/ZERO.md) in $SU(3)$ supplies 24 components inside the marked algebra.
+
 In the [finite flavour projections](../algorithms/duality_20261225/finite/generators/README.md) the scalar multiples of the first ten rank-four components give the same generators on both sides even after removing every local product in the daughter. The binary icosahedral gauging gives ten such directions, including two at level 86.
 
 ## All levels away from scalar collisions

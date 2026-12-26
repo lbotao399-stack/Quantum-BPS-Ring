@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-27 — Unitary products at inverse couplings
+
+In three colours a [mixed product](../algorithms/duality_20261225/unitary/ZERO.md) at level 34 gains rank from 559 to 560 on multiplicities. The [Cartan constraints](../algorithms/duality_20261225/unitary/LINE.md) leave a single line. Under the weak and chiral Ward inputs the [full truncated multiplication](../algorithms/duality_20261225/unitary/README.md) agrees at generic inverse couplings through level 35 for three colours and 31 for four. The [four-plane collision](../algorithms/duality_20261225/unitary/MARKED.md#a-maximal-unitary-collision-inside-the-signed-groups) annihilates both signed axes. Score unchanged.
+
 ## 2026-12-26 — Finite-coupling products
 
 The [contour argument](../algorithms/duality_20261225/contour/README.md) fixes the [physical relations](../algorithms/duality_20261225/contour/RELATIONS.md) under the weak-rank and short Ward assumptions, with one additional block condition at four. Under the partial-vacuum and chiral hypotheses the [full rank-three product](../algorithms/duality_20261225/contour/MIXED.md) agrees at generic inverse couplings through 30. The [remaining ratio at four](../algorithms/duality_20261225/contour/FOURIER.md) has a common weak limit and a conditional Fourier expansion. [Replays](../algorithms/duality_20261225/contour/CHECKS.md) include both fields, all 6,762 rational two-plane checks and the constant restriction. Score unchanged.
