@@ -1,3 +1,7 @@
+#pragma once
+#include "rank.hpp"
+#include <set>
+
 // Right contraction on each alternating packet, including the spectator
 // permutation.
 struct Lowering {
