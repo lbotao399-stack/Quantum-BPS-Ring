@@ -1,0 +1,7 @@
+# Relative Schur cohomology for dual root systems
+
+[Schur line indices](schur/README.md) · [Local algebra programme](README.md)
+
+Test the **unsigned** algebra of local Schur operators in four-dimensional $\mathcal N=4$ Yang–Mills. Compare the standard quantum relative BRST vertex superalgebras, in all ghost numbers, for $\mathfrak{so}(2r+1)$ and $\mathfrak{sp}(2r)$ with the same invariant form on their common Cartan. Use the defining trace conventions for matching primary scalar powers. In general use an isometry matching the reflection arrangements. Keep all derivatives, modes, finite-rank identities and normal products. No use of equality of signed indices as a dimension bound.
+
+First determine whether the two algebras have the same regular-semisimple localization in one symplectic boson, including the full small $\mathcal N=4$ currents. A candidate correction involves logarithmic derivatives of the discriminant, which are independent of root lengths. Test the double contractions against both ghost systems and the central term. Next test whether one can remove the localization by the relative vacuum pairing and integrability of the flavour action. In particular control possible additional fields supported in higher codimension. At a minimum compare the operator products of all short Casimir multiplets and check a separated correlator with several nonquadratic insertions independently. Make no strong-generation assumption and distinguish the BRST calculation from the identification with the interacting four-dimensional Schur sector.
