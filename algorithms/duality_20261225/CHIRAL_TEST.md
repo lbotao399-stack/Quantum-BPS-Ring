@@ -1,0 +1,9 @@
+# What exponential can initiate a recombination?
+
+[Local insertion](../instanton_current_20261220/INSERTION.md) · [Analytic comparison](interior/README.md) · [Weak charges](level34/WEAK.md)
+
+Use $Q=Q^4_-$ in four-dimensional $\mathcal N=4$ Yang–Mills and the chiral variation of its Ward surface. Check its projection onto a finite isolated radial cluster, including at a crossing. Test whether the exceptional set at fixed charges consists of isolated points under a regular connection. Determine what follows for ranks of products of short insertions. Separate assumptions on their variation from assumptions on the charge. In particular check if the full generic comparison at $\tau,-1/(2\tau)$ for the odd orthogonal and symplectic theories needs more than one weak ray per theory.
+
+At the weak cusp test the following stronger prediction. Suppose the ordinary local problem has theta period $2\pi$ in smooth moderate frames and the matrices in the chiral Ward equation are uniformly bounded by a constant times $1/\operatorname{Im}\tau$. Check whether all gaps of $\{Q,Q^\dagger\}$ that open beyond every perturbative power have a strictly positive **integer** logarithmic rate in units $16\pi^2/g_{\rm YM}^2$. This should exclude a first splitting at the action of a single instanton. Seek a derivation without assuming an expansion in instantons or accepting duality as an input. Check dependence on the metric, the angular boundary condition and control of the connection, including explicit examples where a hypothesis is relaxed.
+
+Use the known weak counts where applicable. Distinguish a constraint on a hypothetical nonzero nonperturbative lift, the existence of such a matrix element, and an instanton correction to an already positive energy. In other theories specify the supersymmetry and parameter variation needed for the same test.
