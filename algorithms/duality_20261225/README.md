@@ -29,6 +29,8 @@ The [flavour-refined Macdonald identity](macdonald/README.md) holds at every ran
 
 For the full $\mathcal N=4$ index the [orientifold expansions](giant/README.md) follow from the group integrals for arbitrary independent letter coefficients. Equality at all ranks is equivalent to a determinant identity at every wrapping number. With physical balancing $tuv=pq$, [6,722 polynomial sums](giant/BALANCE.md) vanish through transverse degree eighteen at all ranks. This includes all charges through level 56 and arbitrarily high powers on one scalar axis. Dropping the balancing condition gives an explicit discrepancy at transverse degree six.
 
+The [two-scalar expansion](elliptic/README.md) keeps both $t$ and $q$ exact. The [Ward equations](elliptic/WARD.md) give agreement in every rank through total degree eight in $u,v$ with $p=tuv/q$. Individual cubic adjoint moments differ. The first discrepancy off balance contains the factor $uv(pq-tuv)$.
+
 ## Schur indices with electric and magnetic lines
 
 For [conjugate minuscule lines](schur/README.md) the full flavoured Schur integrals agree at all ranks. This includes the defining $USp(2r)$ line versus magnetic charge $(1,0,\ldots,0)$ and the spinor of $\operatorname{Spin}(2r+1)$ versus $(1/2,\ldots,1/2)$. The [contour cancellations](schur/TRACE.md) and [uniqueness of a regular trace](schur/UNIQUE.md) give the normalized comparison. The [known vacuum identity](https://arxiv.org/abs/2611.34487) restores the overall factor. [Direct electric and flux integrals](schur/CHECKS.md) agree in 42 tests, including both signed pairs at ranks three and four through Schur degree 18.

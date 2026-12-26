@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Full index away from the Macdonald limit
+
+The [two-scalar calculation](../algorithms/duality_20261225/elliptic/README.md) keeps the rank and one weight of each kind free. Through degree eight all balanced coefficients agree, despite a difference already in the adjoint cube. The [independent Laurent tests](../algorithms/duality_20261225/elliptic/finite.txt) reproduce that difference. Score unchanged.
+
 ## 2026-12-26 — Three independent Macdonald weights and the full index
 
 For every signed rank the [deformed Schur identity](../algorithms/duality_20261225/macdonald/README.md) follows partition by partition from [zeros at virtual rank](../algorithms/duality_20261225/macdonald/ZEROS.md). [Finite Laurent integrals](../algorithms/duality_20261225/macdonald/checks.txt) test 160 paired moments and 378 unpaired symplectic zeros. The [single-sum expansions](../algorithms/duality_20261225/giant/README.md) relate the full index to the orientifold determinant sector. The [physical rank polynomials](../algorithms/duality_20261225/giant/BALANCE.md) agree for every charge through level 56 and on unbounded scalar rays. The [replay](../algorithms/duality_20261225/giant/checks.txt) includes 2,084 scalar moments and 1,668 wrapping coefficients. These signed results do not count lifts. Score unchanged.
