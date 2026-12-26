@@ -9,6 +9,12 @@ $$
 $$
 In particular neither the powers of $t$ nor the towers of the derivative with fugacity $q$ have a cutoff. The [three-variable proof](../macdonald/README.md) also covers both axes at every degree. The [single-scalar expansion](../giant/BALANCE.md) covers a different range.
 
+For the [coefficient linear in one scalar](COLUMNS.md) a different argument gives
+$$
+ [u^i v]\big(I_{B_N}-I_{C_N}\big)\big|_{p=tuv/q}=0,\qquad 0\le i\le10,
+$$
+and likewise with $u,v$ exchanged. [Splitting an exterior-square Pieri term](PIERI.md) reduces the problem at every order in $u$ to two identities on partitions. The [first orientifold wrapping](WRAPPING.md) gives the missing rank derivative. The [exact calculation](columns.txt) checks both identities through the required sizes. Their general proof is open.
+
 ## What fails for individual insertions?
 
 Normalize by the common value at $u=v=p=0$. Write $E_{-,N},E_{+,N}$ for the resulting Macdonald averages on the two tori respectively. With $p_k$ the power sum of the defining eigenvalues, the adjoint at the $k$th power is $(p_k^2+\epsilon p_{2k})/2$ for sign $\epsilon$. For a partition $\mu$ let $M_{\epsilon,\mu}$ be the average of the product of these characters over the parts of $\mu$, including repetitions. Put $T=t^N$ and $X=T^2$. The first difference is

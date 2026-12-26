@@ -29,7 +29,7 @@ The [flavour-refined Macdonald identity](macdonald/README.md) holds at every ran
 
 For the full $\mathcal N=4$ index the [orientifold expansions](giant/README.md) follow from the group integrals for arbitrary independent letter coefficients. Equality at all ranks is equivalent to a determinant identity at every wrapping number. With physical balancing $tuv=pq$, [6,722 polynomial sums](giant/BALANCE.md) vanish through transverse degree eighteen at all ranks. This includes all charges through level 56 and arbitrarily high powers on one scalar axis. Dropping the balancing condition gives an explicit discrepancy at transverse degree six.
 
-The [two-scalar expansion](elliptic/README.md) keeps both $t$ and $q$ exact. The [Ward equations](elliptic/WARD.md) give agreement in every rank through total degree eight in $u,v$ with $p=tuv/q$. Individual cubic adjoint moments differ. The first discrepancy off balance contains the factor $uv(pq-tuv)$.
+The [two-scalar expansion](elliptic/README.md) keeps both $t$ and $q$ exact. The [Ward equations](elliptic/WARD.md) give agreement in every rank through total degree eight in $u,v$ with $p=tuv/q$. For the term linear in $v$ a [separate calculation](elliptic/COLUMNS.md) gives agreement through $u^{10}v$. The [first wrapping](elliptic/WRAPPING.md) fixes the rank dependence of a partition with two odd columns from one derivative. Individual cubic adjoint moments differ. The first discrepancy off balance contains the factor $uv(pq-tuv)$.
 
 ## Schur indices with electric and magnetic lines
 

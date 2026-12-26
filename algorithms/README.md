@@ -12,7 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
-| [Full index at fixed scalar and derivative weights](duality_20261225/elliptic/README.md) · [Ward equations](duality_20261225/elliptic/WARD.md) · [Polynomial and direct checks](duality_20261225/elliptic/CHECKS.md) | 2026-12-26 |
+| [Full index at fixed scalar and derivative weights](duality_20261225/elliptic/README.md) · [One adjoint insertion](duality_20261225/elliptic/PIERI.md) · [Rank derivative](duality_20261225/elliptic/WRAPPING.md) · [Ward equations](duality_20261225/elliptic/WARD.md) · [Polynomial and direct checks](duality_20261225/elliptic/CHECKS.md) | 2026-12-26 |
 | [Flavour-refined Macdonald duality](duality_20261225/macdonald/README.md) · [Virtual rank zeros](duality_20261225/macdonald/ZEROS.md) · [Direct integrals](duality_20261225/macdonald/CHECKS.md) | 2026-12-26 |
 | [Orientifold giant gravitons](duality_20261225/giant/README.md) · [All ranks through level 56](duality_20261225/giant/BALANCE.md) · [Independent tests](duality_20261225/giant/CHECKS.md) | 2026-12-26 |
 | [All-rank Schur line indices](duality_20261225/schur/README.md) · [Contour proof](duality_20261225/schur/TRACE.md) · [Trace uniqueness](duality_20261225/schur/UNIQUE.md) · [Direct coefficients](duality_20261225/schur/CHECKS.md) | 2026-12-26 |

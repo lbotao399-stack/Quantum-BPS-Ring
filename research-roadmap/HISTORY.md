@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — One adjoint insertion at all ranks
+
+The [Pieri calculation](../algorithms/duality_20261225/elliptic/PIERI.md) reduces the linear term at arbitrary scalar degree to two identities with one or two odd columns. The [first wrapping](../algorithms/duality_20261225/elliptic/WRAPPING.md) computes the rank derivative independently of the Ward equations. [Polynomial checks](../algorithms/duality_20261225/elliptic/COLUMNS.md) prove equality through $u^{10}v$ at independent $q,t$. Score unchanged.
+
 ## 2026-12-26 — Full index away from the Macdonald limit
 
 The [two-scalar calculation](../algorithms/duality_20261225/elliptic/README.md) keeps the rank and one weight of each kind free. Through degree eight all balanced coefficients agree, despite a difference already in the adjoint cube. The [independent Laurent tests](../algorithms/duality_20261225/elliptic/finite.txt) reproduce that difference. Score unchanged.
