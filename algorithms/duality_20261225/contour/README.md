@@ -6,7 +6,7 @@ In undeformed four-dimensional $\mathcal N=4$ super Yang–Mills use $Q=Q^4_-$. 
 
 **Claim.** On these recipes the descent contour of any marked class on any other, with any holomorphic polynomial weight, has the free single-contraction rule expressed in short recipes, with the common normalization fixed by the quadratic current. This is an equality of physical classes. It holds even for outputs on which restriction to diagonal letters is not injective.
 
-Use the following physical inputs at the coupling in question, as in [Kibe, van Leuven and Mathieson](https://arxiv.org/abs/2612.11948), $$2.4, 3.3–3.4 and Appendix A.
+Use the following physical inputs at the coupling in question, as in [Kibe, van Leuven and Mathieson](https://arxiv.org/abs/2612.11948), Sections 2.4, 3.3–3.4 and Appendix A.
 
 * Use the unitary superconformal algebra, shortening of the marked multiplets, the regular cohomological operator product $\circ$ and its separated descent, exchange and derivation laws. For a closed moving insertion $A$, weight $p$ and class $F$ at the origin, $D_{A,p}F$ is (3.26)–(3.27). Use $\nu_\tau$ of (A.24) at complex coupling $\tau$. Thus the normalized operation below is $\nu_\tau D_{A,p}$.
 * Use protected half-BPS two- and three-point functions including their separated supersymmetry descendants with the scalar identification above, and the half-BPS description at $E-q_1=0$. Here $E$ is radial energy and $q_m$ are the three scalar rotation charges.

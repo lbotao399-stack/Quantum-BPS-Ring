@@ -310,6 +310,53 @@ def bottom():
     print("rank two", count, "nonempty,", sorted(relevant.items()))
 
 
+def lower_constant():
+    # For every new parent above level 30 generate only proved relations.
+    # A full rank on the Cartan kernel then supplies an upper bound as well.
+    higher = {
+        "EECB-14": (19, 0),
+        "FDCB-14": (54, 0),
+        "FEBB-14": (47, 0),
+        "FECA-14": (68, 5),
+        "FECB-14": (322, 24),
+    }
+    seen = set()
+
+    @cache
+    def propagated(t):
+        s, y = parts(t)
+        if level(s) <= 30:
+            return relations(3, t)
+        seen.add(t)
+        assert dim(t) == C[s]["stable"][y]
+        X = coord(t)
+        cols, offset = [], 0
+        for line in Path("source", t).read_text().splitlines():
+            a, b, _ = line.split()
+            k = a + "-" + b
+            block = take(X, range(offset, offset + dim(k)))
+            cols.append(block * propagated(k))
+            offset += dim(k)
+        assert offset == X.ncols()
+        Z = span(cat(*cols))
+        M = take(load("r3/" + t), find(t))
+        assert not M * Z
+        assert (dim(t), M.rank()) == higher[t]
+        assert M.rank() + Z.ncols() == dim(t)
+        print("constant", t, dim(t), M.rank(), Z.ncols(), flush=True)
+        return Z
+
+    t = "FECB-14"
+    K = propagated(t)
+    assert seen == set(higher)
+    U = axes(4, t)
+    L = append("FCCB-12", t) * axes(3, "FCCB-12")
+    A = cat(U, L, relations(4, t))
+    assert K * solve(K, A) == A
+    assert not take(load("r3/" + t), find(t)) * A
+    print("zero constant restriction", A.ncols())
+
+
 def digest_quadratic(p):
     def rational(a, b):
         return [int(x.p) * pow(int(x.q), -1, p) % p for x in deletion(a, b).entries()]
@@ -377,6 +424,7 @@ def test():
     for p in [251, 239]:
         digest_quadratic(p)
     exchange()
+    lower_constant()
 
 
 def build():
