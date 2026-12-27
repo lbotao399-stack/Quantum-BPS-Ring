@@ -43,6 +43,10 @@ For every rank and every Schur weight the [quantum relative vertex superalgebras
 
 The [Schur double contraction](voa/HODGE.md) removes no additional states in anomaly-free symplectic matter gaugings. For the four-dimensional $\mathcal N=4$ theory the [physical argument](voa/PHYSICAL.md) uses protected generator correlators to attain the first interacting upper bound under the weak-limit hypotheses. A [five-point calculation](voa/PENTAD.md) finds a free-end difference proportional to the square of an alternating pentad. It vanishes in Schur kinematics. [Checks](voa/CHECKS.md).
 
+## Other interacting gauge theories
+
+For four-dimensional conformal $\mathcal N=2$ theories the [matter calculation](matter/README.md) determines the complete relative Schur algebras of $SU(N)$ with $2N$ full flavours and $USp(2r)$ with $2r+2$. [Argyres–Seiberg gauging](matter/MAGNETIC.md) gives the same algebra as the electric three-colour theory at every weight. At weight two the ranks are [36 in each electric arrow and four in each magnetic arrow](matter/WEIGHT_TWO.md), leaving 667 states in either frame. [Inverse gauging](matter/INVERSE.md) determines the branching of the exceptional matter. [Interacting hypotheses](matter/FIXTURE.md) · [Character tests](matter/CHECKS.md).
+
 ## Indices at independent fugacities
 
 The [flavour-refined Macdonald identity](macdonald/README.md) holds at every rank with independent $q,t,u$. The fixed eigenvalue one on the odd orthogonal torus is essential. A [virtual rank argument](macdonald/ZEROS.md) gives the same finite-rank factor on both sides for each paired partition. The unpaired contributions vanish. This also proves the bulk result for $q=tu$ used below.

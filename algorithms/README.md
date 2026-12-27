@@ -76,6 +76,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Conformal matter and Argyres–Seiberg duality](duality_20261225/matter/README.md) · [The two lift maps](duality_20261225/matter/WEIGHT_TWO.md) · [Other fixtures](duality_20261225/matter/INVERSE.md) · [Checks](duality_20261225/matter/CHECKS.md) | 2026-12-27 |
 | [Three-colour second lift at 74](su3_lower_20261224/README.md) · [Necessary direct term in the product at 82](su3_lower_20261224/DIRECT.md) · [Checks](su3_lower_20261224/receipt.txt) | 2026-12-24 |
 | [Second differentials at every unitary rank](su_collision_family_20261224/README.md) · [Finite-level construction](su_collision_family_20261224/TRANSFER.md) | 2026-12-24 |
 | [Rank-one second differential in $SU(3)$ at every even level from 100](su3_collision_20261224/README.md) · [Both equations](su3_collision_20261224/REVIEW.md) | 2026-12-24 |
