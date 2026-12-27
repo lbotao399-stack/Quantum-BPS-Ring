@@ -1,0 +1,12 @@
+U alternant evaluations 123
+U diagonal, one pair, forbidden 226 1670 2220
+B alternant evaluations 222
+B diagonal, one pair, forbidden 226 1670 2220
+C alternant evaluations 222
+C diagonal, one pair, forbidden 226 1670 2220
+D alternant evaluations 111
+D diagonal, one pair, forbidden 226 1670 2220
+USp one instanton direct 2 63
+USp one instanton direct 3 210
+USp one instanton direct 4 525
+off-diagonal 1=2145/4096 3=715/4096 5=-935/4096 7=-1925/4096 9=-1925/4096 11=-935/4096 13=715/4096 15=2145/4096

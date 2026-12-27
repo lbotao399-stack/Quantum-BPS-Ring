@@ -1,0 +1,24 @@
+rational spectral arguments (all columns, both groups) 3050
+integer spectral arguments 3 25 2 18
+degree 3 0 value at N=3 -1/2 top -1/2
+degree 4 3 value at N=3 -33/2 top -1/6
+degree 5 6 value at N=3 -557/2 top -1/24
+degree 6 9 value at N=3 -19727/6 top -1/120
+degree 7 12 value at N=3 -188747/6 top -1/720
+degree 8 15 value at N=3 -524265/2 top -1/5040
+degree 9 18 value at N=3 -3959301/2 top -1/40320
+degree 10 21 value at N=3 -27768077/2 top -1/362880
+degree 11 24 value at N=3 -183783153/2 top -1/3628800
+degree 12 27 value at N=3 -3482401747/6 top -1/39916800
+U 3 at 2, (33), integrated 8/3 -16/3
+SU 3 at 2,3,4,5 -6 -108/5 -54 -114
+one instanton -27/16 135/128 -405/512 2835/4096
+U 4 at 2, (33), integrated 5 -10
+SU 4 at 2,3,4,5 -32/3 -1984/41 -6400/41 -52096/123
+one instanton -327/164 39/41 -2685/5248 6405/20992
+U 5 at 2, (33), integrated 8 -16
+SU 5 at 2,3,4,5 -50/3 -2800/31 -76250/217 -106750/93
+one instanton -4325/1984 12075/15872 -23625/126976 -160125/1015808
+U 9 at 2, (33), integrated 80/3 -160/3
+SU 9 at 2,3,4,5 -54 -385416468/792451 -17773661520/5547157 -14059492704/792451
+one instanton -60816355767/25967034368 3547754559/25967034368 67107559185/207736274944 -1270877476995/3323780399104
