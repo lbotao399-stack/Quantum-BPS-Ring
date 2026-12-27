@@ -1,0 +1,5 @@
+# Does the double contraction lift Schur states?
+
+[Chang, Lin and Wu](https://arxiv.org/abs/2310.20086v2), after (3.20), distinguish the split differential on four-dimensional Schur words from the full two-dimensional BRST residue. Work on relative cochains, after taking all constant gauge invariants and removing the constant ghost. Keep all ghost numbers, colours and derivatives.
+
+Test whether the length-decreasing residue is the adjoint of the split differential rotated by the determinant-one exchange of the two weight-one fermions. Check the divided-derivative factors on all elementary pairs. Test anticommutation of the two splits separately from nilpotence of the full residue, and compare their Laplacians. Determine whether there is a common harmonic space, including at zero coefficient of the double contraction. Compare the two types of product separately. Test the extension to conformal gauging with symplectic bosons in general matter representations. A double contraction here and a higher four-dimensional loop on the full holomorphic twist have different definitions.

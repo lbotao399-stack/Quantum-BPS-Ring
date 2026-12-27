@@ -1,0 +1,7 @@
+# From unitary state counts to the product at inverse couplings
+
+[Question](../contour/UNITARY_TEST.md) · [Four colours](../../su4_window_20261221/level31/README.md) · [Three colours](../../quantum_fortuity_20261224/CUSP.md)
+
+Use the fixed polarized traces in $SU(N)$ with unitary conjugation by minus transpose, and the weak spectrum plus the short Ward and polynomial Cartan hypotheses. Predict that the **full** physical multiplication at inverse couplings agrees through level 31 for four colours, and at least through 30 for three. At four take every type through 31 where the classical marked multiplicity exceeds the marked Cartan rank, and every other possible input of the same lowest physical labels and sign as an outside state. Test the seven non-Cartan multiplicities by ordinary last operations. Include the signed-to-unitary block test at $FECB_{14}$ and all necessary smaller shapes, without inserting a guessed upper bound for the diagonal maps at new levels.
+
+At three the lowest $X_7$ has exactly one allowed Cartan coordinate. Use short action on all primitive lifts, and test whether polynomial restriction and lowering force **all** products in the stated range, including independent distributions of the Poincaré operations. Do not infer a product with a differentiated factor from differentiating a single undifferentiated product. Determine the first higher level where this uniqueness argument needs a new input. Include possible new marked kernels and every dotted shift.

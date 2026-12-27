@@ -1,0 +1,5 @@
+# Variation of the prescribed trace coordinates
+
+[Chiral connection on a finite cluster](../interior/CHIRAL.md) · [Protected scalars](README.md) · [Product projections](../CASCADE_TEST.md)
+
+The half-BPS space at a given degree allows several independent scalar states. Determine whether the partial connection on normalized trace recipes can really mix a basic trace with products at that degree. Test the stronger scalar condition that the connection is a homogeneous derivation in vacuum coordinates on the full protected **two-scalar** ring and commutes with flavour rotations. Expect only the scalar Euler derivation for a simple group, since the action on two copies of the Cartan is free off codimension at least two. Check the fixed coordinates at finite presentation degree and compare the one-scalar counterexample. If the criterion holds, use the resulting scalar weights of recipes to continue the actual product identities from one weak ray to generic inverse couplings. Isolate the extra hypotheses and distinguish a holomorphic or antiholomorphic line from a constant one.

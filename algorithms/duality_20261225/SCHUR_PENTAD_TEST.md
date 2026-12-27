@@ -1,0 +1,5 @@
+# The first separated contraction test with unconstrained polarizations
+
+[Question](SCHUR_GENERATION_TEST.md)
+
+At each of four or five separated points use $\operatorname{Tr}X^4$ in the defining representation with the trace form as in the relative calculation. Give the propagators between distinct points independent symmetric coefficients, then restrict to Schur kinematics. Keep all Wick multiplicities, including disconnected graphs. Compare $SO(2r+1)$ with $USp(2r)$. The Schur weights at five points admit a rank-two Gram completion by rational interpolation. Predict equality coefficient by coefficient through four quartic insertions. Test at five whether a **nonzero** difference is a multiple of the square of the alternating pentad (the signed sum over undirected Hamiltonian cycles of five vertices). Determine the exact rank dependence by the two matrix projectors, and cross-check at a fixed rank by independent evaluation. Distinguish equality in the Schur kinematics from a generic protected-correlator claim.

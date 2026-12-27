@@ -1,0 +1,143 @@
+compact.py 1f903bc826df1d8038195f552e014acd451c4bd961781e2677c91579297087ce
+su3-35.csv.gz b9b8c970bfc0d21a9076409efd0043e61ec549b112c10371f5a3384b09651f04
+(7, 4, 4) by length [(7, 327, 327), (9, 232, 232), (10, 1, 0)]
+(7, 4, 4) full, marked, marked diagonal 560 559 559
+(8, 5, 4) by length [(9, 2606, 2606), (10, 1, 0), (11, 542, 542)]
+(8, 5, 4) full, marked, marked diagonal 3149 3148 3148
+HED 12 negative 0
+flavour dimensions 10 24
+component ranks 13416 13440 24
+products.py 430e19151a90f5095bfd6bdce0022969cb4e542c2bc427d4911c96ff5f17af46
+outside (42, 46, 16)
+marked (25, 27, 8)
+32 BBBBB 7 2 2 -> DCCBB 9 1 [('outside', 'DCCBB', 9, 1), ('outside', 'EDDB', 10, 1), ('marked', 'FEE', 11, 1)]
+   full, marked, proper 50 49 50
+34 BBBBB 7 2 2 -> DBBBBAA 9 1 [('outside', 'DBBBBAA', 9, 1), ('marked', 'FDDAA', 11, 1)]
+   full, marked, proper 28 27 28
+34 BBBBB 7 2 2 -> CCBBBB 9 1 [('outside', 'CCBBBB', 9, 1), ('marked', 'EEDB', 11, 1)]
+   full, marked, proper 7 6 7
+35 BBBBB 7 2 2 -> CBBBBAAA 9 1 [('outside', 'CBBBBAAA', 9, 1), ('marked', 'EDDAAA', 11, 1)]
+   full, marked, proper 4 3 4
+35 BBBBB 7 2 3 -> DCCBBA 9 1 [('outside', 'DCCBBA', 9, 1), ('marked', 'FEEA', 11, 2)]
+   full, marked, proper 196 194 196
+34 BBBBB 7 3 2 -> ECCBB 10 1 [('outside', 'FDDB', 11, 1)]
+34 GDD 10 2 0 -> IDD 12 1 [('outside', 'IDD', 12, 1)]
+   full, marked, proper 9 8 9
+35 GDD 10 2 0 -> HDDA 12 1 [('outside', 'HDDA', 12, 1)]
+   full, marked, proper 44 43 44
+counts [(('BBBBB', 2), 18), (('BBBBB', 3), 13), (('GDD', 2), 5)]
+incoming BBBBB 7 -1 [('BBBBB', 7, 1, 0), ('DDD', 9, 0, 0)]
+incoming GDD 10 -1 [('FCCB', 9, 178, 81)]
+projected.py 18966083130f93b20d149b5626c57f4831367ff3bdc49f2e10d00a1ceef19760
+matrices 251 7b9bae49322714bf6e28fb6a943b9b7a12f9eda3a69ced6245d114487a4e75c1
+return eigenvalues [(0, 56), (8, 19), (13, 35), (15, 16), (20, 10), (22, 3), (24, 14), (27, 16), (30, 1), (33, 3), (37, 5)]
+source 251 178 81
+ECCB 37 24 36 13 13 left 84
+FCBB 94 58 84 35 32 left 52
+FCCA 46 31 43 15 9 left 43
+FECB 128 115 110 13 9 left 34
+GDCB 256 197 178 53 28 left 6
+FDCBA 403 327 158 57 5 left 1
+GCCBA 488 337 170 83 1 left 0
+HCCB 274 173 178 97 1 left 0
+matrices 239 a675d21159a9f077403380fb9ceca253adceadd05b6dbfae18ea5961e4c52732
+return eigenvalues [(0, 56), (8, 19), (13, 35), (15, 16), (20, 10), (22, 3), (24, 14), (27, 16), (30, 1), (33, 3), (37, 5)]
+source 239 178 81
+ECCB 37 24 36 13 13 left 84
+FCBB 94 58 84 35 32 left 52
+FCCA 46 31 43 15 9 left 43
+FECB 128 115 110 13 9 left 34
+GDCB 256 197 178 53 28 left 6
+FDCBA 403 327 158 57 5 left 1
+GCCBA 488 337 170 83 1 left 0
+HCCB 274 173 178 97 1 left 0
+../diagonal/check.py 21c1623490a795129f096eec41832c7cd2c2be10b857299cbf0847e60c1947ed
+Split and undotted first fan, all six odd actions including the ghost passed
+Cartan row, split row, with ghost, candidate inputs 39 187 29 422
+Threshold, first fan, correction, residual 117 3465 6669 0
+Ordinary, corrected, combined terms 40 13 46
+Correction, map, total pairing -5120 -5120 -10240
+four.py 9835a99104cb6168b778f290c0f75eb3f41accb8c2459b0635dbde9c3866d4c6
+extra [(('DDDB', 11), 17), (('FDD', 11), 30), (('FDDA', 11), 231), (('FDDA', 12), 99), (('FED', 11), 66), (('GDD', 11), 75), (('GDD', 12), 52)]
+possible slots [('BBBBBB', 9), ('DBBBB', 9), ('DBBBBA', 9), ('DBBBBA', 10), ('DCBBB', 9), ('DDDB', 11), ('EBBBB', 9), ('EBBBB', 10), ('FDD', 11), ('FDDA', 11), ('FDDA', 12), ('FED', 11), ('GDD', 11), ('GDD', 12)]
+nodes, nonempty maps, all maps 499 4283 4352
+input, length, last columns, relations, image in both tests
+DBBBB 9 20 12 8
+DBBBBA 9 68 38 30
+DBBBBA 10 33 25 8
+DCBBB 9 140 81 59
+EBBBB 9 108 60 48
+EBBBB 10 62 42 20
+DDDB 11 120 103 17
+FDD 11 176 146 30
+EECB 13 279 269 10
+EECB 14 37 37 0
+EECB 15 1 1 0
+FDCB 13 597 575 22
+FDCB 14 84 84 0
+FDCB 15 5 5 0
+FDDA 11 970 739 231
+FDDA 12 860 761 99
+FEBB 13 500 468 32
+FEBB 14 78 78 0
+FEBB 15 5 5 0
+FED 11 294 228 66
+GDD 11 310 235 75
+GDD 12 362 310 52
+FECB 14 786 762 24
+FECB 15 98 98 0
+FECB 16 4 4 0
+passed four.py 25
+three.py 7b9d91080f7a3cf1b2b8bc28bca21d1490a1b9e356118fa16dc2e1b72efac446
+35 all 50 holes 25 others 25 empty [('BBBBB', 7), ('BBBBBA', 7), ('BBBBBAA', 7), ('BBBBBAAA', 7)]
+scope 808
+nodes, nonempty maps, all maps 808 5361 5397
+input, length, last columns, relations, image in both tests
+CBBBB 7 4 1 3
+CBBBBA 7 10 4 6
+CCBBB 7 15 7 8
+DDD 9 5 4 1
+CBBBBAA 7 19 7 12
+CCBBBA 7 39 19 20
+CCCBB 7 23 11 12
+CCCBB 8 32 17 15
+DDDA 9 21 19 2
+EDD 9 13 12 1
+CBBBBAAA 7 30 12 18
+CBBBBAAA 9 13 10 3
+CCBBBAA 7 74 36 38
+CCBBBB 9 23 17 6
+CCCBBA 7 60 33 27
+CCCBBA 8 116 64 52
+DBBBBAA 9 80 53 27
+DCCBB 8 182 101 81
+DCCBB 9 143 94 49
+DDDAA 9 65 48 17
+EDDA 9 63 48 15
+EED 9 9 7 2
+DCCBBA 8 572 331 241
+DCCBBA 9 497 303 194
+DDCBB 8 285 176 109
+DDCBB 9 311 194 117
+DDDAAA 9 163 109 54
+ECCBB 9 513 313 200
+EDDAA 9 221 151 70
+EEDA 9 58 41 17
+EEE 9 3 2 1
+EEE 10 5 4 1
+EDDAAA 9 553 367 186
+EDDAAA 11 643 594 49
+EEDAA 9 210 146 64
+EEDB 11 259 242 17
+EEEA 9 20 15 5
+EEEA 10 33 27 6
+FDDAA 11 660 597 63
+FEE 10 12 10 2
+FEE 11 20 19 1
+FEEA 10 80 60 20
+FEEA 11 127 117 10
+FFE 10 7 5 2
+FFE 11 14 13 1
+GEE 11 27 25 2
+passed three.py 46
+all unitary checks passed

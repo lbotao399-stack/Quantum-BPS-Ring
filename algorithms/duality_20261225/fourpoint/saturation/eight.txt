@@ -1,0 +1,18 @@
+rank 4 sign 1 bits 22772 residues 268331590 110327911
+rank 256 sign 1 bits 41489 residues 547069300 691719307
+rank 512 sign 1 bits 44882 residues 353215130 116260048
+rank 768 sign 1 bits 46869 residues 879525227 579835180
+rank 1024 sign 1 bits 48279 residues 825973129 954486936
+rank 1280 sign 1 bits 49373 residues 51500269 486828110
+rank 1536 sign 1 bits 50267 residues 36286096 155948942
+rank 1792 sign 1 bits 51024 residues 655397903 672799219
+rank 2048 sign 1 bits 51679 residues 400292883 459237426
+rank 2304 sign 1 bits 52257 residues 701593 206865409
+rank 2560 sign 1 bits 52774 residues 630270172 18043858
+rank 2816 sign 1 bits 53242 residues 719314798 425120874
+rank 3072 sign 1 bits 53669 residues 696282409 605880602
+rank 3328 sign 1 bits 54061 residues 88716992 334356898
+rank 3584 sign 1 bits 54425 residues 637410955 341020874
+rank 3659 sign 1 bits 54527 residues 308278785 497352242
+degree bound 3655 degree 3404 trailing difference signs 3405 0 251
+no further zero from rank 3659

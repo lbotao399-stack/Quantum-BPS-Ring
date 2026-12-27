@@ -1,0 +1,23 @@
+rank 2 trace insertions checked 640
+rank 3 trace insertions checked 640
+rank 4 trace insertions checked 640
+rank 5 trace insertions checked 164
+wrapping 2 all four formulas 556 independent coefficient checks
+wrapping 3 all four formulas 556 independent coefficient checks
+wrapping 4 all four formulas 556 independent coefficient checks
+balanced False degree 6 nonzero cycle differences [(6, 18)]
+moment sha256 e9705afda8cd6899b9fc04eface083ee3c60c15d28727d1f28bd6865c2ccc751
+polynomial sums 60 nonzero 22
+unrestricted Pieri recheck 139 cycle types at both signs
+balanced True degree 10 nonzero cycle differences [(6, 18), (7, 39), (8, 78), (9, 137), (10, 236)]
+moment sha256 6bdcf14c576ddccddf9146d7d22cca5d051b4e1d807e2b6ef87558b5cc86941b
+polynomial sums 558 nonzero 0
+PASS all ranks through transverse degree 10 and level 32
+balanced False degree 6 nonzero cycle differences [(6, 18)]
+moment sha256 e9705afda8cd6899b9fc04eface083ee3c60c15d28727d1f28bd6865c2ccc751
+polynomial sums 60 nonzero 22
+unrestricted Pieri recheck 139 cycle types at both signs
+balanced True degree 18 nonzero cycle differences [(6, 18), (7, 39), (8, 78), (9, 137), (10, 236), (11, 372), (12, 588), (13, 876), (14, 1312), (15, 1890), (16, 2713), (17, 3792), (18, 5308)]
+moment sha256 210aa2eda4e2ee2ac7f2331367c1ddf4ab77cdfd5cf593a8db68be613b57edc5
+polynomial sums 6722 nonzero 0
+PASS all ranks through transverse degree 18 and level 56

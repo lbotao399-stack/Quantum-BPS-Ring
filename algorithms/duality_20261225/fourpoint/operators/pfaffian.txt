@@ -1,0 +1,5 @@
+enlarged trace identity 144
+independently displaced grids 129
+D 3 direct first residues 2 charges 18 unsimplified grids 882
+D 4 direct first residues 2 charges 18 unsimplified grids 1114
+D 5 direct first residues 2 charges 18 unsimplified grids 1346

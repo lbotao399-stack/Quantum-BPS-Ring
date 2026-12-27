@@ -1,0 +1,5 @@
+# Is the separated selection visible after localization?
+
+[One instanton](SATURATION_TEST.md) · [Signed weights](SP.md) · [Correlator](README.md)
+
+Use the charge-one coefficient of the normalized round-sphere two-mass response with a pair of half-BPS polynomials at the poles of $USp(2r)$. Test independently of the separated calculation whether, in degree $2p$ with $1\le p\le r$, the leading coefficient has rank one on the entire space of polynomials including multiple traces. Predict order $y^{p-r}$ after division by the Gaussian pair norm, in $y=\pi\operatorname{Im}\tau$, and the same ratios as replacing every positive even defining trace by $-2$ on one side. Check the opposite functional, trace mixing on the sphere, the cases above the threshold and the effects of normalization and contact terms. For $p=1$ check with the known integrated four-point function. For $p=r$ check the last characteristic coefficient against the leading separated integral, retaining the exact directional ratios. Extend the result at finite $y$ or to further charges if possible.

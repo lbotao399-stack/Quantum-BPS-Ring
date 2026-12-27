@@ -1,0 +1,39 @@
+leased pid 13102 for 12 h (clean replay of all Wilson windings at signed ranks three and four)
+Haar 3 difference 2 0 0 0 0
+Haar 4 difference 2 2 0 0 0 0
+Haar 5 difference 4 2 2 0 0 0 0
+Haar 6 difference 4 4 2 2 0 0 0 0
+Haar 7 difference 6 4 4 2 2 0 0 0 0
+Haar 8 difference 6 6 4 4 2 2 0 0 0 0
+Haar 9 difference 8 6 6 4 4 2 2 0 0 0 0
+Haar 10 difference 8 8 6 6 4 4 2 2 0 0 0 0
+Haar 11 difference 10 8 8 6 6 4 4 2 2 0 0 0 0
+Haar 12 difference 10 10 8 8 6 6 4 4 2 2 0 0 0 0
+rank 3
+B (1, 0, 0) monomials 464 points 1622 terms 1150
+B (1, 1, 0) monomials 520 points 2888 terms 2023
+B 830 c26ea47540ba510b582c893de8dd8e5b3d4a06126c41875a9bbc9ee486e0c0db
+B at w^72 56 -199 -18 -22 -37 -44 -54 -61 -61 -75 -75 -75
+C (2, 0, 0) monomials 966 points 4512 terms 4656
+C (1, 1, 0) monomials 1700 points 7120 terms 6692
+C 2236 a4c89b1b7d6b132db1f22551621506f4b9260cc355dd2dfe6f70eceaf8d4a21f
+C at w^72 56 -199 -18 -22 -37 -44 -54 -61 -61 -75 -75 -75
+first product differences [((1, 2), 66, -1), ((1, 3), 44, -1), ((1, 4), 28, 1), ((2, 2), 44, 2), ((2, 3), 28, -1), ((2, 4), 12, -1), ((3, 3), 12, 2), ((3, 4), 6, -1), ((4, 4), 0, 2)]
+terms before elliptic identities 3012
+coefficients 190 basis 20 size 429 max 121
+elliptic coefficients 47
+zero integer polynomials 20 maximum degree 170
+rank 4
+B (1, 0, 0, 0) monomials 5324 points 50840 terms 120822
+B (1, 1, 0, 0) monomials 7853 points 94717 terms 196279
+B 10664 97b211775975d0b64b0eaa81805bc46fe900c94c3b7e97c1054a4de11f2eebf6
+B at w^72 60 -196 -11 -23 -47 -47 -59 -68 -74 -80 -80 -94
+C (2, 0, 0, 0) monomials 9168 points 170522 terms 232712
+C (1, 1, 0, 0) monomials 20636 points 241126 terms 304458
+C 25556 f30e1ae28a598bfe594f10c1b741172c4b3709d54c9d823e8d46bfcd6508c6c1
+C at w^72 60 -196 -11 -23 -47 -47 -59 -68 -74 -80 -80 -94
+first product differences [((1, 3), 56, -1), ((1, 4), 40, 1), ((2, 2), 56, 2), ((2, 3), 40, -1), ((2, 4), 24, -1), ((3, 3), 24, 2), ((3, 4), 28, -1), ((4, 4), 12, 2)]
+terms before elliptic identities 36132
+coefficients 498 basis 51 size 3900 max 637
+elliptic coefficients 100
+zero integer polynomials 51 maximum degree 675

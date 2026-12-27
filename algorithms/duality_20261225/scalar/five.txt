@@ -1,0 +1,29 @@
+sp2-32 through 30 [54, 237, 748] Cartan deficit [('CBBB', 7, 1, 0), ('DCC', 8, 1, 0)]
+su3-36 through 30 [77, 301, 1014] Cartan deficit []
+su4-30 through 30 [464, 2449, 7900] Cartan deficit []
+sp3 through 30 [207, 1266] Cartan deficit []
+SO9 (9,4,4) outside 2 lowest [('HCCB', 14, 1)]
+Sp4 (9,4,4) outside 2 lowest [('GBBBB', 13, 1)]
+two dots last, same plane 1/15
+two dots last, split -1/360 -1/180 -1/60 sum -1/40
+free scalar counts 2 2 0 frames 8 determinant -86926901858125349073437811018749950675695412768928997939609600
+free scalar counts 1 1 2 frames 8 determinant 4550538386765133140911225832651870689582438888243200000000000
+mixed span xxxyyzz rows 9 columns 14 ranks 8 8
+mixed span xxxxxyyzz rows 12 columns 19 ranks 11 11
+four 1 quartic False 60 60
+four 2 quartic False 210 207
+four 3 quartic False 560 532
+four 2 quartic True 360 357
+highest 2 (5, 2, 2) terms 12 zero tests
+highest 3 (7, 2, 2) terms 5 zero tests
+highest 4 (7, 5, 1) terms 24 zero tests
+skew coefficient and two recurrences verified
+numerator 21 0 -10 -21 -60 164 -144 60 -10
+degree dominant-weights columns image kernel
+0 5 21 21 0
+1 8 126 126 0
+2 12 441 431 10
+3 16 1176 1095 81
+4 21 2646 2250 396
+5 27 5292 4095 1197
+6 33 9702 6846 2856

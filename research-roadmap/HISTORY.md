@@ -1,5 +1,53 @@
 # Roadmap history
 
+## 2026-12-27 — Operator matrices, contact terms and separated logarithms
+
+The [integrated matrix](../algorithms/duality_20261225/fourpoint/operators/README.md) at every charge obeys root–coroot exchange. The [geometric proof](../algorithms/duality_20261225/fourpoint/operators/NASH.md) covers all invariant polynomials subject to its extension assumptions. A [direct Pfaffian contour](../algorithms/duality_20261225/fourpoint/operators/PFAFFIAN.md) exhibits a scalar term fixed independently by the cubic and by triality. The [symplectic eight-fermion calculation](../algorithms/duality_20261225/fourpoint/SATURATION.md) gives [separated logarithms](../algorithms/duality_20261225/fourpoint/LOG.md) on unprotected states. The [spectral checks](../algorithms/duality_20261225/fourpoint/saturation/README.md) resolve all ranks through scalar length eight. [Quadratic products](../algorithms/duality_20261225/scalar/STATES.md) and [two successive restrictions](../algorithms/duality_20261225/contour/upstairs/README.md) distinguish actual states from the quotient. Score unchanged.
+
+## 2026-12-27 — Unitary products at inverse couplings
+
+In three colours a [mixed product](../algorithms/duality_20261225/unitary/ZERO.md) at level 34 gains rank from 559 to 560 on multiplicities. The [Cartan constraints](../algorithms/duality_20261225/unitary/LINE.md) leave a single line. Under the weak and chiral Ward inputs the [full truncated multiplication](../algorithms/duality_20261225/unitary/README.md) agrees at generic inverse couplings through level 35 for three colours and 31 for four. The [four-plane collision](../algorithms/duality_20261225/unitary/MARKED.md#a-maximal-unitary-collision-inside-the-signed-groups) annihilates both signed axes. Score unchanged.
+
+## 2026-12-26 — Finite-coupling products
+
+The [contour argument](../algorithms/duality_20261225/contour/README.md) fixes the [physical relations](../algorithms/duality_20261225/contour/RELATIONS.md) under the weak-rank and short Ward assumptions, with one additional block condition at four. Under the partial-vacuum and chiral hypotheses the [full rank-three product](../algorithms/duality_20261225/contour/MIXED.md) agrees at generic inverse couplings through 30. The [remaining ratio at four](../algorithms/duality_20261225/contour/FOURIER.md) has a common weak limit and a conditional Fourier expansion. [Replays](../algorithms/duality_20261225/contour/CHECKS.md) include both fields, all 6,762 rational two-plane checks and the constant restriction. Score unchanged.
+
+## 2026-12-26 — Terminal cohomology, chiral variation and instantons
+
+The [terminal algebra](../algorithms/duality_20261225/terminal/README.md) agrees after state torsion for all signed ranks and charges, with [independent Pfaffian generators](../algorithms/duality_20261225/terminal/PFAFFIAN.md) for the even orthogonal theories. The [chiral frame](../algorithms/duality_20261225/connection/README.md) compares the entire perturbative charge and [product](../algorithms/duality_20261225/connection/PRODUCTS.md) under the stated physical inputs. [The rank profile](../algorithms/duality_20261225/connection/RANKS.md) keeps the saturated incoming boundaries. [The periodic end](../algorithms/duality_20261225/interior/POWERS.md) quantizes the possible leading orders of a new gap. [Clean archived tests](../algorithms/duality_20261225/connection/CHECKS.md) include ten signed matrix factorizations, 870 forests and 37,543 exact polynomial minors. Score unchanged.
+
+## 2026-12-26 — One adjoint insertion at all ranks
+
+The [Pieri calculation](../algorithms/duality_20261225/elliptic/PIERI.md) reduces the linear term at arbitrary scalar degree to two identities with one or two odd columns. The [first wrapping](../algorithms/duality_20261225/elliptic/WRAPPING.md) computes the rank derivative independently of the Ward equations. [Polynomial checks](../algorithms/duality_20261225/elliptic/COLUMNS.md) prove equality through $u^{10}v$ at independent $q,t$. Score unchanged.
+
+## 2026-12-26 — Full index away from the Macdonald limit
+
+The [two-scalar calculation](../algorithms/duality_20261225/elliptic/README.md) keeps the rank and one weight of each kind free. Through degree eight all balanced coefficients agree, despite a difference already in the adjoint cube. The [independent Laurent tests](../algorithms/duality_20261225/elliptic/finite.txt) reproduce that difference. Score unchanged.
+
+## 2026-12-26 — Three independent Macdonald weights and the full index
+
+For every signed rank the [deformed Schur identity](../algorithms/duality_20261225/macdonald/README.md) follows partition by partition from [zeros at virtual rank](../algorithms/duality_20261225/macdonald/ZEROS.md). [Finite Laurent integrals](../algorithms/duality_20261225/macdonald/checks.txt) test 160 paired moments and 378 unpaired symplectic zeros. The [single-sum expansions](../algorithms/duality_20261225/giant/README.md) relate the full index to the orientifold determinant sector. The [physical rank polynomials](../algorithms/duality_20261225/giant/BALANCE.md) agree for every charge through level 56 and on unbounded scalar rays. The [replay](../algorithms/duality_20261225/giant/checks.txt) includes 2,084 scalar moments and 1,668 wrapping coefficients. These signed results do not count lifts. Score unchanged.
+
+## 2026-12-26 — Flavoured Schur indices of dual line pairs
+
+The [line comparison](../algorithms/duality_20261225/schur/README.md) uses a cyclic integral on the spherical double affine Hecke algebra. A [uniform lower bound](../algorithms/duality_20261225/schur/UNIQUE.md) forces its normalized duality. This gives the defining and spinor tests in all ranks, including the independent [42 direct comparisons](../algorithms/duality_20261225/schur/lines.txt) over types A–E. The bulk equality for the signed pair is an input from [Huang, Ren and Wang](https://arxiv.org/abs/2611.34487). Score unchanged.
+
+## 2026-12-26 — The two-graviton threshold at level 64
+
+[Residue ranks and odd translation](../algorithms/duality_20261225/diagonal/EARLIER.md) give $97\to63\to63$, $113\to79\to78$ and $121\to87\to86$ in the specified signs at 62, 64 and 66. The indicated excited block coefficient is excluded on the first kernel through 62. At 68 independent scalar polarization raises the bound before translations to 270. The construction at excitation $m\ge2$ starts at $42+20m$. [Exact matrices](../algorithms/duality_20261225/diagonal/earlier.txt). Score unchanged.
+
+## 2026-12-26 — Exact scalar power for the three-colour tower
+
+The [companion-matrix residue](../algorithms/duality_20261225/diagonal/RESIDUE.md) fixes the classical threshold admixture for all excitations and graviton powers. At level 68 the coefficient is $-11/729$. The pure restriction needs one more central scalar. [Graph ranks, insertion and residue checks](../algorithms/duality_20261225/diagonal/residues.txt). Score unchanged.
+
+## 2026-12-26 — The second image at 68 in three colours
+
+The [classical correction](../algorithms/duality_20261225/diagonal/REGULAR.md) absorbs a term that no product of translated quadratics can absorb. This gives [$716\to682\to681$](../algorithms/duality_20261225/diagonal/SHORT.md) on the specified undotted source across both signs. The same argument gives a second image for every positive excitation at $48+20m$, with 66 flavour components at 68 and 396 at 72 before odd translations. [Replay](../algorithms/duality_20261225/diagonal/regular.txt). Score unchanged.
+
+## 2026-12-26 — Local spectra and instantons
+
+The [rank-four calculation](../algorithms/duality_20261225/level34/README.md) gives agreement through level 34 at all 91,327 charge positions for states and for protected products after division. The [growing charge range](../algorithms/duality_20261225/window/README.md) gives one primitive at $4r+14$ and the [support calculation](../algorithms/duality_20261225/scalar/LOCUS.md) identifies the rank-four collision locus. [Two-loop tests in three colours](../algorithms/duality_20261225/finite/TWO.md) and the [connected cubic calculation](../algorithms/quantum_fortuity_20261224/connected/README.md) keep track of products and independent generators. The [integrated four-point calculation](../algorithms/duality_20261225/fourpoint/README.md) derives the classical-group lattice modes at every charge from the sphere measures. It leaves the nonperturbative supercharge open. Score unchanged.
+
 ## 2026-12-25 — The relations between extending operators
 
 At four colours in the sum-of-cubes theory the [generalized Konishi calculation](../algorithms/quantum_fortuity_20261224/massey/ANOMALY.md) gives two independent relations lost at every higher colour dimension. [Secondary products](../algorithms/quantum_fortuity_20261224/massey/README.md) give 15 primitive singlets at level 14 and 11 doublets at level 15. The full counts in these charge sectors are 36 and 20 primitive fortuitous multiplets. At level 18 the [mixed first and second orders](../algorithms/quantum_fortuity_20261224/massey/SECOND.md) account for 16 of the known 105. Nine are detected on the leading row. Seven more appear after subtracting a product completion. [Input, output and colour checks](../algorithms/quantum_fortuity_20261224/massey/receipt.txt). Score unchanged.

@@ -1,0 +1,77 @@
+d 1 items 2 lengths 3
+d 2 items 4 lengths 25
+d 3 items 7 lengths 129
+d 4 items 12 lengths 654
+d 5 items 19 lengths 2634
+d 6 items 29 lengths 8718
+d 7 items 42 lengths 22762
+d 8 items 60 lengths 54447
+d 9 items 83 lengths 120073
+d 10 items 113 lengths 266385
+collected B 1 1
+collected B 2 3
+collected B 3 7
+collected B 4 15
+collected B 5 30
+d 2 items 3 lengths 13
+d 4 items 8 lengths 283
+d 6 items 19 lengths 3667
+d 8 items 41 lengths 33557
+d 10 items 83 lengths 182861
+collected C 1 2
+collected C 2 5
+collected C 3 11
+collected C 4 22
+collected C 5 42
+PASS first nonzero cycle difference at third order
+nonzero cycle differences [(3, 3), (4, 5), (5, 7)]
+cycle sha256 9c8ce4a31a6caab84c22a36c802a5e81bad6aa3cd674a7dd3a534d896607c41c
+PASS off balance leading term at fourth order
+off balance nonzero 5 ordered representatives
+ALL PASS 5 8
+d 1 items 2 lengths 3
+d 2 items 4 lengths 25
+d 3 items 7 lengths 129
+d 4 items 12 lengths 654
+d 5 items 19 lengths 2634
+d 6 items 30 lengths 10884
+d 7 items 45 lengths 32656
+d 8 items 67 lengths 88325
+d 9 items 96 lengths 208041
+d 10 items 136 lengths 494917
+d 11 items 188 lengths 1013387
+d 12 items 258 lengths 2018884
+d 13 items 347 lengths 3704862
+d 14 items 463 lengths 6933730
+d 15 items 609 lengths 12366362
+d 16 items 795 lengths 21285979
+collected B 1 1
+collected B 2 3
+collected B 3 7
+collected B 4 15
+collected B 5 30
+collected B 6 58
+collected B 7 105
+collected B 8 186
+d 2 items 3 lengths 13
+d 4 items 8 lengths 283
+d 6 items 19 lengths 3667
+d 8 items 41 lengths 33557
+d 10 items 83 lengths 182861
+d 12 items 160 lengths 931490
+d 14 items 295 lengths 3450920
+d 16 items 526 lengths 12079325
+collected C 1 2
+collected C 2 5
+collected C 3 11
+collected C 4 22
+collected C 5 42
+collected C 6 77
+collected C 7 135
+collected C 8 231
+PASS first nonzero cycle difference at third order
+nonzero cycle differences [(3, 3), (4, 5), (5, 7), (6, 11), (7, 15), (8, 22)]
+cycle sha256 8d7d71a946fe8f6014e4eee37f1bbd15c6ae080976dd79b401a098f7582905e3
+PASS off balance leading term at fourth order
+off balance nonzero 31 ordered representatives
+ALL PASS 8 21

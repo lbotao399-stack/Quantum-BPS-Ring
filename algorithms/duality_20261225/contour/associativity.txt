@@ -1,0 +1,2 @@
+two commuting scalar quadratics 210 90 84 6
+weights [(1, 3, 3), (2, 2, 3), (2, 3, 2), (3, 1, 3), (3, 2, 2), (3, 3, 1)]

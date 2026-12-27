@@ -1,0 +1,7 @@
+# Test a direct diagonal map for all simple gauge algebras
+
+[Terminal comparison](TERMINAL_TEST.md) · [The one-pair action](../orthogonal_descent_20261219/FIRST.md#A-trace-identity-from-root-derivatives)
+
+Use three scalar first jets $X,Y,Z$ in cyclic order. Fix a regular diagonal $X$ and leave $L,M$ and the diagonal parts of $Y,Z$ arbitrary. Test a Wick contraction between opposite roots of $Y,Z$ with antisymmetric coefficient given by the native supercharge pair on those roots divided by their evaluation on $X$. The prediction is that this operation kills **every** terminal equation and is multiplicative on invariants, giving ordinary diagonal evaluation on symmetrized traces. For the scalar pair perpendicular to $X$ test the two-root term against the equivariance identity, including non-simply laced roots. Test the colour tensor in a root and a matrix basis and check the wrong sign and omission of the double contractions. Determine whether poles at root hyperplanes actually occur.
+
+For the converse check the nonlinear substitution of $X+Y^{2d-1}$ for $X$ in the full one-second-jet equations of the signed groups. The variation of the classical commutator generates a derivative of the odd power. Test cancellation of the derivative across the quantum pair, including the projection onto skew matrices. This would avoid assuming a separate higher-current or marked-product comparison for the leading relations.

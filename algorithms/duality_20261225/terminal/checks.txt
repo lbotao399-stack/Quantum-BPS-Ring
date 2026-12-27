@@ -1,0 +1,72 @@
+A 3 matrix tensor and odd-power tests 144
+A 3 identities, nonzero pair, required double 40 30 25
+  X split, pair, doubly contracted split -640 640 0
+  YZXX split, pair, doubly contracted split -17280 17280 5760
+  XXYXZYZ split, pair, doubly contracted split -757760 757760 189440
+B 3 matrix tensor and odd-power tests 2088
+B 3 identities, nonzero pair, required double 40 25 18
+  X split, pair, doubly contracted split -400 400 0
+  YZXX split, pair, doubly contracted split -24480 24480 4320
+  XXYXZYZ split, pair, doubly contracted split -1326080 1326080 284160
+C 3 matrix tensor and odd-power tests 2088
+C 3 identities, nonzero pair, required double 40 25 18
+  X split, pair, doubly contracted split -320 320 0
+  YZXX split, pair, doubly contracted split -7920 7920 3600
+  XXYXZYZ split, pair, doubly contracted split -449920 449920 118400
+D 4 matrix tensor and odd-power tests 3712
+D 4 identities, nonzero pair, required double 36 22 15
+  X split, pair, doubly contracted split -720 720 0
+  YZXX split, pair, doubly contracted split -104000 104000 20800
+plane shifts: tested, shortened, retained negative columns 21270 18990 65268
+systems 930 independent rows 7095
+13 9 6 R_c 1 negative {-2: '-2'}
+14 10 7 R_c 1 negative {-2: '-10/3'}
+21 14 11 R_c 5 negative {-2: '-2059/886'}
+30 19 16 R_c 9 negative {-2: '-209002451/113429831'}
+quadratic coefficient tests of degrees 1,2,3 [13, 85, 377]
+plane coefficient 3 terms, with all six markers 472 1
+plane coefficient 4 terms, with all six markers 2839 20
+plane coefficient 5 terms, with all six markers 14389 194
+plane coefficient 6 terms, with all six markers 64317 1290
+degree, fields, shear rank, with radial term, dual evaluation
+4 112 40 41 24
+6 264 84 85 720
+8 480 144 145 40320
+10 760 220 221 3628800
+12 1104 312 313 479001600
+14 1512 420 421 87178291200
+16 1984 544 545 20922789888000
+18 2520 684 685 6402373705728000
+20 3120 840 841 2432902008176640000
+f07999114d6098d72a9897a1c621a05b4533d896fee6f09e41026adf142a6bfd so7_window_20261221/level30/data/native.csv.gz
+SO7/Sp3 through 30 native,magnetic,states,hit_native,hit_magnetic,hits 2667 2382 256901 54 54 64
+newest levels [(27, 19632, 0), (28, 22086, 0), (29, 53868, 0), (30, 78456, 0)]
+2fe899fc9bf31fef18139e54e28952718ddbabe633cb784724df988ad84a090b so9_sp4_33_20261221/data/native.csv.gz
+8fac64b7a219dede24f81a9f712755b9300c1ac1a88676480286e40cffc1dee4 duality_20261225/level34/data/physical.csv.gz
+SO9 level34 physical, states, hit_positions, hits 360 687495 171 1551
+SO9/Sp4 through 33 native,magnetic,states,hit_native,hit_magnetic,hits 4326 3683 1399392 1080 889 5313
+newest levels [(30, 210180, 745), (31, 201036, 726), (32, 202041, 927), (33, 406152, 1356)]
+SO9/Sp4 through34 magnetic, states, hit_positions, hits 4043 2086887 1060 6864
+38e7a277659cd3e3a91095f8bf063a27f49c61013586bf30fbb2a73507e9e74b su3_window_20261221/level36/data/fates.csv.gz
+SU3 through 36 native,magnetic,states,hit_native,hit_magnetic,hits 7261 4875 147736 0 0 0
+newest levels [(33, 14454, 0), (34, 16785, 0), (35, 19350, 0), (36, 22195, 0)]
+710e616611bdd978bbb841372209f4232f0c10a9aebdb658db2a51e9369c72e6 su4_window_20261221/level31/data/su4-31.csv.gz
+SU4 through 31 native,magnetic,states,hit_native,hit_magnetic,hits 5975 3739 621271 0 0 0
+newest levels [(28, 69270, 0), (29, 90000, 0), (30, 114371, 0), (31, 145428, 0)]
+d329f3ecb994944542f93b8ea93b7a38aafaaa53949c5f8f14933645450af80e su5_window_20261222/data/native.csv.gz
+SU5 through 27 native,magnetic,states,hit_native,hit_magnetic,hits 4013 2529 586544 0 0 0
+newest levels [(24, 61906, 0), (25, 89394, 0), (26, 128187, 0), (27, 182074, 0)]
+a3dfed21f7f0e1f2241b4cd624f4c9b7241765ab43bf8c9a9df8888c1591ca53 so8_window_20261222/data/native.csv.gz
+SO8 sign 1 through 24 native,magnetic,states,hit_native,hit_magnetic,hits 1233 1137 55424 1 1 1
+newest levels [(21, 9534, 0), (22, 12486, 0), (23, 8904, 0), (24, 13742, 1)]
+SO8 sign -1 through 24 native,magnetic,states,hit_native,hit_magnetic,hits 1188 1113 48965 0 0 0
+newest levels [(21, 8056, 0), (22, 11451, 0), (23, 8760, 0), (24, 12236, 0)]
+SO8 primitive CC_6 total, scalar 92 10
+separate cycle sums through 36: 8/8
+signed 3 j=60,90,120 8623314 342891847 2421355454
+signed 4 j=60,90,120 167904678 13694493958 340803953916
+signed 5 j=60,90,120 1124163583 240395723765 14384974654755
+signed 6 j=60,90,120 3596925920 2122262120032 265597492199250
+signed 8 j=60,90,120 9560047890 30741942415883 15715816237923847
+signed 12 j=60,90,120 11560269598 132277433451835 502579826265770794
+signed 20 j=60,90,120 11563504156 140947771018319 860830407690589146

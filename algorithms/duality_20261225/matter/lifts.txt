@@ -1,0 +1,3 @@
+electric quartic projection 36 2601 36
+E6 null fields: adjoint and stress tensor; level -2 control nonzero
+magnetic outgoing minor 54 rank 4

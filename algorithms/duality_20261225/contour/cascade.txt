@@ -1,0 +1,55 @@
+rational chart 322 189 133 131 2
+symbol 69 514 67
+two columns
+[  -24729705/26519,   -15497539200/5383357]
+[-409058936/397785, -583102693888/48450213]
+251 source, target, map, joint 65 189 122 244
+239 source, target, map, joint 65 189 122 244
+rational rank 244
+quadratic contour 20 12 16 67 2 65
+[4/70875,  -4/1575]
+[      0, -16/4725]
+determinant -64/334884375
+common recipes 67
+2 DCC-8 7 7 5 2
+3 FCC-10 30 10 9 1
+3 EDCB-12 69 57 55 2
+3 FCCB-12 77 59 57 2
+3 FDCA-12 161 107 105 2
+4 FECB-14 322 133 131 2
+rank two 142 nonempty, [(('CBBB', 7), 1), (('DCC', 8), 1)]
+3 FCC-10 DCC-8 rank 1
+[  8/45]
+[256/45]
+4 FECB-14 FCC-10 rank 1
+[0, 375/29]
+3 EDCB-12 DCC-8 rank 2
+[0, 1/12]
+[1,    0]
+4 FECB-14 EDCB-12 rank 1
+[0, -20480/29]
+[0,  -7680/29]
+3 FCCB-12 DCC-8 rank 2
+[0, 1/12]
+[1,    0]
+4 FECB-14 FCCB-12 rank 1
+[0, 4480/87]
+[0,  560/29]
+3 FDCA-12 DCC-8 rank 2
+[-1/4,  2/9]
+[   0, 64/9]
+4 FECB-14 FDCA-12 rank 1
+[0,      0]
+[0, 150/29]
+quadratic 251 46f4877179f4533a6c9f6749d7c74159233c913b8130adf9d55705cba58ea8af
+quadratic 239 462b433905596e19bf6269eadac5e85f2ad3ac3caa2c19391d12bab062607397
+exchange 6762 entries
+[-16/35,  -3/5, -48/5]
+[ -1/10, -7/20,  7/10]
+[ -9/14,   1/4,   1/2]
+constant EECB-14 19 0 19
+constant FDCB-14 54 0 54
+constant FEBB-14 47 0 47
+constant FECA-14 68 5 63
+constant FECB-14 322 24 298
+zero constant restriction 135

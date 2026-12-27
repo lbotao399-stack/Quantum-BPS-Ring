@@ -1,0 +1,7 @@
+all diagram tuples 3 7 843 trace recipes 22
+all diagram tuples 4 6 989 trace recipes 22
+all diagram tuples 5 5 786 trace recipes 22
+regular and lower degree A 1008
+regular and lower degree B 528
+regular and lower degree C 528
+regular and lower degree D 352

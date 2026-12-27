@@ -1,0 +1,10 @@
+# Can the physical product be fixed before sphere averaging?
+
+[Charge](PERTURBATIVE_TEST.md) · [Physical endpoints](../quantum_fortuity_20261224/PHYSICAL.md) · [Marked forests](../centralizer_20261222/CHAIN.md#marked-multiplication)
+
+Take the full separated expansion of two saturated singlets in undeformed four-dimensional $\mathcal N=4$ Yang–Mills. Test all saturated outputs in the same homogeneous local frame as for the charge. At power $m$ retain the maximum loss of field letters. Check whether this operation coincides with an unaveraged version of the ordered marked product at every order. Do not impose the splitting identity on separate nonsinglets as a physical hypothesis.
+
+* Check the predicted bound of $m$ letters lost, including components with zero outputs. Determine whether equality gives a forest of one-output trees on $n+1$ inputs at each positive order $n$, with free Taylor translation on spectators. Include contact and frame terms.
+* On the ordered side use a second free holomorphic spectator and derivatives of the auxiliary pair. Normalize the common heat-edge time and test whether all polynomial moments on the separation sphere arise this way. Prove factorization before averaging, checking convergence at extreme resistance ratios and the role of graphs without a surviving field.
+* Compare the two expansions by the split on singlet operators with scalar spectator words. For $n=1$ a single dotted fermion has zero split. Test whether the first derivative of a spectator detects it using two independent dotted species of the **same** colour. Check this test on both orders of the input lists, including repeated labels. Verify examples with nonzero product corrections on one tree and with disjoint trees where separate averaging fails.
+* For the other components of the product test the differentiated Ward identity up to homotopy, its regularity, and transport of the marked inputs. Separate the conclusions on the product of classes, regular product divisors, individual protected generators and two-point functions.

@@ -1,0 +1,26 @@
+exact modes 213444 Schur 0
+mode, response and signed trace formulas 5049
+rank 2 nonzero eight-mode monomials 1 potential coefficient -1/16
+rank 3 nonzero eight-mode monomials 148 potential coefficient -1/16
+maximal scalar power 1 top coefficient 6
+maximal scalar power 2 top coefficient 120
+maximal scalar power 3 top coefficient 5040
+maximal scalar power 4 top coefficient 362880
+mode integral 2 1 120
+mode integral 2 2 36
+Gaussian 2 1 5
+Gaussian 2 2 15/2
+mode integral 3 1 100800
+mode integral 3 2 30240
+mode integral 3 3 14400
+Gaussian 3 1 21/2
+Gaussian 3 2 105/2
+Gaussian 3 3 315/4
+mode integral 4 1 304819200
+mode integral 4 2 91445760
+mode integral 4 3 43545600
+mode integral 4 4 25401600
+Gaussian 4 1 18
+Gaussian 4 2 189
+Gaussian 4 3 945
+Gaussian 4 4 2835/2
