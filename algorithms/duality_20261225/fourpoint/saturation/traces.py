@@ -209,15 +209,15 @@ def evaluation(column, odd):
     return total
 
 
-def rows(r, odd):
-    vectors = basis(2 * r + 2, odd)
+def rows(r, odd, p=None):
+    vectors = basis(2 * (p or r) + 2, odd)
     loc = {v: i for i, v in enumerate(vectors)}
     a = []
     for v in vectors:
         row = {loc[k]: c for k, c in D2(v, r, odd).items()}
         a.append(row)
     start = [evaluation(v, odd) for v in vectors]
-    assert any(start)
+    assert any(start) or (odd and p == 1 and not start)
     return a, start
 
 
