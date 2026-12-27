@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Sharp degree of a product of single gravitons](duality_20261225/connection/RIGIDITY.md) · [Unbounded corrections at fixed colour](duality_20261225/connection/FIXED.md) · [Every positive order](duality_20261225/connection/STAR.md) · [Checks](duality_20261225/connection/LAST_CHECKS.md) | 2026-12-27 |
 | [A marked fifteen-plet killed by all positive scalar traces](duality_20261225/contour/origin/README.md) · [Ordered contour](duality_20261225/contour/ORDERED.md) · [Twenty projections](duality_20261225/contour/origin/CHECKS.md) | 2026-12-27 |
 | [Last Casimir and extreme baryons at all Schur points](duality_20261225/parent/JACK.md) · [Six-point discrepancies](duality_20261225/parent/CYCLE.md) · [Complete polynomials](duality_20261225/parent/SIX.md) | 2026-12-27 |
 | [Odd unitary tensor matter](duality_20261225/parent/README.md) · [Higgs residues](duality_20261225/parent/HIGGS.md) · [Orientifold chains](duality_20261225/parent/QUIVERS.md) · [Schur parity](duality_20261225/parent/SIGN.md) · [Baryon lifts](duality_20261225/parent/BARYON.md) · [Checks](duality_20261225/parent/CHECKS.md) | 2026-12-27 |

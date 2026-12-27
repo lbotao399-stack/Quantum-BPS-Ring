@@ -1,6 +1,6 @@
 # The full perturbative charge from its maximal dotted shifts
 
-[Question](../PERTURBATIVE_TEST.md) · [Cap calculation](CONTACTS.md) · [Physical product](PRODUCTS.md) · [All cubic trees](BINARY.md) · [State and product orders](RANKS.md) · [Instanton sectors](SECTORS.md) · [Tests](CHECKS.md)
+[Question](../PERTURBATIVE_TEST.md) · [Cap calculation](CONTACTS.md) · [Physical product](PRODUCTS.md) · [All cubic trees](BINARY.md) · [Sharp degree](RIGIDITY.md) · [Fixed rank](FIXED.md) · [State and product orders](RANKS.md) · [Instanton sectors](SECTORS.md) · [Tests](CHECKS.md)
 
 In undeformed four-dimensional $\mathcal N=4$ super Yang–Mills take the physical supercharge $Q=Q^4_-$ on the complete face saturating the free bound. Its coefficient with **maximal** increase of the two dotted counts was identified by [the jet current calculation](../../n4_current_20261221/README.md). The issue here is whether a smaller increase, possibly negative, can give an additional perturbative differential.
 
