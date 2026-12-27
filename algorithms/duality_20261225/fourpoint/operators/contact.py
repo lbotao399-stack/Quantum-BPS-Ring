@@ -175,7 +175,7 @@ def exception():
         x = [Q(2**i) for i in range(5)] + [Q(j, 7)]
         if not j:
             assert f(x) == -60 * prod(x[:5])
-        for z in range(-2, len(v) + 4):
+        for z in range(-2, 2 * len(v) + 4):
             t = 0
             for a in roots:
                 step = (z - 1) * dot(x, a) / 2
