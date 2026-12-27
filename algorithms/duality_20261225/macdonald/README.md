@@ -1,6 +1,6 @@
 # Flavour-refined Macdonald duality for every rank
 
-[Prediction](../MACDONALD_TEST.md) · [Proof of the orthogonal moment](HOOK.md) · [Checks](CHECKS.md) · [Giant gravitons](../giant/README.md)
+[Arbitrary even-size orthogonal moments](../elliptic/RANK.md) · [Prediction](../MACDONALD_TEST.md) · [Proof of the orthogonal moment](HOOK.md) · [Checks](CHECKS.md) · [Giant gravitons](../giant/README.md)
 
 For four-dimensional $\mathcal N=4$ Yang–Mills with $p=v=0$, the **unnormalized** indices of $SO(2N+1)$ and $USp(2N)$ agree for every $N$ and independent $q,t,u$. This gives the deformed Schur identity in [Ren and Huang](https://arxiv.org/abs/2507.11315v2), posed in [Huang, Ren and Wang, section 6, equation (6.1)](https://arxiv.org/abs/2611.34487v1). No relation $q=tu$ is imposed. Each paired partition contributes equally, although its two finite-rank moments are generally different.
 

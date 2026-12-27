@@ -1,6 +1,6 @@
 # One adjoint insertion from two shape identities
 
-[Original test](../COLUMN_TEST.md) · [Rank derivative](WRAPPING.md) · [Exact tests](COLUMNS.md) · [Index](README.md)
+[Arbitrary-size proof](RANK.md) · [Independent first wrapping](RESPONSE.md) · [Original test](../COLUMN_TEST.md) · [Rank derivative](WRAPPING.md) · [Exact tests](COLUMNS.md) · [Index](README.md)
 
 Use the [Macdonald integral](../macdonald/README.md) at $p=v=0$. The exterior square on the odd orthogonal side has character $e_2=(p_1^2-p_2)/2$, the symmetric square on the symplectic side $h_2=(p_1^2+p_2)/2$. Here $p_j$ denotes the defining power sum. The coefficient linear in $v$ after balancing is obtained by multiplying the adjoint insertion by $(1-t)(1-u)(1-tu/q)/(1-q)$. It suffices to compare the two insertions.
 

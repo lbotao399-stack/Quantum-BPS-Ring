@@ -1,6 +1,6 @@
 # The coefficient linear in the second scalar
 
-[Mixed expansion](README.md) · [Pieri reduction](PIERI.md) · [First wrapping](WRAPPING.md) · [Polynomial results](columns.txt)
+[Proof without the degree cutoff](RESPONSE.md) · [Mixed expansion](README.md) · [Pieri reduction](PIERI.md) · [First wrapping](WRAPPING.md) · [Polynomial results](columns.txt)
 
 With $p=tuv/q$ the coefficients of $u^i v$ and $uv^i$ agree at every rank for $0\le i\le10$. The derivative and the first scalar have unrestricted independent weights $q,t$. The [two identities](PIERI.md) are proved for this range by exact polynomial arithmetic. There is no assumption about the general elliptic transformation.
 

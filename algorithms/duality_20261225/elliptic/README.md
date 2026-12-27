@@ -9,11 +9,16 @@ $$
 $$
 In particular neither the powers of $t$ nor the towers of the derivative with fugacity $q$ have a cutoff. The [three-variable proof](../macdonald/README.md) also covers both axes at every degree. The [single-scalar expansion](../giant/BALANCE.md) covers a different range.
 
-For the [coefficient linear in one scalar](COLUMNS.md) a different argument gives
+The [coefficient linear in either scalar](RESPONSE.md) agrees to every order in the other,
 $$
- [u^i v]\big(I_{B_N}-I_{C_N}\big)\big|_{p=tuv/q}=0,\qquad 0\le i\le10,
+ [u^i v]\big(I_{B_N}-I_{C_N}\big)\big|_{p=tuv/q}=0,\qquad i\ge0 .
 $$
-and likewise with $u,v$ exchanged. [Splitting an exterior-square Pieri term](PIERI.md) reduces the problem at every order in $u$ to two identities on partitions. The [first orientifold wrapping](WRAPPING.md) gives the missing rank derivative. The [exact calculation](columns.txt) checks both identities through the required sizes. The [Macdonald commutator](COMMUTATOR.md) proves that the second follows from the first at every size. Proving the first for all partitions with two odd columns remains open.
+The [ordered Pieri paths](PIERI.md) and [Macdonald commutator](COMMUTATOR.md) reduce this to the odd orthogonal moment of a partition with two odd columns. There are two proofs.
+
+* [All even-size moments at finite rank](RANK.md) follow by appending a large rectangle and taking a [geometric progression limit](STRING.md). The [symmetric tensor Higgs residue](../parent/HIGGS.md) of an $\mathcal N=2$ unitary theory implements the limit. The surviving factor is a determinant sum on the unmatched contents. The proof applies to any number of odd columns.
+* [The first wrapping](WRAPPING.md) and [two extra variables](AUXILIARY.md) determine the derivative at zero rank parameter, also for any number of odd columns. For two such columns [the zeros and poles](../macdonald/ZEROS.md) and inversion recover the full rank dependence.
+
+Both start from [the stable integral](STABLE.md), proved by a [subset shift identity](SHIFTS.md) using [a pair residue](FUSION.md). The [order of vanishing at $q=1$](NONZERO.md) is half the number of odd columns. [Unbounded-height tests](HEIGHT.md) and [independent numerical and polynomial calculations](DETERMINANT_CHECKS.md) supplement the [earlier checks through $u^{10}v$](COLUMNS.md).
 
 ## What fails for individual insertions?
 
