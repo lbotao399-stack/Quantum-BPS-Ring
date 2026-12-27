@@ -1,6 +1,6 @@
 # Full index with one scalar and one derivative kept exact
 
-[Question](../ELLIPTIC_TEST.md) · [Ward equations](WARD.md) · [Reproduction](CHECKS.md) · [Macdonald limit](../macdonald/README.md) · [Expansion about one scalar](../giant/BALANCE.md)
+[Question](../ELLIPTIC_TEST.md) · [Ward equations](WARD.md) · [Reproduction](CHECKS.md) · [Macdonald limit](../macdonald/README.md) · [Expansion about one scalar](../giant/BALANCE.md) · [Derivative normal to Schur](../schur/winding/README.md)
 
 For $SO(2N+1)$ and $USp(2N)$, retain the scalar $t$ and derivative $q$ as independent variables. Expand in the remaining scalar weights $u,v$, setting the other derivative weight $p=tuv/q$. In the [full index problem, equation (8)](https://arxiv.org/abs/1005.4196), the following differences vanish identically as functions of $q,t$ **at every rank**.
 $$

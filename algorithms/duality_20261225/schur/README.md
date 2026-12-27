@@ -1,6 +1,6 @@
 # Electric and magnetic Schur indices with two lines
 
-[Question](../SCHUR_TEST.md) · [Trace and contours](TRACE.md) · [Uniqueness](UNIQUE.md) · [Independent computations](CHECKS.md) · [Sphere observable](../defect/README.md)
+[Question](../SCHUR_TEST.md) · [Trace and contours](TRACE.md) · [Uniqueness](UNIQUE.md) · [Independent computations](CHECKS.md) · [Sphere observable](../defect/README.md) · [Single adjoint line and the transverse derivative](winding/README.md)
 
 In four-dimensional $\mathcal N=4$ super Yang–Mills, take the Schur grading $s$ and the flavour fugacity $x$. Put $q=s^2,\ u=sx,\ v=s/x$. For $0<|s|<1,\ |s|<|x|<|s|^{-1}$ the **unnormalized** Wilson and magnetic line integrals of [Hatsuda, Lin and Okazaki](https://arxiv.org/abs/2502.18110), equations (3.6), (3.9), (4.133)–(4.134) and (5.53)–(5.54), satisfy
 $$

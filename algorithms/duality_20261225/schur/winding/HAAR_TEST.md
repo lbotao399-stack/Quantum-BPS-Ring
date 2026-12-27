@@ -8,4 +8,3 @@ $$
  =2\left\lfloor(2r-n)/2\right\rfloor .
 $$
 The prediction for the whole interval follows from inspecting pairs of coordinates of the Weyl vector. The fixed-winding calculation has already found a difference of two at $r=3,n=4$. Use the root lattice condition in addition to coordinate congruences and check with a separate character calculation.
-
