@@ -1,0 +1,5 @@
+# Charge one from the smooth instanton metric
+
+[Integrated mass insertion](GEOMETRY.md) · [Singlet spectrum](SINGLET.md) · [Symplectic special case](SATURATION.md)
+
+Test the leading stress four-point coefficient at charge one by the physical quartic interaction on the smooth centred one-instanton cone, including the sign for $G_2,F_4$. Avoid assumptions about instanton poles, small-instanton extensions on the sphere or S-duality in this independent calculation. Use the standard sigma-model expression of the four-fermion action in terms of the curvature, identifying any further assumptions on the measure and its scale by the elementary long-root embedding. Test that the transverse Euler form equals a normalized Chern number on the projective adjoint variety of complex dimension $2h^\vee-3$, using the hyperplane class divided by two to subtract the curvature of the flat cone model. Predict a universal factor and check independence of rank against unitary, orthogonal and symplectic smooth calculations. Seek a uniform comparison with the first weak coefficient of the mass residue. A zero of this Chern number need not exclude the eight-mode term.
