@@ -13,7 +13,7 @@ For the [coefficient linear in one scalar](COLUMNS.md) a different argument give
 $$
  [u^i v]\big(I_{B_N}-I_{C_N}\big)\big|_{p=tuv/q}=0,\qquad 0\le i\le10,
 $$
-and likewise with $u,v$ exchanged. [Splitting an exterior-square Pieri term](PIERI.md) reduces the problem at every order in $u$ to two identities on partitions. The [first orientifold wrapping](WRAPPING.md) gives the missing rank derivative. The [exact calculation](columns.txt) checks both identities through the required sizes. Their general proof is open.
+and likewise with $u,v$ exchanged. [Splitting an exterior-square Pieri term](PIERI.md) reduces the problem at every order in $u$ to two identities on partitions. The [first orientifold wrapping](WRAPPING.md) gives the missing rank derivative. The [exact calculation](columns.txt) checks both identities through the required sizes. The [Macdonald commutator](COMMUTATOR.md) proves that the second follows from the first at every size. Proving the first for all partitions with two odd columns remains open.
 
 ## What fails for individual insertions?
 

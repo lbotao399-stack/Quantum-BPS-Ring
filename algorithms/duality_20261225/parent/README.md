@@ -11,6 +11,13 @@ $$
 $$
 The involution reverses the baryons $a^{2j}b^{m-2j}\leftrightarrow a^{2N-2j}b^{1+2j}$. For the logarithmic weights $x,y$ it preserves $(m-1)x^2+(m+1)y^2$, the flavour quadratic form up to its common factor. The two [maximal Higgs residues](HIGGS.md) are the odd orthogonal and symplectic $\mathcal N=4$ indices with the same scalar weights. The residue calculation holds even with $p$ independent.
 
+## From Higgsing to local operators
+
+* [The two residues](HIGGS.md) give the common normalization at independent derivative weights. [The chain calculation](QUIVERS.md) proves the fixed-scalar comparison at all lengths, with a separate weight on every link.
+* [A flavour sign](SIGN.md) fixes fermion parity on all relative Schur cohomology. [The two first differentials](BARYON.md) remove $2L$ pairs above **every** power of the extreme baryon in one length-$L$ chain and none in the other.
+* [Power norms](OPE.md) and [four independent propagators](FOUR.md) lead to a [single Jack series](JACK.md) at any number of Schur points. The proof uses [open Pfaffian vectors](VECTOR.md) and [two endpoint contractions](ENDPOINTS.md).
+* [Arbitrary-rank cyclic coefficients](CYCLE.md) and [complete six-point polynomials](SIX.md) distinguish free correlators away from Schur kinematics. The [reproduction guide](CHECKS.md) separates the different index limits and gives the charge and correlation checks.
+
 ## Type A projection
 
 Write $(x;q)_\infty=\prod_{j\ge0}(1-xq^j)$ and use the elliptic gamma function

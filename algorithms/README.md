@@ -12,6 +12,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Last Casimir and extreme baryons at all Schur points](duality_20261225/parent/JACK.md) · [Six-point discrepancies](duality_20261225/parent/CYCLE.md) · [Complete polynomials](duality_20261225/parent/SIX.md) | 2026-12-27 |
+| [Odd unitary tensor matter](duality_20261225/parent/README.md) · [Higgs residues](duality_20261225/parent/HIGGS.md) · [Orientifold chains](duality_20261225/parent/QUIVERS.md) · [Schur parity](duality_20261225/parent/SIGN.md) · [Baryon lifts](duality_20261225/parent/BARYON.md) · [Checks](duality_20261225/parent/CHECKS.md) | 2026-12-27 |
 | [Unsigned counts from a twined index](duality_20261225/voa/PARITY.md) · [Generating two derivatives](duality_20261225/voa/SECOND.md) · [Cancellations and exact ranks](duality_20261225/voa/SECOND_CHECKS.md) | 2026-12-27 |
 | [First two Schur layers](duality_20261225/voa/FILTRATION.md) · [Commuting pairs with one fermion](duality_20261225/voa/HALL.md) · [Mixed Pfaffians](duality_20261225/voa/LIFT.md) · [Adjoint covariants](duality_20261225/voa/ADJOINT.md) · [Checks](duality_20261225/voa/JET_CHECKS.md) | 2026-12-27 |
 | [Schur algebra at every rank and weight](duality_20261225/voa/README.md) · [Common harmonic states](duality_20261225/voa/HODGE.md) · [Strong generation](duality_20261225/voa/STRONG.md) · [Four-dimensional inputs](duality_20261225/voa/PHYSICAL.md) · [Five points](duality_20261225/voa/PENTAD.md) · [Checks](duality_20261225/voa/CHECKS.md) | 2026-12-27 |
