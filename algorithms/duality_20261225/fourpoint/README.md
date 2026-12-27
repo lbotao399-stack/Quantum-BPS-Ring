@@ -15,6 +15,12 @@ For $SO(9)$ and $USp(8)$ the first nonzero coefficients after removing $e^{2\pi 
 
 The [comparison with a minuscule line](../defect/README.md) uses the unintegrated pole residues from this calculation. Its mass response probes an additional term at the magnetic equator.
 
+## Other operators and separated correlators
+
+* The [integrated matrix](operators/README.md) with two chiral polynomials of equal degree gives a separate lattice sum for each root orbit before the coupling Laplacian. For the [geometric extension](operators/NASH.md) every simple type and every invariant is allowed. [Odd orthogonal polynomials](operators/PFAFFIAN.md) test a scalar contact ambiguity. [Independent checks](operators/CHECKS.md).
+* In $USp(2r)$ at charge one the first action term on the transverse fermion modes has [degree eight](SATURATION.md). The [separated amplitude](SEPARATED.md) reproduces the first sphere coefficient for every characteristic polynomial. A [rank-one logarithm](LOG.md) shifts [many one-loop clusters](saturation/README.md), including all 85 scalar eigenvalues for dimension eight at ranks at least four.
+* For [dimension four](SINGLET.md) the [cyclicity test](CYCLIC.md) works in every simple type. The [smooth cone](CONE.md) supplies a separate curvature calculation of the stress coefficient and the vacuum weights. These shifts concern long multiplets. They give no BPS lifting matrix.
+
 ## Finite circle and dimensional reduction
 
 For the theory with an adjoint hypermultiplet the [unity blowup equation](BLOWUP.md) fixes two mass derivatives at every charge under the indicated pole and regularity hypotheses. The [coroot flux calculation](FLUX.md) yields the root selection rule independently of an extension over singularities. The second response agrees with a [finite-circle geometric calculation and all eleven charged sectors in a published $G_2$ spin table](CIRCLE.md). Dimensional reduction gives the same four-dimensional Coulomb terms. The proposed general blowup input and identification with the sphere measure are explicit assumptions.

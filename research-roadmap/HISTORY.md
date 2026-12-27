@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-27 — Operator matrices, contact terms and separated logarithms
+
+The [integrated matrix](../algorithms/duality_20261225/fourpoint/operators/README.md) at every charge obeys root–coroot exchange. The [geometric proof](../algorithms/duality_20261225/fourpoint/operators/NASH.md) covers all invariant polynomials subject to its extension assumptions. A [direct Pfaffian contour](../algorithms/duality_20261225/fourpoint/operators/PFAFFIAN.md) exhibits a scalar term fixed independently by the cubic and by triality. The [symplectic eight-fermion calculation](../algorithms/duality_20261225/fourpoint/SATURATION.md) gives [separated logarithms](../algorithms/duality_20261225/fourpoint/LOG.md) on unprotected states. The [spectral checks](../algorithms/duality_20261225/fourpoint/saturation/README.md) resolve all ranks through scalar length eight. [Quadratic products](../algorithms/duality_20261225/scalar/STATES.md) and [two successive restrictions](../algorithms/duality_20261225/contour/upstairs/README.md) distinguish actual states from the quotient. Score unchanged.
+
 ## 2026-12-27 — Unitary products at inverse couplings
 
 In three colours a [mixed product](../algorithms/duality_20261225/unitary/ZERO.md) at level 34 gains rank from 559 to 560 on multiplicities. The [Cartan constraints](../algorithms/duality_20261225/unitary/LINE.md) leave a single line. Under the weak and chiral Ward inputs the [full truncated multiplication](../algorithms/duality_20261225/unitary/README.md) agrees at generic inverse couplings through level 35 for three colours and 31 for four. The [four-plane collision](../algorithms/duality_20261225/unitary/MARKED.md#a-maximal-unitary-collision-inside-the-signed-groups) annihilates both signed axes. Score unchanged.
