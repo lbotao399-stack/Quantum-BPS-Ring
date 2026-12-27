@@ -1,0 +1,20 @@
+candidate 363 518381 2858838 eae9561a646dcfc4fff1dfe56583f368708459741e7a889d8f5b2838b6c3f42c
+triplet 365 516970
+lhs 358 742055
+shuffle -1 21512/3
+rhs -1 358 151852
+shuffle 1 23216/3
+rhs 1 358 149888
+four-variable identity proved 358
+double pole 17974/4788 7246/1338 7329/1338
+fused 25708/1616
+num 527447/72
+transport 96361/17394
+v 16924/3696 11397/2370 19433/3912
+three in one column 3099/1128
+endpoint difference 7749/1872
+regularity at the column lattice proved
+pp mp mm 522/137 3063/828 11849/3480
+A B 360/94 2667/828
+h terms 40/8 685/132
+all terminal identities proved
