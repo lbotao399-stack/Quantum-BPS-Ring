@@ -71,6 +71,8 @@ For generic $0<|t|<1$ the following two statements are **equivalent**.
 
 Indeed, at each fixed order the [length formula](LENGTH.md) gives entire functions of $\xi=t^{2N}$. A difference vanishing on infinitely many such points vanishes identically, since the points accumulate at zero. Comparing coefficients of $\xi^k$ gives (4). The converse follows from (3). Rationality then removes generic parameter restrictions coefficient by coefficient. This proves the necessity as well as the sufficiency of (94) in the orientifold paper, with its factor written in the transformed variable.
 
+At $k=1$ the [order-two lens beta integral](LENS.md) proves (4) with all fugacities independent subject only to balancing. Its two terms supply the two moving integrals. The beta evaluation supplies the disconnected orthogonal component. This fixes the linear coefficient at $\xi=0$ at every transverse degree.
+
 The [flavour-refined Macdonald proof](../macdonald/README.md) gives (4) at **every** wrapping number for $v=p=0$ and independent $q,t,u$. On the further specialization $q=tu$ this also follows from the [all-rank flavoured Schur theorem](https://arxiv.org/abs/2611.34487). There
 $$
  R_n=\frac{1-(tu)^n}{1-u^n},\qquad

@@ -45,3 +45,14 @@ Compute the brane series independently by direct Weyl expansion with the transfo
 ## Balance
 
 [balance.py](balance.py) tests the [closed obstruction and physical coefficients](BALANCE.md). The moment digest includes each nonzero difference of rank coefficients before substitution, recording the cycle type, binomial index and integer coefficients in increasing order. It is a check on the intermediate computation even when the answer vanishes. The sums count polynomial entries reached before discarding zeros. The short and extended checks both retain all ranks.
+
+## The first wrapping without a degree cutoff in the theorem
+
+For the [lens identity](LENS.md), run the following short check independently of the degree-eighteen run.
+
+~~~sh
+set -eo pipefail
+python3 -Bu lens.py | diff -u lens.txt -
+~~~
+
+The [receipt](lens.txt) was reproduced from an archive of commit `d6c1de0` with Python 3.13.2 and python-flint 0.9.0. At each of four sets of weights the calculation compares the two separate parent coefficients with the transformed integrals through degree eleven, using all 195 cycle types per group. One specialization uses $s=3$, outside the initial transformed chamber. The three gamma products are also checked by their logarithms, with the endpoint cancellation performed after summing plethystic powers. Doubling only $q$ with the other weights fixed first spoils the identity at degree six in each case. These are checks on the proof and its normalization. No extrapolation in degree is used.
