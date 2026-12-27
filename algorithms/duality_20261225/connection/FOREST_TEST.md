@@ -1,0 +1,7 @@
+# How large can the product of single gravitons be?
+
+[Two insertions](../contour/ORDERED.md) · [Current integrals](BINARY.md) · [Marked moments](MOMENTS.md)
+
+Test the following claims about the **ordered cochains**, separately from any induced state differential. For a binary bracketing of $m\ge2$ single gravitons in $\mathcal N=4$ Yang–Mills, the highest possible order is $2m-3$. If the flavour directions all lie in a common plane, test the stronger bound $m-1$. At the top degree, after suppressing the cubic vertices, predict a minimally rigid plane graph in the ordinary Laman sense. Check the rank of the full exterior system also for graphs that fail the count.
+
+For sharpness take two defining traces of degree $2m-2$ along the first two flavours, with one third-flavour translation on the first trace. Multiply successively on the right by $m-2$ quadratic traces in the third direction, each translated by both other flavours. Test the graph with a base edge and $m-2$ triangles sharing it, including all terms whose earlier derivatives land on later contracted fields. Predict the oriented momentum factor $m/(2(2m-2)!)$ at unit total first spectator momentum and equal transverse survivor momenta, before the remaining vertex and slot factors. Check the signs and colour tensor with actual finite-rank invariant traces. A result about one graph or about external colour sources does not suffice for sharpness of the full binary product. Seek an independent check using a different bracketing or a direct exterior and current calculation.
