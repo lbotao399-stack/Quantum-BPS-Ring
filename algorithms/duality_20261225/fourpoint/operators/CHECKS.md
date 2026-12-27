@@ -25,3 +25,22 @@ done
 * [oscillators.py](oscillators.py) evaluates whole alternating determinants on scaled Cartesian inputs and compares all output coordinates in aggregate, at three rational scales. Independently, for each size one through twelve and rank six, it checks self-adjointness in the Gaussian metric and the exact support on every pair. The final three tests integrate the original one-instanton factor $-\prod_i a_i^2/(1+a_i^2)$, with the north polynomial evaluated on the virtual bundle. In $x_i=2\sqrt y\,a_i$ the squared alphabet loses one formal letter of value $-4y$. Expand a Hermite determinant on bare alternants, remove vertical strips by the Schur rule, then integrate two determinants by one-dimensional monomial moments. All 798 coefficients through $y^{-6}$ agree including the vacuum subtraction. Ranks two through four and input degrees through $2r+2$ are included.
 * [weights.py](weights.py) gives the coefficient on the output basis vector. For example `matrix("C",4,(2,),(1,1))` gives the empty long dictionary and the eight short coefficients in (6). Keys 1 and 2 are the multipliers of $\tau$. Input and output are descending row lengths. The leading coefficient $2145/4096$ depends on this direction of the matrix. The vanishing of all odd charges is independent of normalization.
 * [giant.py](giant.py) compares the pair calculation, the two-variable coefficient, the binomial form of the published density, the centre weights, and the integer split. It uses 3,050 rational spectral arguments including multiplicities for all columns through twelve colours, at more points than the polynomial degree in each case. It checks the integer formula through $m=18$ at colours 3 through 25. The first two terms are compared directly with (12) of Brown–Dorigoni–Wen. The remaining rows check the polynomial degrees and leading coefficients in (15) by finite differences. The proof is valid for arbitrary integers in the stated ranges. In the cubic $SU(3)$ row the independent instanton coefficients in [Paul–Perlmutter–Raj, (3.26),(3.27)](https://arxiv.org/abs/2209.06639) divided by their free prefactor are $-27/16,135/128,-405/512,2835/4096$, respectively.
+
+## Odd generators and the subtraction
+
+A second clean archive at [10fdcad](https://github.com/lbotao399-stack/quantum-lifts-results/tree/10fdcadabf3eb569a6357b40b93273cb3af9b345/algorithms/duality_20261225/fourpoint/operators) gave both exact transcripts, exit status zero. Run with Python 3.13 and python-flint 0.9.0 as above.
+
+~~~sh
+set -eo pipefail
+for name in contact pfaffian
+do
+    python3 -Bu "$name.py" | diff -u "$name.txt" -
+done
+~~~
+
+| Calculation | Seconds | SHA-256 of standard output |
+|---|---:|---|
+| [Contact integrals](contact.txt) | 3.02 | `1b2e1543c8855cc15f1768bab49a0181c1755a3f9d8146b5d43f8dcc99c8fc67` |
+| [Pfaffian prescription](pfaffian.txt) | 12.41 | `6efb354952e2657f97dc6ab2b0873e04dacdb022a2edfc1367fd664d032ebcc9` |
+
+[The contact calculation](CONTACT.md) checks the spinor and Cartesian models against the root orbits, including the full polynomial in the rescaling parameter. [The contour calculation](PFAFFIAN.md) checks the trace pairing, the displaced local integrals and the assembly of the scalar subtraction. The finite checks do not certify the [extension theorem](NASH.md) or select a physical small-instanton measure.

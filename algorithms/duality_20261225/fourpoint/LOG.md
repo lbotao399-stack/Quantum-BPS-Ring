@@ -12,7 +12,7 @@ The conjugate instanton is separate. The trace includes one highest internal wei
 
 ## Which fields attain the bound?
 
-A two-point function of dimension $n$ cannot contribute below power $2r+2-n$ by [the component bound](SATURATION.md#counting-all-fluctuation-components). At equality the exact fermions occur only in the minimal external profiles, through the eight components $\zeta^A_\alpha(x)$ at a site. This follows for the linear gaugino as well as the scalar from the projected ADHM column. The curvature has no modes at this order. All sixteen exact modes are necessary. Hence **both** sites must supply all eight available there. Their product is neutral. At charge $J\ge0$ each further mode has charge at most $1/2$. At a single site
+A two-point function of dimension $n$ cannot contribute below power $2r+2-n$ by [the component bound](SATURATION.md#counting-all-fluctuation-components). At equality the exact fermions occur only in the minimal external profiles, through the eight components $\zeta^A_\alpha(x)$ at a site. This follows for the linear gaugino as well as the scalar from the projected ADHM column. The curvature has no modes at this order. All sixteen exact modes are necessary. For each flavour $A$ the two rows at one point span a two-plane in its four exact modes. Stacking the two sites and subtracting the first two rows from the last gives the determinant $\det(x_2-x_1)$ in the translation frame with rows $(1,x_i)$, nonzero at distinct Euclidean points. Hence **both** sites must supply all eight available there. Their product is neutral. At charge $J\ge0$ each further mode has charge at most $1/2$. At a single site
 $$
  8+2J\le\#\{\text{external modes}\}\le 2n.
 $$

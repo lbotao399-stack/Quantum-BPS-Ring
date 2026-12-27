@@ -2,11 +2,15 @@
 
 [Duality tests](../../README.md) · [Stress-tensor calculation](../README.md) · [Instanton poles](POLES.md) · [Selection rules](PAIRS.md) · [Determinants](GIANT.md) · [Checks](CHECKS.md)
 
-Consider four-dimensional $\mathcal N=4$ Yang–Mills. Insert a chiral half-BPS polynomial at the north pole and an antichiral one of the same dimension at the south pole. Differentiate twice in the physical mass of the adjoint hypermultiplet at mass zero. This gives the integrated correlator with two stress-tensor multiplet insertions in the prescription below. For defining trace polynomials the complete **matrix**, including every instanton number, transforms under
+Consider four-dimensional $\mathcal N=4$ Yang–Mills. Insert a chiral half-BPS polynomial at the north pole and an antichiral one of the same dimension at the south pole. Differentiate twice in the physical mass of the adjoint hypermultiplet at mass zero. This gives the integrated correlator with two stress-tensor multiplet insertions in the prescription below. With the insertions specified below the complete **matrix**, including every instanton number, transforms under
 $$
  (G,\tau)\ \longmapsto\ ({}^LG,-1/(n_{\mathfrak g}\tau)).
 $$
-Here ${}^LG$ exchanges roots and coroots, and $n_{\mathfrak g}$ is the long to short squared-length ratio. The result covers $U(N),SU(N),SO(2r+1),USp(2r)$ and the defining trace subalgebra of $SO(2r)$. We do not include a single Pfaffian or extended operators sensitive to the global form. The coupled transformation is a consequence of the localized instanton integrals. It is not used to reconstruct missing modes.
+Here ${}^LG$ exchanges roots and coroots, and $n_{\mathfrak g}$ is the long to short squared-length ratio. The calculation uses the localized instanton integrals without assuming the transformation. It concerns local polynomials, independently of the global form.
+
+* The [direct contours](POLES.md) cover defining traces in $U(N),SU(N),SO(2r+1),USp(2r)$ and $SO(2r)$.
+* The [geometric measure](NASH.md) covers **every invariant polynomial in every simple algebra**. Its physical identification at singular instantons is an additional input. The [contact variety formula](CONTACT.md) computes its matrix, including the fifth-degree generator of $E_6$.
+* For [one Pfaffian times even traces](PFAFFIAN.md) the raw virtual Euler ratio adds the sum of reciprocal divisors at each charge on the odd sector. Removing that term agrees with the geometric measure and with independent symmetry tests in $D_3,D_4$.
 
 For example, take the Schur polynomials on the squared Cartan eigenvalues at rank four. Take input $(2)$ and output $(1,1)$ and divide the off-diagonal matrix element by the free squared norm of the **output**, as for the coefficient of a linear operator. The connected mass responses satisfy
 $$
@@ -33,7 +37,7 @@ Let $P(b)$ be the discriminant in $b=\sqrt{2yn_{\mathfrak g}}\,a$ and $f_d$ the 
 $$
  \exp(-\partial_b^2/4)\big(P(b)f_d(b)\big).
 $$
-Indeed the Gaussian heat operator gives the monic Hermite polynomials. It preserves alternation and the lower terms are divisible by $P$. Every alternating polynomial is of this form before projection. Use the full Cartan, or the trace-zero hyperplane in type $A$. This proves orthogonality to all lower polynomials. In $D$ the even part is also orthogonal to the missing odd part by a single sign flip.
+Indeed the Gaussian heat operator gives the monic Hermite polynomials. It preserves alternation and the lower terms are divisible by $P$. Every alternating polynomial is of this form before projection. Use the full Cartan, or the trace-zero hyperplane in type $A$. This proves orthogonality to all lower polynomials. In type $D$ the even and odd parts are mutually orthogonal by a single sign flip.
 
 For each positive root $\alpha$ expand in the parallel variable $\sqrt{n_\alpha y}\,\alpha\cdot a$. Only odd Hermite levels $n$ occur. The perpendicular degrees are exactly $|\Delta^+|+d-n$ and hence different $n$ cannot pair, even if the other parallel variable is translated. Denote by $w_n(g,f)$ the resulting pairing at level $n$ summed over positive roots of **one length**, dividing by the Gaussian norm of $P$ squared. For the same orbit set
 $$
@@ -42,7 +46,7 @@ $$
 $$
 The second term comes from the vacuum denominator. The sum is finite. Equivalently scale the Cartesian component in the root direction by $z$ on the top polynomial $P f_d$, sum over this orbit of positive roots, and pair its $z^n$ coefficient in the top oscillator degree with $P g_d$. This gives $w_n(g,f)$. Only the top degree of the substitution enters.
 
-In the [pole calculation](POLES.md) all terms of lower degree vanish against $g$. The constant times $f$ cancels against the vacuum derivative. In the shifted terms we have precisely the same translated discriminant as [in the vacuum transform](../UNITARY.md#reduction-to-one-coordinate), now multiplied by the **translated** $f$. Its perpendicular coefficients are unchanged. Hence the same one-variable transform applies separately to each of (3), including the derivative of the entire shifted polynomial. The Hermite quotient from polynomial division has smaller degree than the testing Hermite polynomial, exactly as in the vacuum calculation. The two-point orthogonality at the inactive pole is essential to this step.
+In the [pole calculation](POLES.md) or its [geometric extension](NASH.md) all terms of lower degree vanish against $g$. The constant times $f$ cancels against the vacuum derivative. In the shifted terms we have precisely the same translated discriminant as [in the vacuum transform](../UNITARY.md#reduction-to-one-coordinate), now multiplied by the **translated** $f$. Its perpendicular coefficients are unchanged. Hence the same one-variable transform applies separately to each of (3), including the derivative of the entire shifted polynomial. The Hermite quotient from polynomial division has smaller degree than the testing Hermite polynomial, exactly as in the vacuum calculation. The two-point orthogonality at the inactive pole is essential to this step.
 
 ## The complete lattice
 
