@@ -1,0 +1,6 @@
+twice D2 on quadratic singlet 72
+support 14714
+reflection 1 16922 squared length 1701/32
+once 44346 D2 expectation -32/15
+reflection -1 7560 squared length 189/32
+once 9864 D2 expectation 264/5

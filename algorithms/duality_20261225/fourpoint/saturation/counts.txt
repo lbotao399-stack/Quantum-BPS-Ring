@@ -1,0 +1,5 @@
+rank 2 length 6 physical 17 2 stable 21 2
+rank 3 length 8 physical 71 9 stable 76 9
+rank 4 length 10 physical 199 30 stable 204 30
+rank 5 length 12 physical 476 75 stable 481 75
+rank 6 length 14 physical 1007 172 stable 1012 172

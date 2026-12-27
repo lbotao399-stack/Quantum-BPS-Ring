@@ -1,0 +1,13 @@
+A determinant (-122880)*x^2 cyclic 11796480*x^6 + (-40304640)*x^5 + (-92405760)*x^4 + 431554560*x^3 + (-271319040)*x^2 + (-176947200)*x
+BD determinant (-245760)*x^2 + 491520*x cyclic 11796480*x^6 + (-130744320)*x^5 + 61931520*x^4 + 3609722880*x^3 + (-13676052480)*x^2 + 17600348160*x + (-6936330240)
+C determinant (-61440)*x^2 + (-61440)*x cyclic 11796480*x^6 + 4915200*x^5 + (-140083200)*x^4 + 2949120*x^3 + 466452480*x^2 + (-76677120)*x + (-406978560)
+unitary moving residues 3 13
+orthogonal fixed and moving residues 5 24 cut ratio 4165/6912
+A2 three channels -34560 41472
+D4 three channels -92160 308736
+G2 three channels -51200 106752
+F4 three channels -172800 790272
+E6 three channels -276480 1486080
+E7 three channels -552960 3520512
+E8 three channels -1382400 10160640
+symplectic leading sphere coefficients 2 15

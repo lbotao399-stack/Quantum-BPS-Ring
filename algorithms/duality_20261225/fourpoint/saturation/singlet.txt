@@ -1,0 +1,53 @@
+A2 symmetric square [('2', 27), ('-3', 8), ('-6', 1)] power in 1/y 0 sphere -9/16 trace -19/2 inactive 0
+denominator x^3 + (-118)*x^2 + 2352*x + 34560
+numerator divided by sphere 152/9*x^2 + (-42704/21)*x + 53376
+A3 symmetric square [('2', 84), ('-2', 20), ('-4', 15), ('-8', 1)] power in 1/y 0 sphere -45/64 trace -2985/784 inactive 0
+A4 symmetric square [('2', 200), ('-2', 75), ('-5', 24), ('-10', 1)] power in 1/y 0 sphere -105/128 trace -417/224 inactive 0
+A5 symmetric square [('2', 405), ('-2', 189), ('-6', 35), ('-12', 1)] power in 1/y 0 sphere -945/1024 trace -925/896 inactive 0
+A6 symmetric square [('2', 735), ('-2', 392), ('-7', 48), ('-14', 1)] power in 1/y 0 sphere -2079/2048 trace -15675/25088 inactive 0
+A7 symmetric square [('2', 1232), ('-2', 720), ('-8', 63), ('-16', 1)] power in 1/y 0 sphere -9009/8192 trace -23127/57344 inactive 0
+A8 symmetric square [('2', 1944), ('-2', 1215), ('-9', 80), ('-18', 1)] power in 1/y 0 sphere -19305/16384 trace -11765/43008 inactive 0
+A9 symmetric square [('2', 2925), ('-2', 1925), ('-10', 99), ('-20', 1)] power in 1/y 0 sphere -328185/262144 trace -1581/8192 inactive 0
+B3 symmetric square [('2', 168), ('-3', 27), ('-4', 35), ('-10', 1)] power in 1/y 0 sphere -21/64 trace -99/112 inactive 0
+denominator x^4 + (-250)*x^3 + 18480*x^2 + (-353280)*x + (-3686400)
+numerator divided by sphere 132/49*x^3 + (-32104/49)*x^2 + 2379200/49*x + (-55142400/49)
+B4 symmetric square [('2', 495), ('-4', 126), ('-5', 44), ('-14', 1)] power in 1/y 0 sphere -135/256 trace -375/784 inactive 0
+denominator x^4 + (-350)*x^3 + 37168*x^2 + (-1120256)*x + (-8601600)
+numerator divided by sphere 400/441*x^3 + (-1478560/4851)*x^2 + 50748160/1617*x + (-78336000/77)
+B5 symmetric square [('2', 1144), ('-4', 330), ('-7', 65), ('-18', 1)] power in 1/y 0 sphere -10395/16384 trace -13185/53248 inactive 0
+B6 symmetric square [('2', 2275), ('-4', 715), ('-9', 90), ('-22', 1)] power in 1/y 0 sphere -23205/32768 trace -5457/39424 inactive 0
+B7 symmetric square [('2', 4080), ('-4', 1365), ('-11', 119), ('-26', 1)] power in 1/y 0 sphere -1615005/2097152 trace -135737325/1622147072 inactive 0
+B8 symmetric square [('2', 6783), ('-4', 2380), ('-13', 152), ('-30', 1)] power in 1/y 0 sphere -6932277/8388608 trace -52603749/976224256 inactive 0
+B9 symmetric square [('2', 10640), ('-4', 3876), ('-15', 189), ('-34', 1)] power in 1/y 0 sphere -943718391/1073741824 trace -332818695/9126805504 inactive 0
+B10 symmetric square [('2', 15939), ('-4', 5985), ('-17', 230), ('-38', 1)] power in 1/y 0 sphere -996890895/1073741824 trace -329419935/12830375936 inactive 0
+C2 symmetric square [('2', 35), ('-1', 14), ('-4', 5), ('-6', 1)] power in 1/y 1 sphere -15/32 trace -300/49 inactive 0
+C3 symmetric square [('2', 126), ('-1', 90), ('-5', 14), ('-8', 1)] power in 1/y 2 sphere -315/512 trace -125/56 inactive 0
+denominator x^4 + (-200)*x^3 + 10912*x^2 + (-92288)*x + (-1228800)
+numerator divided by sphere 1600/441*x^3 + (-312320/441)*x^2 + 5754880/147*x + (-23674880/49)
+C4 symmetric square [('2', 330), ('-1', 308), ('-6', 27), ('-10', 1)] power in 1/y 3 sphere -945/1024 trace -225/176 inactive 0
+denominator x^4 + (-250)*x^3 + 17520*x^2 + (-234240)*x + (-1843200)
+numerator divided by sphere 320/231*x^3 + (-25472/77)*x^2 + 1710080/77*x + (-24268800/77)
+C5 symmetric square [('2', 715), ('-1', 780), ('-7', 44), ('-12', 1)] power in 1/y 4 sphere -51975/32768 trace -3375/3328 inactive 0
+C6 symmetric square [('2', 1365), ('-1', 1650), ('-8', 65), ('-14', 1)] power in 1/y 5 sphere -405405/131072 trace -7425/7168 inactive 0
+C7 symmetric square [('2', 2380), ('-1', 3094), ('-9', 90), ('-16', 1)] power in 1/y 6 sphere -14189175/2097152 trace -1447875/1114112 inactive 0
+C8 symmetric square [('2', 3876), ('-1', 5320), ('-10', 119), ('-18', 1)] power in 1/y 7 sphere -34459425/2097152 trace -2413125/1245184 inactive 0
+C9 symmetric square [('2', 5985), ('-1', 8568), ('-11', 152), ('-20', 1)] power in 1/y 8 sphere -5892561675/134217728 trace -24613875/7340032 inactive 0
+C10 symmetric square [('2', 8855), ('-1', 13110), ('-12', 189), ('-22', 1)] power in 1/y 9 sphere -68746552875/536870912 trace -637723125/96468992 inactive 0
+D4 symmetric square [('2', 300), ('-4', 35), ('-4', 35), ('-4', 35), ('-12', 1)] power in 1/y 0 sphere -315/512 trace -207/224 inactive 2
+denominator x^5 + (-364)*x^4 + 46272*x^3 + (-2406400)*x^2 + 37224448*x + 377487360
+numerator divided by sphere 368/245*x^4 + (-130112/245)*x^3 + 16270336/245*x^2 + (-173932544/49)*x + 16949182464/245
+D5 symmetric square [('2', 770), ('-4', 210), ('-6', 54), ('-16', 1)] power in 1/y 0 sphere -10305/16384 trace -807225/2207744 inactive 0
+D6 symmetric square [('2', 1638), ('-4', 495), ('-8', 77), ('-20', 1)] power in 1/y 0 sphere -89397/131072 trace -8643/46592 inactive 0
+D7 symmetric square [('2', 3080), ('-4', 1001), ('-10', 104), ('-24', 1)] power in 1/y 0 sphere -1555281/2097152 trace -8630955/80740352 inactive 0
+D8 symmetric square [('2', 5304), ('-4', 1820), ('-12', 135), ('-28', 1)] power in 1/y 0 sphere -13405995/16777216 trace -1514877435/22710059008 inactive 0
+D9 symmetric square [('2', 8550), ('-4', 3060), ('-14', 170), ('-32', 1)] power in 1/y 0 sphere -916014825/1073741824 trace -3147977745/71403831296 inactive 0
+D10 symmetric square [('2', 13090), ('-4', 4845), ('-16', 209), ('-36', 1)] power in 1/y 0 sphere -7765416945/8589934592 trace -3405884625/111803367424 inactive 0
+E6 symmetric square [('2', 2430), ('-6', 650), ('-24', 1)] power in 1/y 0 sphere -1971567/4194304 trace -1881695/22020096 inactive 0
+E7 symmetric square [('2', 7371), ('-8', 1539), ('-36', 1)] power in 1/y 0 sphere -3156667353/8589934592 trace -398209499/18320719872 inactive 0
+E8 symmetric square [('2', 27000), ('-12', 3875), ('-60', 1)] power in 1/y 0 sphere -14280072618477195/72057594037927936 trace -992951286015977/315251973915934720 inactive 0
+F4 symmetric square [('2', 1053), ('-5', 324), ('-18', 1)] power in 1/y 0 sphere 117/512 trace 65/672 inactive 0
+denominator x^3 + (-354)*x^2 + 28208*x + 172800
+numerator divided by sphere 80/189*x^2 + (-347680/2457)*x + 136960/13
+G2 symmetric square [('2', 77), ('-10/3', 27), ('-8', 1)] power in 1/y 0 sphere 63/128 trace 7155/2464 inactive 0
+denominator x^3 + (-472/3)*x^2 + 14464/3*x + 51200
+numerator divided by sphere 3180/539*x^2 + (-492640/539)*x + 16757760/539
