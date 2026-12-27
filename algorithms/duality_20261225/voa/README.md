@@ -25,7 +25,9 @@ For the Schur words the [harmonic identity](HODGE.md) answers the vector-space q
 $$
  \{q+t s,(q+t s)^\dagger\}=(1+|t|^2)\{q,q^\dagger\}.
 $$
-This includes anomaly-free conformal gaugings of free symplectic matter. There is no additional state lift from $s$. The quantum **products** do change, as the derivative in the supercurrents demonstrates. The isomorphism above uses the quantum products. It does not assert equality of all uncorrected polynomial multiplication tables or preservation of the four-dimensional $SU(2)_R$ filtration.
+This includes anomaly-free conformal gaugings of free symplectic matter. There is no additional state lift from $s$. The quantum **products** do change, as the derivative in the supercurrents demonstrates. The isomorphism above uses the quantum products. The complete four-dimensional $SU(2)_R$ filtration remains a separate question.
+
+[The two outermost layers](FILTRATION.md) admit a finer comparison. At zero derivative degree [derived Cartan restriction](HALL.md) is an isomorphism for all classical reductive groups. For the unitary and signed series its [one-index version](ADJOINT.md) is injective and determines every class at the first derivative degree. The proof uses [quantum lifts of mixed Pfaffian relations](LIFT.md). These two layers are generated even by uncorrected trace products. [Finite checks](JET_CHECKS.md).
 
 [At weak but nonzero coupling](PHYSICAL.md), protected generator correlators give a lower bound attaining the one-loop upper bound, under the stated spectral and weak-limit hypotheses. This rules out further perturbative or exponentially small losses at each fixed Schur weight. Under the additional regularity and Schur Ward inputs the algebra comparison holds at generic inverse couplings. It leaves possible extra states at isolated jumps and the general sixteenth-BPS algebra open.
 
