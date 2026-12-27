@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Schur algebra at every rank and weight](duality_20261225/voa/README.md) · [Common harmonic states](duality_20261225/voa/HODGE.md) · [Strong generation](duality_20261225/voa/STRONG.md) · [Four-dimensional inputs](duality_20261225/voa/PHYSICAL.md) · [Five points](duality_20261225/voa/PENTAD.md) · [Checks](duality_20261225/voa/CHECKS.md) | 2026-12-27 |
 | [Unitary products at inverse couplings](duality_20261225/unitary/README.md) · [The 560th column](duality_20261225/unitary/ZERO.md) · [Cartan line](duality_20261225/unitary/LINE.md) · [Reproduction](duality_20261225/unitary/CHECKS.md) | 2026-12-27 |
 | [Physical short contours](duality_20261225/contour/README.md) · [Marked kernels](duality_20261225/contour/RELATIONS.md) · [Rank-three algebra](duality_20261225/contour/MIXED.md) · [Rank-four Fourier test](duality_20261225/contour/FOURIER.md) · [Checks](duality_20261225/contour/CHECKS.md) | 2026-12-26 |
 | [The terminal BPS algebra](duality_20261225/terminal/README.md) · [All orthogonal orders bounded at fixed rank](duality_20261225/terminal/SHEARS.md) · [Pfaffian generators](duality_20261225/terminal/PFAFFIAN.md) · [Seven finite checks](duality_20261225/terminal/CHECKS.md) | 2026-12-26 |
