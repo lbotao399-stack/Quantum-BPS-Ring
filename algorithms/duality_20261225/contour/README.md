@@ -1,6 +1,6 @@
 # Descent contours on short trace multiplets at finite coupling
 
-[Physical products](MIXED.md) · [Marked kernels](RELATIONS.md) · [Primitives](PRIMITIVE.md) · [Two planes](CASCADE.md) · [Fourier test](FOURIER.md) · [Reproduction](CHECKS.md)
+[Physical products](MIXED.md) · [Marked kernels](RELATIONS.md) · [Primitives](PRIMITIVE.md) · [Two planes](CASCADE.md) · [Scalar annihilator](origin/README.md) · [Ordered contour](ORDERED.md) · [Fourier test](FOURIER.md) · [Reproduction](CHECKS.md)
 
 [Question](../CONTOUR_TEST.md) · [Physical assumptions for the weak ranks](../level34/WEAK.md) · [Quartic plane coordinates](../../so9_sp4_marked_20261221/CURRENT.md)
 
