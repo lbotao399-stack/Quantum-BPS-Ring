@@ -16,7 +16,7 @@ if not __debug__:
     raise RuntimeError("enable assertions")
 
 
-def kinematics(m, planar):
+def kinematics(m, planar, *, translated=False):
     # x_0, ..., x_{g-1} are the aggregate spectator momenta.
     # Next are all the triangle momenta, with two coordinates per momentum.
     n = m - 1 if planar else 2 * m - 3
@@ -44,16 +44,40 @@ def kinematics(m, planar):
         for idx, (root, frac, mass) in enumerate(zip(roots, (a, b), (s, t))):
             for k in range(2):
                 images[2 * idx + k] += frac * root[k] - mass * u[k]
+        final = translated and not planar and j == m - 1
+        if final:
+            # At the last stage these physical components cannot change.
+            # The two substitutions act AFTER the current insertions.
+            kill = {2: 0, 2 * g: 0}
+            images = [v.subs(kill) for v in images]
+            u = [v.subs(kill) for v in u]
         val = old.compose(*images)
         for r in roots:
             # Remove one common det(transverse, longitudinal) per vertex.
             val *= r[1] * u[0] - r[0] * u[1]
+        if translated and planar:
+            # The current entering the new quadratic includes its free spectator.
+            extra = wave[j][1] + (1 - a) * roots[0][1] + s * u[1]
+            val *= extra ** (j - 1)
+        elif translated and j == 1:
+            val *= (wave[0][1] + wave[1][1] + roots[0][1]) ** ((m - 2) * (m - 3))
         terms = defaultdict(fmpq)
         for powers, c in val.terms():
             p = tuple(map(int, powers))
-            # A letter retained on a triangle is never contracted later.
-            # Its positive derivative count cannot decrease.
-            if sum(p[2 * g : -4]) > used + h + 1:
+            if translated:
+                if (planar or final) and sum(p[2:-4:2]) > 1:
+                    continue
+                if final and (
+                    p[2 * g + 1] != 1 or sum(e != 0 for e in (p[1], p[3])) > 1
+                ):
+                    continue
+                if planar and sum(v != 0 for v in p[3 : 2 * g : 2]) > 1:
+                    continue
+                if max(p[2 * g + 1 : -4 : 2]) > (n if planar else max(1, m - 2)):
+                    continue
+            elif sum(p[2 * g : -4]) > used + h + 1:
+                # Each ordinary ghost has one dot before the split, which
+                # inserts at most one extra. Old survivors retain their dots.
                 continue
             i, k, f, idx = p[-4:]
             assert h == 2 or k + idx == 0
@@ -70,10 +94,12 @@ def kinematics(m, planar):
     out = {}
     for powers, c in old.terms():
         p = tuple(map(int, powers))
-        if sum(p[1:-4]) > n + 1:
+        if sum(p[2:-4:2]) > 1 if translated else sum(p[1:-4]) > n + 1:
             continue
         key = tuple(p[2 * j : 2 * j + 2] for j in range(g + n))
-        assert sum(sum(v) for v in key) == 2 * n
+        assert sum(i for i, _ in key) == n
+        extra = (n * (n - 1) // 2 if planar else (m - 2) * (m - 3)) if translated else 0
+        assert sum(j for _, j in key) == n + extra
         out[key] = Fraction(int(c.p), int(c.q))
     return n, g, out, sizes
 
