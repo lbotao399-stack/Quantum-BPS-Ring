@@ -1,0 +1,8 @@
+degree source evaluation kernel Hamiltonian deficit combined
+2 4 3 1 0 1 1
+4 16 5 11 8 3 11
+6 40 7 33 28 5 33
+8 80 9 71 64 7 71
+10 140 11 129 120 9 129
+12 224 13 211 200 11 211
+14 336 15 321 308 13 321
