@@ -1,6 +1,6 @@
 # A scalar test for nonperturbative changes of multiplication
 
-[Question](FOURIER_TEST.md) · [Physical coordinates](SCALAR.md) · [First divided test](MIXED.md#the-second-coordinate-at-four-survives) · [Finite checks](mixed.txt)
+[Test from rank five](upstairs/README.md) · [Question](FOURIER_TEST.md) · [Physical coordinates](SCALAR.md) · [First divided test](MIXED.md#the-second-coordinate-at-four-survives) · [Finite checks](mixed.txt)
 
 At $SO(9)$ or $Sp(4)=USp(8)$ write $(x,y)$ for the marked coordinates of the fifteen-dimensional product of the first primitive with the defining quadratic scalar $L$. These are the [two axes at $FECB_{14}$](../mixed/line/README.md) modulo simultaneous changes of lift. The [rigidity argument](../mixed/RIGID.md) is linear algebra and also works over $\mathbb C$. Thus for generic inverse couplings the remaining test of **algebra isomorphism through level 34 fixing the traces** is
 $$

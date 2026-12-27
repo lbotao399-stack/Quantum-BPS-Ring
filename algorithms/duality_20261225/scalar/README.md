@@ -1,6 +1,6 @@
 # Scalar dressings of the first quantum fortuitous multiplet
 
-[Question](../SCALAR_TEST.md) · [Adjacent ranks](../descent/README.md) · [Quadratic products](../mixed/README.md) · [Exact support at rank four](LOCUS.md) · [Graded ranks](SERIES.md) · [Checks](checks.txt)
+[As actual states](STATES.md) · [Question](../SCALAR_TEST.md) · [Adjacent ranks](../descent/README.md) · [Quadratic products](../mixed/README.md) · [Exact support at rank four](LOCUS.md) · [Graded ranks](SERIES.md) · [Checks](checks.txt)
 
 Work in the ordered relative theory of $SO(2r+1)$ and $Sp(r)=USp(2r)$, $r\ge3$, over the Laurent field of the loop parameter $\hbar$. Quotient the states by the **linear span** of products of protected single traces and their translations, allowing Laurent coefficients. Call these products marked. The quotient is a module for the marked subalgebra. Multiplication below always has at least one marked factor. The [rank interpretation](../../quantum_fortuity_20261224/RANK.md) identifies the quotient with failure of extension to arbitrarily large colour at fixed charge.
 
@@ -11,6 +11,10 @@ Let $V$ be the three-dimensional space of scalar polarizations. At level $j=2(E+
 * At five and above the quadratic product map into the quotient is injective. At six and above **all polynomial products in the six quadratic traces** are independent on the whole primitive multiplet. At every rank a smaller free polynomial action in one scalar direction already retains every primitive component.
 
 All these claims are about quantum cohomology and its multiplication. A scalar multiple that stays outside is a composite, so these numbers do not count new generators.
+
+## Before the quotient
+
+For the [zero-Cartan lifts](../support/README.md), retaining [two free gauginos](TWO_DOTS.md) gives [the dimensions of actual states](STATES.md) for every polynomial degree in the six quadratic traces. They are independent from rank five on. At rank three the whole scalar action factors through a single free triple. At rank four the [support before the quotient](FOUR_STATES.md) has dimension six. At rank five the [two-plane quotient measurement](QUADRATICS.md) first misses ten combinations at level 42. They are nonzero as states. The [remaining quotient uncertainty](FIVE.md) is supported at most on five equal triples up to signs. The two notions agree neither on dimensions nor in general on support.
 
 ## Rank three
 
