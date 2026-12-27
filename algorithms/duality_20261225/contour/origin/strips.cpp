@@ -1,5 +1,4 @@
 #include "cross.hpp"
-#include "slots.cpp"
 #include <fstream>
 #include <iostream>
 #include <sstream>

@@ -1,3 +1,6 @@
+#pragma once
+#include "slots.cpp"
+
 // Exchange horizontal strips by moving one appended box at a time.
 // The first box of a symmetric strip is weighted by its content formula.
 // Project to a new intermediate shape after each one-box crossing.
