@@ -5,9 +5,11 @@
 For $SO(2N+1)$ and $USp(2N)$, retain the scalar $t$ and derivative $q$ as independent variables. Expand in the remaining scalar weights $u,v$, setting the other derivative weight $p=tuv/q$. In the [full index problem, equation (8)](https://arxiv.org/abs/1005.4196), the following differences vanish identically as functions of $q,t$ **at every rank**.
 $$
  [u^i v^j]\big(I_{B_N}-I_{C_N}\big)\big|_{p=tuv/q}=0,
- \qquad i,j\ge0,\quad i+j\le8 .
+ \qquad i,j\ge0,\quad i+j\le8\quad\text{or}\quad\min(i,j)\le2 .
 $$
 In particular neither the powers of $t$ nor the towers of the derivative with fugacity $q$ have a cutoff. The [three-variable proof](../macdonald/README.md) also covers both axes at every degree. The [single-scalar expansion](../giant/BALANCE.md) covers a different range.
+
+The [quadratic coefficient](quadratic/README.md) agrees at **every** degree of the other scalar. After removing the single adjoint, the square of the adjoint and its second power operation must cancel with different scalar factors. The [four-box calculation](quadratic/PATHS.md) accounts for all five column multiplicities. The [exact certificate](quadratic/CERTIFICATE.md) checks 358 alternating coefficients and the subsequent residues over the integers. The [direct projection](quadratic/direct.txt) verifies the sum separately through powers eleven and ten at two pairs of retained weights, keeping the rank variable free.
 
 The [coefficient linear in either scalar](RESPONSE.md) agrees to every order in the other,
 $$

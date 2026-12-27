@@ -95,3 +95,5 @@ $$
  A_n-(1+1/r)C_{n-1}+A_{n-2}/r.
 $$
 Multiply by a common product of distinct rank denominators and compare all coefficients of $T^2$. At $(q,t)=(1/2,1/3)$ through $n=11$ and $(2/3,3/7)$ through $n=10$, every numerator vanishes. Replacing $1/r$ in this combination by $2/r$ leaves a nonzero numerator at every tested $n\ge2$. The [receipt](direct.txt) gives both degrees, with $-1$ denoting a zero polynomial. These independent finite tests supplement the all-degree argument.
+
+A separate clean archive of commit `9a9207dc4ce32ee59ea6fcd01e988119f49184c9` with only this directory, `elliptic/determinant.py` and `parent/pencil.py` reproduced all three receipts byte for byte. The exact proof, vertical tests and rank calculation took 55.06, 2.13 and 8.76 seconds respectively. Their maximum resident sizes were 534,249,472, 56,688,640 and 228,802,560 bytes.

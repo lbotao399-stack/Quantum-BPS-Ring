@@ -37,7 +37,7 @@ The [boundary prescription](PATHS.md#changing-the-summation-variables) applies a
 
 ## Four different columns
 
-Use the rational function $P(x;Y)$ of [the certificate](CERTIFICATE.md), with $Y$ a list of three entries. Its poles in $x$ are as in (10), with centres $Y$. For any four entries $S$ it satisfies the polynomial-verified identity
+Use the rational function $P(x;Y)$ of [the certificate](CERTIFICATE.md), with $Y$ a list of three entries. Its poles in $x$ are as in (10), with centres $Y$. For any four entries $S$ it satisfies the following identity, verified by clearing denominators
 $$
  \begin{aligned}
  &F^\uparrow_{1111}(S)O_T(S)

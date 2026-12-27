@@ -1,6 +1,6 @@
 # Polynomial and Laurent checks
 
-[Determinant and moving-column checks](DETERMINANT_CHECKS.md) · [Result](README.md) · [Equations](WARD.md) · [Polynomial output](checks.txt) · [Finite output](finite.txt)
+[Quadratic certificate](quadratic/CERTIFICATE.md) · [Determinant and moving-column checks](DETERMINANT_CHECKS.md) · [Result](README.md) · [Equations](WARD.md) · [Polynomial output](checks.txt) · [Finite output](finite.txt)
 
 Use Python 3.13 with python-flint 0.9.0 and assertions enabled. Run in this directory.
 
