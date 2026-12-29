@@ -1,0 +1,173 @@
+\section{Summary of Part II}\label{sec-summary}
+
+Part~II evaluates the graphs of Section~\ref{sec-BV}. The method is the circuit reduction of Section~\ref{sec-sum-circuit}. The results are the loop corrections $Q_n$ (Section~\ref{the-all-order-supercharge-of-mathcal-n4-yangmills-theory}) and the quantum product $\star$ (Section~\ref{sec-sum-product}). Sections~\ref{sec-restrictions}--\ref{sec-supercharge} contain the proofs, and Part~III uses only the formulas stated here. The kernels and their Taylor coefficients are available in machine-readable form in~\cite{KernelRepo}, and further circuit reductions in~\cite{HTFeynmanRepo}.
+
+\subsection{The circuit picture}\label{sec-sum-circuit}
+
+The kernel of an $n$-loop graph $\Gamma$ is the current integral~\eqref{eq-operatope} over the solutions of Kirchhoff's laws, as the resistances $t_e$ range over all positive values up to a common scale. Table~\ref{tab-sum-dictionary} translates between graphs and electrical networks.
+
+\needspace{8\baselineskip}
+{\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xl@{}}
+\caption{Dictionary between holomorphic Feynman graph kernels \eqref{eq-operatope} and electrical networks. $V_S$ and $I_S$ denote the vertex and edge sets of an induced subgraph $S\subseteq\Gamma$.}\label{tab-sum-dictionary}\\
+\toprule
+Graph kernel & Electrical network & \\
+\midrule\endfirsthead
+\toprule
+Graph kernel & Electrical network & \\
+\midrule\endhead
+Schwinger time $t_e>0$ & resistance of resistor $e$ & \pictResistor\\
+edge current $y_{e,+\dot a}$, $\dot a=\dot+,\dot-$ & two-component current through $e$ & \pictCurrent\\
+antiholomorphic coordinate $\frac12x^-_{v,\dot a}$ & node potential at $v$ ($t_ey_e=\Delta(\tfrac12x^-)$: Ohm's law) & \\
+output momentum $\lambda_{v,+\dot a}$ & external current injected at node $v$ & \pictSource\\
+vertex delta functions & Kirchhoff's current conservation law & \pictKirchhoff\\
+cycle constraint $\sum_{e\in C}\pm t_ey_e=0$ & Kirchhoff's loop voltage law & \pictLoop\\
+weighted Laplacian \cite[Remark 6]{Wang} & network conductance matrix & \pictConductance\\
+$-\partial/\partial z_e^{+\dot a}$ acting on $\mathcal I_\Gamma$ & moment insertion of the current $y_{e,+\dot a}$ & \pictInsert\\
+Laman bound $|I_S|\le2|V_S|-3$ ($|V_S|\ge2$) \cite{operatope} & local Ohm/Kirchhoff bound on independent loop currents & \pictLaman\\
+kernel $\mathcal I_\Gamma(\lambda;0)$ at zero displacement & oriented volume swept by $n$ independent chord currents & \pictVolume\\
+\bottomrule
+\end{xltabular}}
+
+Two properties make the integral computable. First, Ohm's law is local. A part of the network can be replaced by an equivalent one without changing any current outside it. We use series and parallel reductions and the star--triangle move, and transfer the source $\lambda_v$ to the neighbours when a vertex $v$ is eliminated (Figure~\ref{fig-sum-moves}). Second, the resistances of the reduced network again take all positive values. The variables that are eliminated become current-division ratios, which range over unit intervals and simplices independently of the rest.
+
+\begin{figure}[ht!]
+\centering
+\makebox[2em][l]{(a)}\raisebox{-.5\height}{\includegraphics[width=0.75\linewidth]{figures/b3-series-parallel-resistors-20261107.pdf}}\\[5pt]
+\makebox[2em][l]{(b)}\raisebox{-.5\height}{\includegraphics[width=0.75\linewidth]{figures/b3-star-triangle-sourced-resistors-20261107.pdf}}\\[5pt]
+\makebox[2em][l]{(c)}\raisebox{-.5\height}{\includegraphics[width=0.75\linewidth]{figures/b3-two-stars-resistors-20261107.pdf}}
+\caption{The three local network-reduction moves. (a) Series--parallel move: $\lambda_v$ divides between $u$ and $w$, and the series branch (orange) merges in parallel with the existing $uw$ resistor (blue), removing one loop. (b) Star--triangle ($Y$--$\Delta$) move: a degree-three vertex $v$ becomes a triangle on $u,w,x$ whose edges merge in parallel with $ux,wx$. (c) Paired source-free star--triangle move: two degree-three vertices sharing $(u,A,B)$ reduce simultaneously, removing two loops.}
+\label{fig-sum-moves-a}
+\label{fig-sum-moves-b}
+\label{fig-sum-moves}
+\end{figure}
+
+In these variables all currents and Jacobians are polynomials, and every Taylor coefficient in the displacements $z_e$ is a finite sum of factorial ratios. In the original Schwinger variables the integrand is a rational function, whose denominator is a sum over spanning trees and grows exponentially with the loop order (Appendix~\ref{sec-B-spanning}). The series--parallel move explains the cube recursion of Gui, Wang and Williams for type-I$'$ Laman graphs~\cite[Theorem 4.13 and Remark 4.14]{GWW}. The star--triangle moves go beyond this class.
+
+\rthm{Theorem}{thm-sum-all-kernels}{Graphs and kernels} \emph{Consider the interaction~\eqref{eq-B-10} with $\bar W$ of arbitrary degree.}
+
+(i) \emph{If $\deg\bar W\le3$, every nonzero graph of $Q_n$ with $n\ge1$ is a fan: the $n+1$ interaction vertices form a path, and each is joined to $\mathcal O$. Its kernel is given in Theorem~\ref{thm-fan-kernel}.}
+
+(ii) \emph{If $\deg\bar W>3$, spiders contribute as well. A spider consists of cubic arms that meet at a single $\bar W$ vertex, with every vertex joined to $\mathcal O$. Its kernel is given in Theorem~\ref{thm-spider-kernel}.}
+
+(iii) \emph{The graphs of the product $A\star B$ are forests of trees between $A$ and $B$. For $\deg\bar W\le3$, series--parallel and star--triangle moves reduce every forest to a polynomial integral over intervals and simplices (Theorems~\ref{b-00249} and~\ref{b-00405}).}
+
+\subsection{The supercharge of \texorpdfstring{$\mathcal N=4$}{N=4} Yang--Mills theory}\label{the-all-order-supercharge-of-mathcal-n4-yangmills-theory}
+
+In $\mathcal N=4$ Yang--Mills theory the fields combine into one odd superfield $C^A(\theta)$ with a cubic action~\cite{ChangYin,BK}, given in~\eqref{eq-A-13} and~\eqref{eq-A-15}. Only fans contribute (Figure~\ref{fig-sum-n4-three-fans}). The operator $Q_n$ removes $n+1$ letters and inserts two letters with $n$ derivatives each.
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.97\linewidth]{figures/figures-n4_three_fans.pdf}
+\caption{\chg{The one-, two- and three-loop fans. Spoke $j$ contracts the input $C^{A_j}(x+z_j,\theta)$ at $\mathcal O(x)$, and the path leaves $C^D$ and $C^E$ at its endpoints.}}
+\label{fig-sum-n4-three-fans}
+\end{figure}
+
+\rthm{Theorem}{b-00088}{All-loop supercharge of $\mathcal N=4$ Yang--Mills theory} \emph{For the cubic superfield action \eqref{eq-A-15} and a holomorphic local operator inserted at $x$, the $n$-loop supercharge $Q_n$ ($n\ge1$) is}
+\begin{equation}\label{eq-sum-N4}
+\begin{aligned}
+Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
+\int dr_1\cdots dr_{2n}\,
+\left[\prod_{j=1}^{n-1}r_{2j-1}^{n-j}r_{2j}(1-r_{2j})^{j-1}\right]r_{2n}^{n-1}
+\int d^3\theta\int\prod_{j=1}^{n+1}d^{\chg{2}}z_j\\
+&\times C_{A_1DR_1}
+\left(\prod_{j=2}^{n}C_{A_jR_{j-1}R_j}\right)C_{A_{n+1}R_nE}\\
+&\times\big(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D\big)(x+x_1(r,z),\theta)
+\big(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E\big)(x+x_{n+1}(r,z),\theta)\\
+&\times\frac{\delta}{\delta C^{A_1}(x+z_1,\theta)}\cdots
+\frac{\delta}{\delta C^{A_{n+1}}(x+z_{n+1},\theta)},
+\end{aligned}
+\end{equation}
+\emph{integrated over the product of $2n-2$ unit intervals and a two-simplex,}
+\begin{equation}\label{eq-sum-integration-domain}
+0<r_j<1\quad(1\le j\le2n-2),\qquad r_{2n-1},r_{2n}>0,\qquad r_{2n-1}+r_{2n}<1,
+\end{equation}
+\emph{where the displayed derivatives act on the output fields before evaluation at the translated positions}
+{\footnotesize
+\begin{equation}\label{eq-sum-N4-points}
+\begin{aligned}
+x_1^{+\dot a}(r,z)
+={}&\sum_{{j=1}}^{n}(1-r_{2j-1})
+\left(\prod_{k=1}^{j-1}r_{2k-1}\right)\\
+&\times\left[
+\left(\prod_{k=1}^{j-1}(1-r_{2k})\right)z_1^{+\dot a}
++\sum_{{i=2}}^{j}r_{2i-2}
+\left(\prod_{k=i}^{j-1}(1-r_{2k})\right)z_i^{+\dot a}
+\right]\\
+&+\left(\prod_{k=1}^{n}r_{2k-1}\right)z_{n+1}^{+\dot a},\\
+x_{n+1}^{+\dot a}(r,z)
+={}&r_{2n}\left[
+\left(\prod_{k=1}^{n-1}(1-r_{2k})\right)z_1^{+\dot a}
++\sum_{{i=2}}^{n}r_{2i-2}
+\left(\prod_{k=i}^{n-1}(1-r_{2k})\right)z_i^{+\dot a}
+\right]\\
+&+(1-r_{2n})z_{n+1}^{+\dot a}.
+\end{aligned}
+\end{equation}
+}
+
+The ratios $r_j$ describe how the currents divide when the fan is reduced vertex by vertex (Section~\ref{sec-fans}). At one loop, $Q_1$ agrees with the operator of Budzik and Kulp~\cite[Equations (3.64)--(3.70)]{BK} up to normalization, and contains the Konishi anomaly~\eqref{eq-2-26}. To act on letters with derivatives one expands in $z_j$ and uses
+\begin{equation}\label{eq-sum-N4-letters}
+\int d^{\chg{2}}z_j\,
+\frac{\bigl(-\tfrac12 z_j^{+\dot+}\bigr)^{p_j}\bigl(-\tfrac12 z_j^{+\dot-}\bigr)^{q_j}}{p_j!\,q_j!}
+\frac{\delta}{\delta C^{A_j}(x+z_j,\theta)}
+=\frac{\delta}{\delta\bigl(\partial_{+\dot+}^{p_j}\partial_{+\dot-}^{q_j}C^{A_j}\bigr)(x,\theta)},
+\end{equation}
+so only finitely many terms contribute on a given operator. The coefficients of the expansion are the factorial ratios in~\eqref{eq-fan-full-taylor}. On letters without derivatives the integral over $r$ equals $1/[(n!)^3(n+1)]$, and
+\begin{equation}\label{eq-sum-Qnzero}
+\begin{aligned}
+Q_n\big|_{\text{no input derivatives}}
+={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n(n!)^3(n+1)}
+\int d^3\theta\,
+C_{A_1DR_1}\left(\prod_{j=2}^nC_{A_jR_{j-1}R_j}\right)
+C_{A_{n+1}R_nE}\\
+&\times(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D)
+(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E)
+\prod_{j=1}^{n+1}\frac{\delta}{\delta C^{A_j}(\theta)}.
+\end{aligned}
+\end{equation}
+The same kernel gives $Q_n$ in every $\mathcal N=1$ gauge theory with $\deg\bar W\le3$.
+
+\subsection{The quantum product}\label{sec-sum-product}
+
+The number of $b$ and $\beta$ factors bounds the loop order on a given operator.
+
+\rthm{Theorem}{b-00096}{Finite loop order; Corollary~\ref{b-00235}} \emph{For the interaction~\eqref{eq-B-10} with $\bar W$ of arbitrary degree and every monomial $\mathcal O$,}
+\begin{equation}\label{eq-sum-finite}
+Q_n\mathcal O=0\qquad\text{for }n>\#(b,\beta\text{ in }\mathcal O).
+\end{equation}
+
+The identity $\mathbf Q^2=0$ holds when the interaction obeys the quantum master equation (Lemma~\ref{b-00452}). By Theorem~\ref{b-00465},
+\begin{equation}\label{eq-sum-QI}
+Q_0\mathcal I=0,\qquad
+Q_1\mathcal I=\chg{-\frac{i}{128\pi^2}}
+\operatorname{Tr}_R\!\left(t_A\{t_B,t_C\}\right)
+c^A(\partial_{+\dot a}c^B)
+(\partial_+{}^{\dot a}c^C),\qquad
+Q_{n\ge2}\mathcal I=0.
+\end{equation}
+so the master equation holds to all orders if and only if the cubic gauge anomaly $\operatorname{Tr}_R(t_A\{t_B,t_C\})$ vanishes.
+
+For $n\ge1$ the operator $Q_n$ violates the Leibniz rule for the ordinary product. The marked product of Gaiotto, Kulp and Wu~\cite[Sections 4.3 and 4.5]{higher} restores it. One multiplies $A$ and $B$ by a free auxiliary pair $(a,b_{\mathrm{aux}})$ and keeps the graphs in which this pair is contracted along one marked edge $\gamma$ between $A$ and $B$:
+\begin{equation}\label{eq-sum-star}
+A\star B=\sum_{n\ge0}\frac{\hbar^n}{n!}
+\bigl\{\underbrace{\mathcal I,\ldots,\mathcal I}_{n},A,B\bigr\}^{\gamma,0}
+=\left.\sum_{n\ge0}\frac{\hbar^n}{n!}
+\bigl\{\underbrace{\mathcal I,\ldots,\mathcal I}_{n},Aa,b_{\mathrm{aux}}B\bigr\}\right|_{a=b_{\mathrm{aux}}=0}=AB+O(\hbar).
+\end{equation}
+The series is finite on polynomial operators (Corollary~\ref{local-ch8-finite-product-corollary}). In $\mathcal N=4$ Yang--Mills theory the one-loop term is~\eqref{eq-2-34} and the two-loop term is~\eqref{eq-product2A}. Kernels through seven loops are in~\cite{KernelRepo}, and the recursion of Section~\ref{sec-forests} gives every Taylor coefficient at any loop order~\cite{FanTest}.
+
+\rthm{Theorem}{b-00106}{Quantum BPS ring; Theorems~\ref{thm-leibniz-rule}, \ref{b-00513} and \ref{b-00598}} \emph{Suppose that $\mathcal I$ satisfies the quantum master equation.}
+
+(i) \emph{$\mathbf Q$ is a graded derivation of $\star$: for homogeneous $A$ and $B$,}
+\[
+\mathbf Q(A\star B)=(\mathbf QA)\star B+(-1)^{|A|}A\star(\mathbf QB).
+\]
+
+(ii) \emph{On $H(\mathbf Q)$ the product is associative and graded commutative, with unit $1$.} On operators, associativity and commutativity hold up to the exact terms~\eqref{eq-ring-common-root-homotopy} and~\eqref{eq-ring-scalar-associator}.
+
+(iii) \emph{Let $\mathrm{BPS}_{\hbar^0}=H(Q_0)$ and $\mathrm{BPS}_{\hbar^r}=H(\mathrm{BPS}_{\hbar^{r-1}},d_r)$ be the spaces of classes that survive through order $\hbar^r$. On each of them $\star$ induces the ordinary product of leading representatives, and every $d_r$ is a graded derivation.}
+
+(iv) \emph{For closed $A$ and $B$ and every $L>0$, $(A\star B)[L]$ is cohomologous to the normal-ordered product of~\cite[Section 2.3]{semichiral}, the integral~\eqref{eq-contour-product-definition} over a three-sphere against the Bochner--Martinelli kernel.}
+
+A ring structure for normal ordering was anticipated in~\cite[Section 2.2 and footnote 28]{semichiral}, and the graphs of the associator appear in~\cite[Figure 7]{higher}. By (iii) each $\mathrm{BPS}_{\hbar^r}$ is a subquotient ring of classical cohomology. The ring $H(\mathbf Q)$ contains more information, which is the subject of Section~\ref{sec-quantum-fortuity-ring}.

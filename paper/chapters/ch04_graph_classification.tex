@@ -1,0 +1,206 @@
+\section{Constraints and classification of \texorpdfstring{$Q_n$}{Q\_n} graphs}\label{sec-restrictions}
+
+Few graphs contribute to~\eqref{eq-C-current-delta-integral}. They must satisfy the Laman condition of Section~\ref{sec-laman}. In addition, each propagator removes one factor of $b$ or $\beta$, while each vertex supplies at most one. Together these facts leave only fans and spiders (Corollary~\ref{b-00247} and Figure~\ref{fig-sum-families}), and they show that $Q_n\mathcal O$ vanishes beyond a finite loop order (Corollary~\ref{b-00235}).
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.82\linewidth]{figures/sum_families_ab.pdf}
+\caption{(a) A \emph{fan}: the interaction vertices $1,\ldots,n+1$ form a path, and each of them is joined to the insertion $n+2$ by a spoke. (b) A \emph{spider}: several such paths, the arms, meet at a vertex $A$, and every vertex, $A$ included, is joined to a second vertex $B$; in $Q_n$, $A$ is the $\bar W$ vertex and $B=\mathcal O$ (Definition~\ref{b-00380}).}
+\label{fig-sum-families}
+\end{figure}
+
+\subsection{Laman constraints}\label{sec-laman}
+
+Let $\Gamma=(V,I)$ be a connected graph with $|V|\ge2$. For a subgraph $S\subseteq\Gamma$ we write $V_S$ and $I_S$ for its vertices and edges. The lemmas below are known~\cite{operatope,Wang,higher}. We give their circuit proofs, which are short.
+
+\rthm{Lemma}{b-00180}{Laman count~\cite[Equation (2.22)]{operatope}, \cite[Theorem 6]{Wang}} \emph{Every nonzero graph satisfies}
+\begin{equation}\label{eq-1-12}
+|I|=2|V|-3 .
+\end{equation}
+
+\begin{proofbox}
+\textbf{Proof.} The resistance ratios sweep out the real components of the independent loop currents in~\eqref{eq-C-current-delta-integral}:
+\begin{equation*}
+\underbrace{|I|-1}_{\text{independent resistance ratios}}
+=\underbrace{2}_{\text{holomorphic dimension}}\,
+\underbrace{(|I|-|V|+1)}_{\text{loops}}.\qquad\qedsymbol
+\end{equation*}
+\end{proofbox}
+
+\rthm{Lemma}{b-00194}{Laman bound on subgraphs~\cite[Equation (2.23)]{operatope}, \cite[Proposition 5]{Wang}} \emph{Every $S\subseteq\Gamma$ with $I_S\ne\emptyset$ satisfies}
+\begin{equation}\label{eq-ch4-laman-subgraph}
+|I_S|\le2|V_S|-3 .
+\end{equation}
+
+\begin{v3proofbox}
+\textbf{Proof.} Ohm's law is local. For connected $S$, fix the currents entering its vertices from outside. Kirchhoff's law leaves $2(|I_S|-|V_S|+1)$ independent loop-current components, while the internal resistance ratios range over $\mathbb{RP}^{|I_S|-1}_{>0}$. If their variation cannot span these loop-current directions, the pullback of the loop-current volume form vanishes identically, and so does the graph kernel:
+\begin{equation*}
+\underbrace{2(|I_S|-|V_S|+1)}_{\text{loop-current form degree}}
+\le\underbrace{|I_S|-1}_{\dim\mathbb{RP}^{|I_S|-1}_{>0}}
+\quad\Longleftrightarrow\quad |I_S|\le2|V_S|-3.
+\end{equation*}
+For disconnected $S$ with $c\ge2$ edge-bearing components $S_1,\ldots,S_c$, summing $|I_{S_r}|\le 2|V_{S_r}|-3$ yields $|I_S|\le 2|V_S|-3c<2|V_S|-3$.~\hfill\qedsymbol
+\end{v3proofbox}
+
+\rthm{Corollary}{b-00188}{No self-loops or parallel edges~\cite[Proposition 5]{Wang}, \cite[Section 2.1]{operatope}} \emph{A nonzero graph has no self-loop and at most one edge between any two vertices.}
+
+\begin{v3proofbox}
+\textbf{Proof.} A self-loop is shorted, whereas two resistors between the same nodes divide current in parallel:
+\begin{equation*}
+\text{self-loop: }t_ey_{e,+\dot a}=0\;\;(t_e>0)\implies y_{e,+\dot a}=0,\qquad
+\text{parallel pair: }t_ey_{e,+\dot a}=t_{e'}y_{e',+\dot a},
+\end{equation*}
+so the parallel pair $(y_e,y_{e'})\in\mathbb R^4$ depends on $y_e\in\mathbb R^2$ and one real ratio $t_e/t_{e'}$, spanning at most three real directions.~\hfill\qedsymbol
+\end{v3proofbox}
+\rthm{Lemma}{b-00207}{Counts at $n$ loops} \emph{A nonzero connected $n$-loop graph satisfies}
+\begin{equation}\label{eq-1-11}
+\begin{gathered}
+|V|=n+2,\qquad |I|=2n+1,\qquad
+|I|-|V|+1=n,\\
+|I_S|\le2|V_S|-3\qquad(S\subseteq\Gamma,\ \chg{I_S\ne\emptyset}).
+\end{gathered}
+\end{equation}
+
+\begin{proofbox}
+\textbf{Proof.} Lemma~\ref{b-00180} and $n=|I|-|V|+1$ give the first line; Lemma~\ref{b-00194} gives the second.~\hfill\qedsymbol
+\end{proofbox}
+
+\subsection{Cubic \chg{interactions: fan classification}}\label{sec-only-fans}
+
+By~\eqref{eq-1-1}, a graph of $Q_n$ has $n+1$ interaction vertices and one insertion $\mathcal O$. We call an edge that joins an interaction vertex to $\mathcal O$ a \emph{spoke}, and write $\deg_\Gamma\mathcal O$ for the number of spokes of a graph $\Gamma$, the degree of $\mathcal O$; by Corollary~\ref{b-00188} it is at most $n+1$.
+
+\rthm{Proposition}{b-00210}{Graphs of $Q_n$ with cubic vertices are fans} \emph{For a translation-invariant interaction $\mathcal I$ whose vertices have degree at most three, every nonzero connected $n$-loop kernel with one local-operator insertion is a fan of cubic vertices (Figure~\ref{fig-sum-families}(a)), for $n\ge1$ (at $n=0$, the single-edge tree represents the classical supersymmetry transformation $Q_0$). The interaction vertices form a path; each is joined to the insertion, and one output field remains at each endpoint of the path.}
+
+The proposition follows from two lemmas.
+
+\rthm{Lemma}{b-00213}{$\deg_\Gamma\mathcal O$ is maximal} \emph{In a graph of Proposition~\ref{b-00210}, $\deg_\Gamma\mathcal O=n+1$: every interaction vertex is joined to $\mathcal O$ by one edge and exactly two interaction fields remain uncontracted\chg{, residing on two distinct interaction vertices}.}
+
+\begin{v3proofbox}
+\textbf{Proof.}
+In~\eqref{eq-D-lambda}, the root current $\lambda_{n+2}=-\sum_{{v=1}}^{n+1}\lambda_v$ at $\mathcal O(0)$ is fixed by conservation, while an interaction vertex $v\le n+1$ injects $\lambda_v\ne0$ precisely when at least one field at $v$ remains uncontracted (multiple uncontracted fields at the same vertex $v$ enter $\mathcal I_\Gamma(\lambda;z)$ through their single summed source $\lambda_v$). If at most one interaction vertex $v_0\le n+1$ carries a nonzero source, linearity of Kirchhoff's equations forces every chord current to take the collinear form $y_{e,+\dot a}(t)=c_e(t)\,\lambda_{v_0,+\dot a}$, so
+\begin{equation*}
+dy_{e,+\dot+}\wedge dy_{e,+\dot-}=(dc_e\wedge dc_e)\,\lambda_{v_0,+\dot+}\lambda_{v_0,+\dot-}=0
+\end{equation*}
+and the currents sweep out at most $n<2n$ real directions. A nonzero $n$-loop kernel ($n\ge1$) therefore requires at least two source-carrying interaction vertices; combining Corollary~\ref{b-00188} and Lemma~\ref{b-00207} gives
+\begin{equation}\label{eq-cubiccount}
+\begin{aligned}
+2\;\le\;\#\{v\le n+1:\lambda_v\ne0\}
+&\le\#(\text{uncontracted }\mathcal I\text{-legs})\\
+&\le\underbrace{3}_{\text{degree bound}}\,
+\underbrace{(n+1)}_{\mathcal I\text{ vertices}}
+-\underbrace{2\bigl(2n+1-\deg_\Gamma\mathcal O\bigr)}_{\substack{\text{letters contracted between}\\\mathcal I\text{ vertices}}}
+-\underbrace{\deg_\Gamma\mathcal O}_{\substack{\text{edges from }\mathcal O\\\text{to }\mathcal I\text{ vertices}}}\\
+&=\underbrace{\deg_\Gamma\mathcal O}_{\substack{\le n+1\\\text{by Corollary~\ref{b-00188}}}}-n+1\;\le\;2,
+\end{aligned}
+\end{equation}
+forcing equality at every step: $\deg_\Gamma\mathcal O=n+1$, every interaction vertex is cubic, and the two uncontracted interaction legs sit on distinct vertices.~\hfill\qedsymbol
+\end{v3proofbox}
+
+\rthm{Lemma}{b-00217}{No interaction cycles} \emph{If every interaction vertex is joined to $\mathcal O$, no subgraph $S$ on interaction vertices carries a cycle.}
+
+\begin{proofbox}
+\textbf{Proof.} A loop of resistors on the interaction nodes $V_S$, together with their $|V_S|$ spokes, gives a subcircuit on $V_S\cup\{\mathcal O\}$ with more resistors than the local count of Ohm's law allows (Lemma~\ref{b-00194}):
+\begin{equation*}
+|I_S|+|V_S|\ge2|V_S|>2(|V_S|+1)-3 .
+\end{equation*}
+\par\vspace{-\medskipamount}\noindent\hspace*{\fill}\qedsymbol
+\end{proofbox}
+
+\begin{proofbox}
+\textbf{Proof of Proposition~\ref{b-00210}.} By Lemma~\ref{b-00213}, each of the $n+1$ cubic interaction nodes is wired to $\mathcal O$ by one spoke, which leaves $2n+1-(n+1)=n$ internal resistors; they close no loop (Lemma~\ref{b-00217}) and form a tree. Each node spends one terminal on its spoke and keeps at most two for internal resistors, so the tree is a chain: its interior nodes wire all three terminals, and each end keeps one free terminal, the two sources of Lemma~\ref{b-00213}.~\hfill\qedsymbol
+\end{proofbox}
+
+\rthm{Corollary}{b-00222}{Renormalizable theories} \emph{For every renormalizable $\mathcal N=1$ gauge theory, massless or massive, every nonzero connected graph of $Q_n$, $n\ge1$, with one insertion $\mathcal O$ is a fan of cubic vertices.}
+
+\begin{proofbox}
+\textbf{Proof.} The superpotential has degree at most three, so Proposition~\ref{b-00210} applies.~\hfill\qedsymbol
+\end{proofbox}
+
+\subsection{Superpotential vertices of higher degree: spiders}\label{sec-spider-classification}
+
+\rthm{Proposition}{b-00225}{Superpotential vertices and antifield count} \emph{For the interaction~\eqref{eq-B-10}, allow $\bar W(\gamma,w)$ to have arbitrary degree. Every nonzero connected $n$-loop graph of $Q_n\mathcal O$ with one insertion $\mathcal O$ \chg{($n\ge0$)} contains at most one $\bar W$ vertex, and each graph term lowers the number of $b,\beta$ factors by $n$ plus the number of $\bar W$ vertices.}
+
+We prove Proposition~\ref{b-00225} with the help of two lemmas.
+
+\rthm{Lemma}{lem-antifield-terminals}{Antifield terminals} \emph{Every contraction pairs a $b$ or $\beta$ factor with a $c$ or $\gamma$ factor. A gauge or matter vertex of~\eqref{eq-B-10} supplies one $b$ or $\beta$ factor, and a $\bar W$ vertex none.}
+
+\begin{v3proofbox}
+\textbf{Proof.} In~\eqref{eq-B-10}, each gauge ($bcc$) or matter ($\gamma c\beta$) monomial carries one $(b,\beta)$ antifield terminal, whereas $\bar W(\gamma,w)$ depends on $\gamma_i$ and $w_{\dot a}^A=-\tfrac12\partial_{+\dot a}c^A$~\eqref{footnote-16--eq3.4} and supplies zero $(b,\beta)$ terminals.~\hfill\qedsymbol
+\end{v3proofbox}
+
+\rthm{Lemma}{b-00228}{Internal edges} \emph{A nonzero connected $n$-loop graph of $Q_n$ \chg{($n\ge0$)} has at least $n$ edges between interaction vertices.}
+
+\begin{v3proofbox}
+\textbf{Proof.} Because parallel edges between $\mathcal O$ and the same interaction vertex vanish by Corollary~\ref{b-00188}, at most $n+1$ of the $2n+1$ edges (Lemma~\ref{b-00207}) meet $\mathcal O$:
+\begin{equation*}
+\#(\text{internal edges})=2n+1-\deg_\Gamma\mathcal O\;\ge\;2n+1-(n+1)=n,
+\end{equation*}
+independently of the degrees of the interaction vertices.~\hfill\qedsymbol
+\end{v3proofbox}
+
+\begin{proofbox}
+\textbf{Proof of Proposition~\ref{b-00225}.} By Lemmas~\ref{lem-antifield-terminals} and~\ref{b-00228},
+\begin{equation}\label{eq-1-15}
+\begin{gathered}
+\underbrace{n}_{\substack{\deg_\Gamma\mathcal O\le n+1\\
+\text{at most }n+1\text{ spokes}}}
+\le
+\underbrace{2n+1-\deg_\Gamma\mathcal O}_{\text{internal resistors}}
+\le
+\underbrace{n+1-\#(\bar W\text{ vertices})}_{\substack{
+\text{antifield terminals,}\\
+\text{one per internal resistor}}}
+\\[3pt]
+\Longrightarrow\quad\#(\bar W\text{ vertices})\le1,
+\end{gathered}
+\end{equation}
+and each of the $2n+1$ resistors takes one antifield terminal, a $b$ or $\beta$ factor:
+\begin{equation}\label{eq-antifield-loss}
+\begin{aligned}
+\#(b,\beta\text{ in the output})
+&=\#(b,\beta\text{ in }\mathcal O)
+  +\bigl[n+1-\#(\bar W\text{ vertices})\bigr]-(2n+1)\\
+&=\#(b,\beta\text{ in }\mathcal O)
+  -n-\#(\bar W\text{ vertices}).
+\end{aligned}
+\end{equation}
+\par\vspace{-\medskipamount}\noindent\hspace*{\fill}\qedsymbol
+\end{proofbox}
+
+\rthm{Corollary}{b-00235}{Finite loop order} \emph{For $\bar W$ of any degree, or a formal power series read coefficientwise, $Q_n\mathcal O=0$ for $n>\#(b,\beta\text{ in }\mathcal O)$, and terms with a $\bar W$ vertex vanish already for $n+1>\#(b,\beta\text{ in }\mathcal O)$.}
+
+\begin{proofbox}
+\textbf{Proof.} The left-hand side of~\eqref{eq-antifield-loss} is nonnegative.~\hfill\qedsymbol
+\end{proofbox}
+
+Corollary~\ref{b-00235} and dimensional counting make the perturbative expansion truncate at a finite order on every polynomial local operator, so that the perturbative cohomology is well defined without auxiliary cutoffs.
+
+\rthm{Proposition}{b-00240}{Graphs with one superpotential vertex} \emph{For the interaction~\eqref{eq-B-10}, a nonzero connected $n$-loop graph of $Q_n$, $n\ge1$, with one insertion $\mathcal O$ and one $\bar W$ vertex joins $\mathcal O$ to all $n+1$ interaction vertices, for any degree of $\bar W$. Removing $\mathcal O$ leaves a tree whose arms meet at $\bar W$, i.e., a spider (Definition~\ref{b-00380}).}
+
+\begin{proofbox}
+\textbf{Proof.} With one $\bar W$ vertex the two bounds in~\eqref{eq-1-15} coincide:
+\begin{equation}\label{eq-superpotential-spokes}
+n\le2n+1-\deg_\Gamma\mathcal O\le n
+\quad\Longrightarrow\quad
+\deg_\Gamma\mathcal O=n+1,
+\end{equation}
+so every interaction node is wired to $\mathcal O$, and the $n$ internal resistors close no loop (Lemma~\ref{b-00217}) and form a tree. A cubic node keeps at most two internal resistors besides its spoke, so \chg{every branch point of the tree sits} at the $\bar W$ node; with $a$ arms of $\ell_i$ cubic nodes,
+\begin{equation}\label{eq-1-16}
+\begin{gathered}
+\Gamma\setminus\{\mathcal O\}
+=\text{arms of lengths }\ell_1,\ldots,\ell_a\text{ meeting at }\bar W,\\
+\sum_{{i=1}}^{a}\ell_i=n,\qquad\ell_i\ge1,\qquad\deg\bar W\ge a+1,
+\end{gathered}
+\end{equation}
+where $\deg\bar W$, the number of field factors of the contributing monomial, covers the $a$ internal resistors at the $\bar W$ node and its spoke.~\hfill\qedsymbol
+\end{proofbox}
+
+\rthm{Remark}{b-00246}{Specialization to $\deg\bar W\le3$} With at most two arms the graph of Proposition~\ref{b-00240} reduces to a fan; the bound $a+1\le\deg\bar W$ forces $a\le2$ whenever $\deg\bar W\le3$.
+
+\rthm{Corollary}{b-00247}{Graphs of $Q_n$} \emph{For the interaction~\eqref{eq-B-10}, every nonzero connected graph of $Q_n$, $n\ge1$, with one insertion $\mathcal O$ is a fan, or a spider whose arms meet at its $\bar W$ vertex (Definition~\ref{b-00380}); for $\deg\bar W\le3$ it is a fan.}
+
+\begin{proofbox}
+\textbf{Proof.} Combine Propositions~\ref{b-00210}, \ref{b-00225} and~\ref{b-00240}.~\hfill\qedsymbol
+\end{proofbox}
+
+This completes the classification of the graphs of $Q_n$; the marked graphs of the quantum product (Section~\ref{sec-product}) involve more general forests of interaction trees attached to both insertions, classified in Section~\ref{sec-dressed-definition}.

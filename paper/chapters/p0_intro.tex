@@ -1,0 +1,60 @@
+\section{Introduction}\label{sec-introduction}
+
+In a unitary superconformal theory the BPS states are the cohomology of a nilpotent supercharge $Q$. Each class has a unique harmonic representative, annihilated by $Q$ and by its radial adjoint $Q^\dagger=S$. For $Q=Q^4_-$ in $\mathcal N=4$ Yang--Mills theory these are the $1/16$-BPS states~\cite[Section 2]{ChangYin}. Their dimensions are fixed by their spins and R-charges. Loop corrections to the supercharge decide which classical classes remain BPS in the quantum theory, and so constrain the microscopic states of the dual AdS black holes~\cite{KonishiBH}.
+
+In the physical theory these corrections require renormalized composite operators and their counterterms. The holomorphic twist is much simpler. It combines the supercharge with the gauge symmetry in the Batalin--Vilkovisky (BV) formalism~\cite{semichiral,BK}, and reduces the theory to a small number of fields on $\mathbb C^2$. The graph integrals are ultraviolet finite~\cite[Theorem 5 and Corollary 4]{Wang}, so no counterterms are needed. The corrections to the supercharge on composite operators are the higher brackets of~\cite{higher,BK}. They contain the Konishi anomaly and the relations of the chiral ring~\cite{Konishi,CDSW}, and the complete one-loop term $Q_1$ was computed in~\cite{BK} (see~\cite{KonishiBH} for its $\mathcal N=4$ Konishi component). The perturbative BPS cohomology requires all loop orders.\footnote{Instantons can lift further classes~\cite[Section 1]{semichiral}, \cite[Section 2.2.1]{BK}.} We compute them in this paper.
+
+\subsubsection*{Circuit reduction}\label{intro-circuit-reduction}
+
+The higher brackets are integrals over a region of Schwinger parameters called the operatope~\cite{operatope}.\footnote{One-loop finiteness on $\mathbb C^d$ was proved in~\cite[Theorem 3.4]{Williams}. Finiteness at all orders, the locality of the boundary integrals and the Kirchhoff structure of the integrands are due to~\cite[Sections 2--4]{Wang}. The current variables and the Laman constraints are from~\cite[Section 2]{operatope}, the higher operations from~\cite{higher}, and the holomorphic supercharge from~\cite{semichiral,BK}.} Its equations~\cite[Equations (2.26), (2.31), (2.33)]{operatope} are Ohm's and Kirchhoff's laws of an electrical network. The Schwinger time of an edge is a resistance, the holomorphic momenta of the output letters are injected currents, and the weighted Laplacian of~\cite[Definition 12, Remark 6]{Wang} is the conductance matrix.\footnote{For ordinary Feynman integrals this analogy is classical~\cite{Mathews,PSS}.}
+
+Ohm's law is local, so parts of the network can be replaced by equivalent ones. We apply series, parallel and star--triangle reductions repeatedly and carry the sources along.\footnote{A single star--triangle move is a known change of Schwinger variables~\cite[Lemma 2.4.23]{Panzer}.} The variables become the fractions in which currents divide, the spanning-tree denominators cancel, and every Taylor coefficient of the kernel is a finite sum of factorials. This explains the cube recursion of Gui, Wang and Williams~\cite[Theorem 4.13 and Remark 4.14]{GWW}, which was evaluated for fans through three loops in~\cite[Sections 4.4--4.6]{GWW}, and extends it to graphs outside its class.
+
+The Laman condition and the count of antifields leave few graphs. In every four-dimensional $\mathcal N=1$ gauge theory with a polynomial superpotential, $Q_n$ is a sum of two families, the fans and the spiders (Figure~\ref{fig-sum-families}). If the superpotential is at most cubic, as in $\mathcal N=4$ Yang--Mills theory, only fans occur. We evaluate both families in closed form at every loop order.
+
+\subsubsection*{The quantum BPS ring}\label{intro-quantum-bps-ring}
+
+At $n$ loops the supercharge acts on $n+1$ letters at once, so it violates the Leibniz rule for the ordinary product. The higher brackets also provide a quantum product~\cite{higher}. When the gauge anomaly cancels, the BRST supercharge is nilpotent and obeys the Leibniz rule for this product. We prove that this product is associative and graded commutative on cohomology, and that it is cohomologous to normal ordering, the integral over a three-sphere against the Bochner--Martinelli kernel. \spaceskip=0.27em plus 0.14em minus 0.085em From three loops on, fully reducing forests to tree diagrams can require star--triangle moves.\spaceskip=0pt
+
+The product has two immediate uses. Lifting~\cite[Section 1]{semichiral} needs to be tested only on generators of the ring. And every multi-graviton operator of $\mathcal N=4$ Yang--Mills theory has an explicit closed completion at all loop orders.
+
+\subsubsection*{Quantum BPS states}\label{intro-quantum-cohomology}
+
+The explicit operators $Q_1,Q_2,\ldots$ and the product turn the quantum BPS spectrum into a problem of linear algebra. We solve it order by order in $\hbar$. A classical class whose loop correction cannot be completed is lifted, together with a second class, and leaves the BPS spectrum. We develop an algorithm that carries this out at finite $N$, with all trace identities and all holomorphic derivatives included, and with ranks that hold over $\mathbb Q$. The calculations are available in the repository~\cite{Repo}, and the text links to them.
+
+For $\mathcal N=4$ Yang--Mills theory we obtain complete results for low-rank gauge groups up to a fixed level $2(E+J_L)$, for example $36$ for $SU(3)$, $30$ for $SO(7)$ and $Sp(3)$, and $31$ for $G_2$ (Table~\ref{tab-census-overview}). Lifting turns out not to stop at one loop. Two-loop lifts occur for every compact simple gauge group. In $G_2$ the first one that we know, at level $36$, cannot be obtained by iterating $Q_1$ and needs the direct two-loop operator $Q_2$. In $SO(N)$ we find lifts at arbitrarily high order. The lifts also explain a puzzle about S-duality. The classical spectra of $SO(2n+1)$ and $Sp(n)$ differ for $n\ge3$~\cite{ChangLin,GLRT,KvLM}, and $d_1$ removes the difference at every charge in our range. At higher charges we find infinite families of classes lifted by $d_r$ with $r>1$. The excess powers of the gaugino bilinear in $SO(2n+1)$ disappear for every $n$, at orders that grow with $n$. In theories with less supersymmetry lifts are more common, and we find examples at two, three and four loops.
+
+\subsubsection*{Quantum fortuity}\label{intro-quantum-fortuity}
+
+Classically, a cohomology class is fortuitous if it relies on trace relations at finite $N$ and does not extend to larger $N$~\cite{ChangLinCover}. Fortuitous classes are candidates for black hole microstates, while the others are identified with gravitons. The loop-corrected supercharge does not commute with restriction from rank $N+1$ to rank $N$, so this definition loses its meaning in the quantum theory, and loop effects can mix the two kinds of states.
+
+The S-dual pair $SO(7)$ and $Sp(3)$ shows that this happens. At level $24$ there is a classically fortuitous class $\omega$ in $Sp(3)$ that survives to all loop orders, with a closed completion $\widehat\omega=\omega+O(\hbar)$. The dual state in $SO(7)$ is a multi-graviton. The quantum product resolves the contradiction. In $Sp(3)$ there is a combination of graviton products $P(\hbar)=P_0+\hbar P_1+\cdots$ whose classical term $P_0=Q_0K$ is exact. However, the remainder is not exact, and with a suitable normalization of $\omega$ we find\looseness=-1
+\begin{equation*}
+P(\hbar)-\mathbf QK=\hbar\,\widehat\omega ,\qquad \mathbf Q\widehat\omega=0 .
+\end{equation*}
+\looseness=0 The fortuitous class is a product of gravitons divided by $\hbar$, invisible to the classical product. We therefore propose the following definition (Section~\ref{sec-quantum-fortuity-ring}).
+
+\rthm{Proposal}{prop-intro-quantum-fortuity}{Quantum fortuity}
+\emph{Consider a $\mathbf Q$-cohomology class that remains nonzero after inverting $\hbar$. It is \emph{quantum monotone} if it lies in the algebra generated by the single gravitons and their superconformal descendants under the product $\star$, that is, if some $\hbar^r$ times the class is a polynomial in single gravitons. Otherwise it is \emph{quantum fortuitous}.}
+
+We test the proposal on complete truncated rings. For $SO(7)$ and $Sp(3)$ through level $30$ there are $870$ quantum fortuitous components on each side, although the classical numbers differ, and the two rings are isomorphic. For $SO(9)$ and $Sp(4)$ through level $33$ there are $986$ on each side, and agreement requires products that vanish to second order in $\hbar$. A fortuitous class without derivatives cannot be absorbed in this way. The surviving fortuitous states of the BMN sector, among them the $SU(2)$ threshold state, are therefore quantum fortuitous.
+
+These examples show why we must study the BPS sector \emph{as a ring}. Cohomology dimensions at fixed charges do not determine which classes are generated by single gravitons.
+
+\vspace{-5pt}
+\subsubsection*{Outline}
+\begingroup
+\setlength{\baselineskip}{12pt}
+\setlength{\parskip}{2.1pt}
+
+{\spaceskip=0.21em plus 0.03em minus 0.08em\xspaceskip=0.24em\looseness=-1 The paper has three parts. Each of Parts~II and~III opens with a summary that can be read on its own.\par}
+
+\emph{Part~I} (Section~\ref{sec-BV}) is intended primarily for readers new to the holomorphic twist. It reviews the twist, the higher brackets and their reduction to a current integral.
+
+\emph{Part~II} derives $Q_n$ and the product. Section~\ref{sec-summary} states the results and introduces the circuit picture. Section~\ref{sec-restrictions} determines which graphs contribute. Section~\ref{sec-fans} computes the fan kernels, Section~\ref{sec-product} the quantum product, and Section~\ref{sec-forests} the spider and forest kernels. Section~\ref{sec-supercharge} assembles the $n$-loop supercharge of $\mathcal N=4$ Yang--Mills theory. For further applications of circuit reduction in holomorphic and holomorphic--topological theories, see the \href{https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams}{Feynman diagrams repository}.
+
+\emph{Part~III} uses these formulas. Section~\ref{sec-summary-three} summarizes the results. Section~\ref{sec-lifting} proves that multi-gravitons remain closed and develops the obstruction theory. Section~\ref{sec-algorithm} describes the algorithm with worked examples. Section~\ref{sec-quantum-fortuity-ring} studies the quantum ring and quantum fortuity, Section~\ref{sec-glueball-exceptional} collects the results by gauge group, and Section~\ref{sec-conclusion} discusses open problems. We regularly update the \href{https://github.com/lbotao399-stack/quantum-lifts-results}{Quantum lifts repository} with the latest results.
+
+Appendix~\ref{sec-notation} fixes the notation and contains a table of symbols. The other appendices give the details of the twist, the global solution of the circuit equations, extensions of the graph calculus, explicit low-order formulas, and the symmetry algebra after the twist.
+\par\endgroup
+\vspace{-8.7pt}

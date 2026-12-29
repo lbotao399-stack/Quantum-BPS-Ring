@@ -1,0 +1,197 @@
+\section{The algorithm}\label{sec-algorithm}
+
+This section explains how we go from the operators $Q_n$ to the numbers in Table~\ref{tab-census-overview}. The input is a gauge algebra, a level and the kernels of Part~II. The output is a list of survivors, of lifted pairs and of ring generators, with ranks that hold over $\mathbb Q$. There are six steps.
+\begin{enumerate}[leftmargin=1.6em]
+\item Split the cochains into finite blocks labelled by Taylor diagrams (Section~\ref{sec-alg-blocks}).
+\item Count each block with characters, and build the matrices of $Q_0$ independently (Section~\ref{sec-alg-matrices}).
+\item Compute ranks modulo a prime and promote them to $\mathbb Q$ (Section~\ref{sec-alg-ranks}).
+\item Divide by products and derivatives to isolate new generators (Section~\ref{sec-alg-quotients}).
+\item Apply $Q_1,Q_2,\ldots$ to the generators and test the image (Sections~\ref{sec-alg-first} and~\ref{sec-alg-higher}).
+\item Divide vanishing products by $\hbar$ to find the quantum fortuitous part (Section~\ref{sec-alg-product}).
+\end{enumerate}
+We describe $\mathcal N=4$ Yang--Mills theory, where a large symmetry makes the blocks small. The theories of Section~\ref{sec-results-deformations} have fewer symmetries, and there we work directly in charge sectors, with the same steps three to five. Section~\ref{sec-alg-reproduce} lists where each step is implemented.
+
+\subsection{Blocks: Taylor diagrams}\label{sec-alg-blocks}
+
+The undifferentiated ghost drops out of local operators. A letter is therefore a Taylor coefficient of the superfield $C(x^+,\theta)$ of positive order in the five variables $(x^{+\dot+},x^{+\dot-}\,|\,\theta_1,\theta_2,\theta_3)$. We call its order $k\ge1$ the \emph{size} of the letter. For example $\gamma^I$ and $\partial_{+\dot a}c$ have size one, while $\beta_I$, $\partial_{+\dot a}\gamma^I$ and $\partial_{+\dot a}\partial_{+\dot b}c$ have size two. A cochain of $Y$ letters has total size
+\begin{equation}\label{eq-alg-degree}
+d=\Theta+n_++n_-,\qquad j=2d+n_++n_- .
+\end{equation}
+
+Linear substitutions of the five variables generate $\mathfrak{gl}(2|3)$ and commute with $Q_0$. Its irreducible representations in this complex are labelled by Young diagrams with $d$ boxes~\cite{Sergeev,BereleRegev}. We label them by the diagram $t=(t_1\ge t_2\ge\cdots)$ in the convention in which each $\theta_I$ fills a horizontal strip and each dotted derivative a vertical strip. Three horizontal and two vertical strips can cover $t$ only if $t_4\le2$, and the lowest level at which $t$ occurs is
+\begin{equation}\label{eq-alg-window}
+j_{\min}(t)=2|t|+|t_{>3}|,\qquad |t_{>3}|:=t_4+t_5+\cdots .
+\end{equation}
+A calculation complete through level $j$ thus needs only the finitely many diagrams with $j_{\min}(t)\le j$. Let $C^Y(t)$ be the multiplicity space of $t$ among cochains with $Y$ letters, and $H^Y(t)$ its $Q_0$-cohomology. Every charge follows from these spaces by
+\begin{equation}\label{eq-alg-branching}
+\dim H(Q_0)_{(\theta;n_+,n_-)_Y}
+=\sum_{{t:\ |t|=d}}K_t(\theta\,|\,n_+,n_-)\,\dim H^Y(t),
+\end{equation}
+where $K_t$ counts the fillings of $t$ by three horizontal strips of sizes $\theta_I$ and two vertical strips of sizes $n_\pm$. No charge is lost and no highest-weight condition is imposed by hand. For $SO(7)$ and $Sp(3)$ through level $30$, for instance, $424$ diagrams determine $51{,}784$ charges.
+
+We abbreviate a diagram by its row lengths, with $A=1$, $B=2$, $C=3$ and so on, and append the number of letters. Thus $FFF_{11}$ is the diagram $(6,6,6)$ with $Y=11$, whose lowest component is the sector $(6,6,6;0,0)_{11}$ at level $36$. The whole representation has $64$ components, at levels $36$ to $42$. For $SU(N)$ a superscript $\pm$ denotes the sign under charge conjugation, which acts on every letter by minus the transpose.
+
+\subsection{Cochains at finite \texorpdfstring{$N$}{N} and the matrices of \texorpdfstring{$Q_0$}{Q\_0}}\label{sec-alg-matrices}
+
+\paragraph{Counting.}
+The dimension of $C^Y(t)$ must include all finite-$N$ trace identities. For $SU(N)$ this is automatic with Schur--Weyl duality. Consider the colour singlets in a product of $Y$ matrices. A permutation $\sigma$ of the matrices acts on them. Before the trace part of each matrix is removed, the trace of this action, and the same trace with transposition of all matrices inserted, are
+\begin{equation}\label{eq-alg-schur-weyl}
+\sum_{\substack{\lambda\vdash Y\\\ell(\lambda)\le N}}\chi_\lambda(\sigma)^2,
+\qquad
+\sum_{\substack{\lambda\vdash Y\\\ell(\lambda)\le N}}\chi_\lambda(\sigma^2),
+\end{equation}
+with $\chi_\lambda$ the characters of the symmetric group. The bound $\ell(\lambda)\le N$ on the number of rows is the entire effect of the trace identities. Averaging these expressions against the character of the Taylor slots, with the statistics of the letters, gives $\dim C^Y(t)^\pm$. For the other groups we replace~\eqref{eq-alg-schur-weyl} by the multiplicity of the trivial representation in products of adjoint characters, computed with Weyl's formula. These counts use no matrix and later check the size of every matrix we build.
+
+\paragraph{Basis.}
+A singlet in $Y$ adjoint factors is a path of irreducible representations of $\mathfrak g$. It starts and ends at the trivial representation, and each step tensors with one adjoint. The Taylor slots are described by standard tableaux of $t$. Permutations of equal letters act on both labels at once, and projecting on the correct statistics leaves a basis of $C^Y(t)$ adapted to the sizes $(k_1,\ldots,k_Y)$ of the letters. No trace word and no trace relation ever appears.
+
+\paragraph{The classical differential.}
+In this basis $Q_0$ splits one letter into two. In the normalization $Q_0\Psi=\tfrac12[\Psi,\Psi]$, a letter of size $k$ goes to letters of sizes $i+l=k$ with $1\le i\le l$ and coefficient
+\begin{equation}\label{eq-alg-split}
+\frac{(-1)^{i(1+l)}}{1+\delta_{il}}\binom ki ,
+\end{equation}
+times the structure constants on the colour path and the projection on the tableaux. Each block of the matrix is a sum of Kronecker products of a small colour matrix and a small Taylor matrix. We never expand an operator in monomials.
+
+\subsection{Ranks over \texorpdfstring{$\mathbb Q$}{Q}}\label{sec-alg-ranks}
+
+Write $D_Y:C^Y(t)\to C^{Y+1}(t)$ for $Q_0$. We eliminate letter size by letter size. The rows are processed in groups of equal sizes, and only the current group and the columns still in play are kept in memory. Coordinates already used as pivots of $D_{Y-1}$ can be dropped from $D_Y$, because $D_YD_{Y-1}=0$. The arithmetic is modulo $p=251$ and is repeated modulo $239$. A matrix with entries in $\mathbb Z_{(p)}$ can only lose rank modulo $p$, so what remains is to show that no rank was lost.
+
+\rthm{Lemma}{lem-alg-rational}{From modular to rational ranks}
+\emph{Let $h_Y^{(p)}=\dim C^Y-\operatorname{rank}_pD_{Y-1}-\operatorname{rank}_pD_Y$. Then $\dim H^Y(t)\le h_Y^{(p)}$ over $\mathbb Q$. If $h_Y^{(p)}=0$, or if $H^Y(t)$ is known to contain $h_Y^{(p)}$ independent classes, then $\operatorname{rank}_pD_{Y-1}=\operatorname{rank}_{\mathbb Q}D_{Y-1}$ and $\operatorname{rank}_pD_Y=\operatorname{rank}_{\mathbb Q}D_Y$.}
+
+\begin{v3proofbox}
+\textbf{Proof.} Since $\operatorname{rank}_p\le\operatorname{rank}_{\mathbb Q}$ for both maps, $\dim H^Y=\dim C^Y-\operatorname{rank}_{\mathbb Q}D_{Y-1}-\operatorname{rank}_{\mathbb Q}D_Y\le h_Y^{(p)}$. If $\dim H^Y\ge h_Y^{(p)}$ as well, then the two inequalities between ranks add up to an equality, so each of them is one.\hfill\qedsymbol
+\end{v3proofbox}
+
+In practice cohomology is sparse, and a vanishing $h_{Y\pm1}^{(p)}$ next to an interesting block fixes both of its ranks. Otherwise independent classes come from explicit gravitons, from Cartan restriction or from the Euler characteristic of the block. The largest length $Y=d$ needs no elimination: all letters then have size one, $Q_0$ imposes that they commute, and the quotient is a space of multisymmetric functions of the eigenvalues~\cite{Vaccarino,Domokos}.
+
+Once the ranks are exact, the pivot minors are invertible over $\mathbb Z_{(p)}$. We solve the same pivot equations over $\mathbb Q$ and obtain rational representatives of each class and rational functionals $\ell$ with $\ell(\operatorname{im}Q_0)=0$ that separate them. These two sets of vectors are all that later steps need. In tables, $[\mathbb Q]$ marks a rank proved over $\mathbb Q$, $[p]$ a rank computed modulo one large prime, and $[p,p']$ agreement at two primes.
+
+\subsection{Products, derivatives and new generators}\label{sec-alg-quotients}
+
+Most of $H^Y(t)$ consists of products and derivatives of simpler classes. To find what is new we compute three nested subspaces: the image of large-$N$ cohomology, the span of all proper products, and that span together with holomorphic derivatives. Listing all products is wasteful. We use instead that every such class has a \emph{last operation}. It is a derivative of a class with the same length, or the product of a known class with an undifferentiated scalar trace. Traces of degree two and three suffice for $SU(3)$, by the Cayley--Hamilton identity.
+
+This gives a short list of columns for each block. Commuting two operations produces exact linear relations among the columns, which bound their span from above. Evaluating them with the functionals $\ell$ of the previous step bounds it from below. When the two bounds meet, the quotient is exact.
+
+As an example take $GFF_{12}^+$ in $SU(3)$ at level $38$. The block has $22{,}645$ cochains with incoming rank $8{,}705$ and outgoing rank $13{,}938$, so $\dim H=2$. There are $15$ last operations and $14$ independent relations, which leaves one dimension of products and derivatives. The other class is a new generator, a flavour triplet (\repo{algorithms/su_obstructions_20261223/primaries/PROOF.md}{proof}).
+
+\subsection{The first differential}\label{sec-alg-first}
+
+\paragraph{One target.}
+At each order $\hbar^r$ the loop corrections remove one $\theta_1\theta_2\theta_3$ and add one $\partial_{+\dot+}\partial_{+\dot-}$ per loop. The substitutions of $\mathfrak{gl}(2|3)$ acquire $\hbar$-corrections, and with these $d_1$ is equivariant up to the corresponding one-dimensional character. On diagrams this gives the simple rule
+\begin{equation}\label{eq-alg-routing}
+d_1:\ H^Y(t)\longrightarrow H^{Y}(t^{(1)}),\qquad
+t^{(r)}=(t_1-r,\,t_2-r,\,t_3-r,\,\underbrace{2,\ldots,2}_{r},\,t_4,t_5,\ldots).
+\end{equation}
+Each of the first three rows loses a box and one new row of length two appears. If $t_3=0$, then $d_1=0$. For example $FFF$ can only reach $EEEB$. One matrix element at the highest weight decides the fate of the entire representation, all $64$ components in this case. Higher differentials follow the same pattern $t\to t^{(r)}$ with $Y\to Y+1-r$ whenever the corrected substitutions act on the relevant page, as they do in all the cases we quote.
+
+\paragraph{The test.}
+Take a rational representative $\mathcal O_0$ of a generator and apply the $n=1$ operator of Theorem~\ref{b-00088} with all its Taylor terms~\eqref{eq-fan-full-taylor}. Only sizes up to the largest letter contribute. Projecting on $t^{(1)}$ gives one column $v$. With $D_{\mathrm{in}}$ the matrix of $Q_0$ into the target block,
+\begin{equation}\label{eq-alg-d1-test}
+\operatorname{rank}d_1=\operatorname{rank}\bigl[\,D_{\mathrm{in}}\,|\,v\,\bigr]-\operatorname{rank}D_{\mathrm{in}} .
+\end{equation}
+Equivalently, $d_1[\mathcal O_0]_{\hbar^0}\ne0$ if and only if $\ell(v)\ne0$ for some $\ell$ with $\ell D_{\mathrm{in}}=0$. For several sources we adjoin all their images at once.
+
+\paragraph{Worked example: $SU(3)$ at level $36$.}
+The source is $FFF_{11}^-$ and the target is $EEEB_{11}^-$. In sectors this is
+\begin{equation}\label{eq-alg-level36}
+d_1:\ (6,6,6;0,0)_{11}^-\longrightarrow(5,5,5;1,1)_{11}^- .
+\end{equation}
+Table~\ref{tab-alg-level36} shows the blocks. The source has two classes. One is a multi-graviton, on which $d_1$ vanishes. The incoming rank at the target is $30{,}911$, and adjoining the image of the other class raises it to $30{,}912$ at both primes. Hence $\operatorname{rank}d_1=1$. The source keeps one class and the target ten. This is the only lift in $SU(3)$ through level $36$, and in physical charges it removes one pair of flavour and rotation singlets (\repo{algorithms/su3_d1_20261221/README.md}{calculation}).
+
+\begin{table}[ht!]
+\centering
+\caption{The blocks of the first lift in $SU(3)$. The last column is $\dim C-\operatorname{rank}D_{\mathrm{in}}-\operatorname{rank}D_{\mathrm{out}}$. The zeros at the neighbouring lengths prove the ranks at $FFF_{11}$ over $\mathbb Q$ by Lemma~\ref{lem-alg-rational}. At $EEEB_{10}$ the one class is constructed explicitly, which proves the incoming rank $30{,}911$.}\label{tab-alg-level36}
+{\small\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrr}
+\toprule
+Block ($C=-1$) & $Y$ & $\dim C$ & $\operatorname{rank}D_{\mathrm{in}}$ & $\operatorname{rank}D_{\mathrm{out}}$ & $\dim H$\\
+\midrule
+$FFF$ & $10$ & $2{,}142$ & $485$ & $1{,}657$ & $0$\\
+ & $11$ & $4{,}785$ & $1{,}657$ & $3{,}126$ & $2$\\
+ & $12$ & $6{,}582$ & $3{,}126$ & $3{,}456$ & $0$\\
+\midrule
+$EEEB$ & $10$ & $48{,}245$ & $17{,}333$ & $30{,}911$ & $1$\\
+ & $11$ & $63{,}895$ & $30{,}911$ & $32{,}973$ & $11$\\
+ & $12$ & $55{,}279$ & $32{,}973$ & $22{,}306$ & $0$\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Higher differentials}\label{sec-alg-higher}
+
+\paragraph{Tests that need no matrix.}
+Many higher differentials vanish for structural reasons, and we check these first. The target may be empty. The derivative count of Lemma~\ref{b-00094} may forbid it. Cartan restriction may be injective on the target, in which case Proposition~\ref{prop-cartan-image-vanishing} applies. Or the source may be a product of closed classes.
+
+\paragraph{Two loops.}
+Otherwise we solve $Q_0\mathcal O_1=-Q_1\mathcal O_0$ on the pivots already found and form
+\begin{equation}\label{eq-alg-d2}
+v_2=Q_2\mathcal O_0+Q_1\mathcal O_1 ,\qquad
+W_2=\operatorname{im}Q_0+Q_1(\ker Q_0).
+\end{equation}
+By Proposition~\ref{prop-ch9-subspace-certificate}, $d_2[\mathcal O_0]_{\hbar}\ne0$ if and only if $v_2\notin W_2$. A single rational functional $\ell$ that vanishes on $W_2$ and not on $v_2$ is a complete proof. The second summand of $W_2$ accounts for the freedom in $\mathcal O_1$. It is generated by the classes in the cohomology of the block that contains $\mathcal O_1$, so it needs only a few extra columns.
+
+\paragraph{Worked example: $G_2$ at level $36$.}
+The block $FFF_{13}$ of $G_2$ has $44{,}798$ cochains and ranks $21{,}437$ and $23{,}360$, so it contains one class $[\mathcal O_0]$. Its one-loop target $EEEB_{13}$ has no cohomology, which gives $d_1=0$ and a solution $\mathcal O_1$. The two-loop target is $DDDBB_{12}$. Evaluated modulo $251$ and up to a common factor, the functional $\ell$ gives
+\begin{equation}\label{eq-alg-g2}
+\ell(Q_2\mathcal O_0)+\ell(Q_1\mathcal O_1)\equiv18+130=148\not\equiv0 .
+\end{equation}
+Neither term is $Q_0$-closed by itself. This is a two-loop lift for which iterating the one-loop supercharge would not be enough, and it uses the full strength of Theorem~\ref{b-00088} (\repo{algorithms/g2_d2_20261219/README.md}{calculation}).
+
+\paragraph{Arbitrary order.}
+The same procedure continues with $v_r=\sum_{j=1}^{r}Q_j\mathcal O_{r-j}$ and the subspace $W_r$ of~\eqref{eq-ch9-indeterminate-subspace}. To prove that a given \emph{target} is not hit, it is often easier to transpose the problem. Start from a functional $L_0$ with $L_0Q_0=0$ and $L_0(\mathcal O)\ne0$, and solve
+\begin{equation}\label{eq-alg-dual-chain}
+\sum_{j=0}^{s}L_{s-j}Q_j=0\qquad(1\le s\le r).
+\end{equation}
+Then $[\mathcal O]$ survives as a target through order $r$. For the glueball powers of Section~\ref{sec-orthogonal-glueball-details} these equations can be solved in closed form for all $N$.
+
+\subsection{The quantum product quotient}\label{sec-alg-product}
+
+The surviving dimension at each charge is now known. To determine the quantum fortuitous part we need the span of protected products in $H(\mathbf Q)$, including those that vanish classically. Let $P^{(a)}(\hbar)$ be the marked products of single gravitons at a given charge.
+\begin{enumerate}[leftmargin=1.6em]
+\item Compute the span of the classes $[P^{(a)}_0]_{\hbar^0}$ and the linear relations among them.
+\item For each relation $P=\sum_ac_aP^{(a)}$, solve $P_0=Q_0K$ and form the divided class~\eqref{eq-sum3-division}. Add its leading term $[P_1-Q_1K]_{\hbar^0}$ to the span.
+\item Repeat on the relations that remain. Proposition~\ref{prop-qf-derivative-bound} bounds the number of divisions by $\min(n_+,n_-)$, so the procedure ends.
+\end{enumerate}
+The survivors outside the final span are the quantum fortuitous classes. The step from classical to quantum product is again one application of $Q_1$, together with the one-loop kernel~\eqref{eq-2-34} for $P_1$.
+
+For $SU(3)$ through level $36$ the result reads~\cite{SUQuantum20261221}
+\begin{equation}\label{eq-alg-su3-count}
+\begin{aligned}
+\text{survivors}&=248{,}278{,}033-2=248{,}278{,}031,\\
+\text{protected products}&=248{,}264{,}292-1+1=248{,}264{,}292,\\
+\text{quantum fortuitous}&=13{,}739 .
+\end{aligned}
+\end{equation}
+The lift of Table~\ref{tab-alg-level36} removes one fortuitous class and one product. One division by $\hbar$ returns another class, the singlet $(2,2,2;4,4)_9^+$, to the products (\repo{algorithms/su_quantum_20261221/README.md}{calculation}).
+
+\subsection{Reproducing and extending the calculations}\label{sec-alg-reproduce}
+
+The repository~\cite{Repo} is arranged so that each statement in Part~III can be checked on its own, by a person or by an AI assistant. The \repo{guide/README.md}{guide} lists the results by gauge group, and the \repo{algorithms/README.md}{catalogue} lists every calculation. A calculation is one folder. Its front page states the result and the block dimensions, the accompanying notes give the proof, and a script recomputes the ranks and the pairing with $\ell$. The \repo{guide/replay.md}{replay page} collects the commands. The worked example of Section~\ref{sec-alg-first}, for instance, is repeated by running
+\begin{center}
+\texttt{python3 -B -u verify.py}
+\end{center}
+in the folder \texttt{algorithms/su3\_d1\_20261221}. Table~\ref{tab-alg-map} connects the steps above to the code.
+
+\begin{table}[ht!]
+\centering
+\caption{Where each step is implemented and documented.}\label{tab-alg-map}
+{\small\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Question & Start here\\
+\midrule
+Which diagrams and dimensions occur at finite $N$? & \repo{algorithms/su_windows_20261220/PROOF.md}{blocks and characters for $SU(N)$}\\
+How are the matrices of $Q_0$ built? & \repo{algorithms/g2_d2_20261219/FRAMES.md}{colour paths and Taylor tableaux}\\
+Is a class new, or a product or derivative? & \repo{algorithms/su_obstructions_20261223/primaries/PROOF.md}{separating new generators}\\
+Is $d_1$ nonzero? & \repo{algorithms/su3_d1_20261221/README.md}{$SU(3)$ at level $36$}\\
+Is $d_2$ nonzero, and is $Q_2$ needed? & \repo{algorithms/g2_d2_20261219/README.md}{$G_2$ at level $36$}\\
+Which products vanish classically but not quantum mechanically? & \repo{algorithms/su_quantum_20261221/README.md}{$SU(3)$ and $SU(4)$}, \repo{algorithms/so9_sp4_marked_20261221/README.md}{$SO(9)$ and $Sp(4)$}\\
+How do the S-dual theories compare? & \repo{guide/duality.md}{S-duality across ranks and levels}\\
+What are the numbers at every level? & \repo{data/README.md}{tables}\\
+What are the kernels of $Q_n$ and $\star$? & Theorem~\ref{b-00088}, Section~\ref{sec-forests} and~\cite{KernelRepo}\\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+A new calculation needs the same data as the examples: the diagram $t$ and length $Y$ of the source, the diagram $t^{(r)}$ of the target, the ranks of $Q_0$ at the neighbouring lengths and one functional $\ell$. The cost is dominated by the elimination in the target block, whose size grows quickly with $|t|$.

@@ -2,6 +2,8 @@
 
 Botao Li · [Results by gauge group](guide/README.md) · [All calculations](algorithms/README.md) · [Data](data/README.md) · [Research history](research-roadmap/HISTORY.md)
 
+[Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring](paper/three_part_paper.pdf) (PDF) · [LaTeX source](paper/)
+
 Which classical supersymmetric operators pair up when the coupling is turned on? These calculations keep finite-colour identities, all allowed Taylor derivatives and the freedom to correct an operator at each order.
 
 ## Quantum fortuity

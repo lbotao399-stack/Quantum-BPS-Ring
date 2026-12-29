@@ -1,0 +1,294 @@
+\section{Details of the holomorphic twist}\label{app-twist-details}
+
+This appendix contains the calculations behind Section~\ref{sec-BV}: the contraction of the pairs in Table~\ref{b-00904}, the component form of the Dolbeault fields, the dictionary for the BPS letters, and the comparison with the formal path integral.
+
+\subsection{Contraction of the pairs}
+
+Let $h_{\mathcal T}$ be the contracting homotopy of the pairs $(u,v)$, summed over all spacetime derivatives. It defines the functional $\Psi'$ used in Section~\ref{canonical-changes-of-variables}:
+\begin{equation}\label{eq-B-4}
+\begin{aligned}
+h_{\mathcal T}\mathcal O
+&=\int_0^1\frac{dt}{t}
+\left.\left(\sum_{{(u,v)\in\mathcal T}}\frac ua\frac{\partial_L\mathcal O}{\partial v}\right)
+\right|_{(u,v)\mapsto(tu,tv)},\\
+\Psi'&=h_{\mathcal T}\int d^4x\,[\bar W(\bar\Phi,\bar W_{\dot a})]_{\bar{\mathcal F}},\\
+(s+Q_-)\Psi'
+&=\int d^4x\,[\bar W]_{\bar{\mathcal F}}
+-\left.\int d^4x\,[\bar W]_{\bar{\mathcal F}}\right|_{\mathcal T=0}.
+\end{aligned}
+\end{equation}
+\begin{proofbox}
+\textbf{Derivation of the $\mathcal T$-contraction~\eqref{eq-T-representative}.} Extending $h_{\mathcal T}$ to the antifields $(u^\ddagger,v^\ddagger)$ and all spacetime derivatives gives
+\begin{equation}\label{eq-B-6}
+\begin{gathered}
+(S_{\mathrm{BV}},v^\ddagger)=(-1)^{|u|}a u^\ddagger,
+\qquad (S_{\mathrm{BV}},u^\ddagger)=0,\\
+h_{\mathcal T}\mathcal O
+=\int_0^1\frac{dt}{t}\left.
+\sum_{{(u,v)\in\mathcal T}}\left(\frac ua\frac{\partial_L}{\partial v}
++\frac{(-1)^{|u|}v^\ddagger}{a}
+\frac{\partial_L}{\partial u^\ddagger}\right)\mathcal O
+\right|_{\mathcal T\mapsto t\mathcal T},\\
+(S_{\mathrm{BV}},h_{\mathcal T}\mathcal O)
++h_{\mathcal T}(S_{\mathrm{BV}},\mathcal O)
+=\mathcal O-\mathcal O|_{\mathcal T=0},\qquad [h_{\mathcal T},\partial_\mu]=0.
+\end{gathered}
+\end{equation}
+Consequently, every $(S_{\mathrm{BV}},\,\cdot\,)$-cocycle $\mathcal O$ is cohomologous to its restriction to $\mathcal T=0$:
+\begin{equation}\label{eq-T-representative}
+\mathcal O=\mathcal O|_{\mathcal T=0}
++(S_{\mathrm{BV}},h_{\mathcal T}\mathcal O),
+\end{equation}
+whose representative $\mathcal O|_{\mathcal T=0}$ depends solely on the retained complex $\mathcal S$.~\hfill\qedsymbol
+\end{proofbox}
+
+\subsection{Components of the Dolbeault fields}
+
+In~\eqref{eq-B-7}, $\bar\psi^{\ddagger\dot ai}$ is dual to $\bar\psi_{i\dot a}$ and $A^{\ddagger-}_{A,\dot a}=\epsilon_{\dot a\dot b}A_A^{\ddagger-\dot b}$ is dual to $A_-^{A\dot a}$. The superfield antibrackets are then diagonal,
+\begin{equation*}
+\begin{aligned}
+(b_B(x_1,\bar\theta_1),c^A(x_2,\bar\theta_2))&=\delta_B{}^A\delta^{(4)}(x_1-x_2)(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c},\\
+(\beta^i(x_1,\bar\theta_1),\gamma_j(x_2,\bar\theta_2))&=\delta^i{}_j\delta^{(4)}(x_1-x_2)(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c}.
+\end{aligned}
+\end{equation*}
+
+\begin{v3proofbox}
+\textbf{Proof of Proposition~\ref{b-00164}.}
+From $dx^{-\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\theta_{\dot a}\bar\theta_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}(\bar\theta_{\dot c}\bar\theta^{\dot c})$ and $-\Omega\wedge(\bar\theta_{\dot c}\bar\theta^{\dot c})=d^4x_E$. Projecting each term of~\eqref{eq-B-8} onto $\bar\theta_{\dot c}\bar\theta^{\dot c}=\tfrac18dx^{-\dot+}\wedge dx^{-\dot-}$ via~\eqref{eq-B-7} gives
+\begin{equation*}
+\begin{aligned}
+-\Omega\wedge\Bigl[b_A\Bigl(\bar\partial c^A+\frac12C^A{}_{BC}c^Bc^C\Bigr)\Bigr]_{(0,2)}
+&=d^4x_E\,\Bigl[(sc_{\mathrm{gh}}^A)c_{\mathrm{gh},A}^\ddagger
++(sA_-^{A\dot a})A_{A,\dot a}^{\ddagger-}\\
+&\qquad\qquad+((s+Q_-)\lambda_-^A)\lambda_A^{\ddagger-}\Bigr],\\
+-\Omega\wedge\bigl[(\bar\partial\gamma_i+i\gamma_j(t_A)^j{}_ic^A)\beta^i\bigr]_{(0,2)}
+&=d^4x_E\,\Bigl[((s+Q_-)\bar\phi_i)\bar\phi^{\ddagger i}
++((s+Q_-)\bar\psi_{i\dot a})\bar\psi^{\ddagger\dot a i}\\
+&\qquad\qquad+((s+Q_-)\bar{\mathcal F}_i)\bar{\mathcal F}^{\ddagger i}\Bigr],\\
+-\Omega\wedge\bigl[\bar W(\gamma,w)\bigr]_{(0,2)}
+&=d^4x_E\,\Bigl(\frac14\bar\nabla^2\bar W(\bar\Phi,\bar W_{\dot a})\Big|\Bigr)_{\mathcal T=0}
+=d^4x_E\,[\bar W]_{\bar{\mathcal F}}\big|_{\mathcal T=0},
+\end{aligned}
+\end{equation*}
+whose sum reproduces $S_{\mathrm{BV}}|_{\mathcal S}$ of~\eqref{eq-B-2}--\eqref{eq-B-5}.~\hfill\qedsymbol
+\end{v3proofbox}
+
+The two antifield shifts give
+\begin{equation}\label{eq-B-11}
+\begin{aligned}
+\beta^{(0)i}
+&=\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
++\frac{\delta_L(\Psi+\Psi')}{\delta\bar{\mathcal F}_i},\\
+b_A^{(0)}
+&=\frac i2\left(
+\lambda_{A,\mathrm{old}}^{\ddagger-}
++\frac{\delta_L(\Psi+\Psi')}{\delta\lambda_-^A}\right).
+\end{aligned}
+\end{equation}
+For canonical matter ($K=\bar\Phi_i\Phi^i$) and quadratic gauge kinetic terms ($-\tfrac1{4g^2}\delta_{AB}W^{Aa}W_a^B$ in $W$ and $-\tfrac1{4g^2}\delta_{AB}\bar W_{\dot a}^A\bar W^{B\dot a}$ in $\bar W$, for which $h_{\mathcal T}\int d^4x\,[\bar W_{\mathrm{gauge}}]_{\bar{\mathcal F}}=\Psi_{\mathrm{gauge}}$ to all non-abelian orders), the combined generator is
+\begin{equation}\label{eq-B-12}
+\begin{aligned}
+\Psi+\Psi'=\int d^4x\,\Big[
+&-\frac1{\sqrt2}\phi^i\nabla_{+\dot a}\bar\psi_i^{\dot a}
++\bar\phi_j(t_A)^j{}_i\phi^i\lambda_+^A\\
+&-\frac i{\sqrt2}\bar{\mathcal F}_i\psi_+^i
+-\frac i{\sqrt2}\psi_+^i\frac{\partial W(\phi,0)}{\partial\phi^i}\\
+&+\frac i{2g^2}\delta_{AB}f_{++}^A\lambda_-^B
+-\frac1{2g^2}\delta_{AB}(D^A+if_{+-}^A)\lambda_+^B\Big],
+\end{aligned}
+\end{equation}
+and therefore
+\begin{equation}\label{eq-B-13}
+\beta^{(0)i}
+=\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
+-\frac i{\sqrt2}\psi_+^i,\qquad
+ b_A^{(0)}
+=-\frac1{4g^2}\delta_{AB}f_{++}^B
++\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}.
+\end{equation}
+
+\rthm{Proposition}{b-00159}{Component dictionary} \emph{For canonical matter and quadratic gauge kinetic terms, the Dolbeault fields and the physical antichiral field-strength form $\bar W_{\dot a}^A|_{\theta=0,\bar\theta=dx^-/4}$ expand in physical components as}
+\begin{equation}\label{eq-field-form-dictionary}
+\begin{aligned}
+c^A={}&c_{\mathrm{gh}}^A+\frac12dx^-_{\dot a}A_-^{A\dot a}
+ -\frac i4dx^{-\dot+}\wedge dx^{-\dot-}\lambda_-^A,\\
+\gamma_i={}&\bar\phi_i-\frac1{2\sqrt2}dx^-_{\dot a}\bar\psi_i^{\dot a}
+ +\frac18dx^{-\dot+}\wedge dx^{-\dot-}\bar{\mathcal F}_i,\\
+\beta^i={}&\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
+ -\frac i{\sqrt2}\psi_+^i
+ +\frac1{2\sqrt2}dx^-_{\dot a}\bar\psi^{\ddagger\dot a i}
+ +\frac18dx^{-\dot+}\wedge dx^{-\dot-}\bar\phi^{\ddagger i},\\
+b_A={}&-\frac1{4g^2}\delta_{AB}f_{++}^B
+ +\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}
+ -\frac14dx^-_{\dot a}A_A^{\ddagger-\dot a}
+ +\frac18dx^{-\dot+}\wedge dx^{-\dot-}c_{\mathrm{gh},A}^\ddagger,\\
+\left.\bar W_{\dot a}^A\right|_{\substack{\theta=0\\
+ \bar\theta^{\dot b}=dx^{-\dot b}/4}}={}&\bar\lambda_{\dot a}^A+\frac i4dx^-_{\dot a}D^A
+ +\frac18dx^{-\dot b}\epsilon^{de}
+ \sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A
+ -\frac i8dx^{-\dot+}\wedge dx^{-\dot-}
+ \nabla^d{}_{\dot a}\lambda_d^A.
+\end{aligned}
+\end{equation}
+
+\begin{v3proofbox}
+\textbf{Proof.}
+Inserting $\bar\theta_{\dot a}=\tfrac14dx^-_{\dot a}$ and~\eqref{eq-B-13} into~\eqref{eq-B-7} gives the first four lines of~\eqref{eq-field-form-dictionary}, while $\bar\nabla_{\dot b}|_{\theta=0}=\partial_L/\partial\bar\theta^{\dot b}$ and~\eqref{eq-ch3-component-projections} expand
+\begin{equation*}
+\left.\bar W_{\dot a}^A\right|_{\theta=0}
+=\bar W_{\dot a}^A\big|
++\bar\theta^{\dot b}(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|
++\frac14(\bar\theta_{\dot c}\bar\theta^{\dot c})(\bar\nabla^2\bar W_{\dot a}^A)\big|,
+\qquad
+\bar f_{\dot b\dot a}^A=\frac12\epsilon^{de}\sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A,
+\end{equation*}
+yielding the fifth line upon setting $\bar\theta^{\dot b}=\tfrac14dx^{-\dot b}$.~\hfill\qedsymbol
+\end{v3proofbox}
+
+At $\mathcal T=0$, Table~\ref{b-00904} gives $A_{+\dot a}^A=0$, $\bar\lambda_{\dot a}^A=-\tfrac12\partial_{+\dot a}c_{\mathrm{gh}}^A$, $\lambda_+^A=0$ and $D^A=if_{+-}^A=\tfrac i2\partial_{+\dot b}A_-^{A\dot b}$. All components of $\bar W_{\dot a}$ then combine into $-\tfrac12\partial_{+\dot a}c^A$, which is~\eqref{footnote-16--eq3.4}.
+
+\subsection{BV completion of the BPS letters}
+
+The letters of~\cite{ChangYin} are defined modulo the equations of motion
+\begin{equation}\label{eq-CY-component-equations}
+\mathcal F^i+\frac{\partial\bar W(\bar\phi,0)}{\partial\bar\phi_i}=0,
+\qquad
+\nabla_{+\dot a}\bar\lambda^{A\dot a}
+-\sqrt2g^2\delta^{AB}\bar\phi_j(t_B)^j{}_i\psi_+^i=0.
+\end{equation}
+In the BV complex the antifields implement them:
+\begin{equation}\label{eq-CY-antifield-equations}
+\begin{aligned}
+(S_{\mathrm{BV}},\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i})
+&=-ic_{\mathrm{gh}}^A(t_A)^i{}_j\bar{\mathcal F}_{\mathrm{old}}^{\ddagger j}
+-\mathcal F^i-\frac{\partial\bar W(\bar\phi,0)}{\partial\bar\phi_i},\\
+(S_{\mathrm{BV}},\lambda_{A,\mathrm{old}}^{\ddagger-})
+&=C^B{}_{AC}c_{\mathrm{gh}}^C\lambda_{B,\mathrm{old}}^{\ddagger-}
++\frac{i}{g^2}\delta_{AB}\nabla_{+\dot a}\bar\lambda^{B\dot a}
+-i\sqrt2\bar\phi_j(t_A)^j{}_i
+ \left(\psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}\right).
+\end{aligned}
+\end{equation}
+Together with $Q_-\psi_+^i=i\sqrt2\mathcal F^i$ and $Q_-f_{++}^A=-2\nabla_{+\dot a}\bar\lambda^{A\dot a}$, this shows that the completed letters~\eqref{eq-CY-completed-letters} stay in the retained complex:
+\begin{equation}\label{eq-CY-completion-images}
+\begin{aligned}
+(S_{\mathrm{BV}},
+ \psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i})
+&=-ic_{\mathrm{gh}}^A(t_A)^i{}_j\left(\psi_+^j+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger j}\right)
+-i\sqrt2\frac{\partial\bar W(\bar\phi,0)}{\partial\bar\phi_i},\\
+(S_{\mathrm{BV}},f_{++}^A-2ig^2\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-})
+&=-4g^2\delta^{AB}C^C{}_{BD}c_{\mathrm{gh}}^Db_C^{(0)}
+-4ig^2\delta^{AB}\bar\phi_j(t_B)^j{}_i\beta^{(0)i}.
+\end{aligned}
+\end{equation}
+Applying the contraction~\eqref{eq-T-representative} and projecting to zero-forms gives the dictionary~\eqref{eq-B-14}.
+
+\begin{proofbox}
+\textbf{Derivation of unsymmetrized covariant-derivative transfers.} Ordered covariant derivatives decompose into symmetrized derivatives plus $f_{++}^A$ curvature commutators, which require BV completion by $\lambda_{B,\mathrm{old}}^{\ddagger-}$ to lie in $\mathcal S$. Using $\nabla_{+\dot a}\bar\phi_i=\partial_{+\dot a}\bar\phi_i+iA_{+\dot a}^A(t_A)^j{}_i\bar\phi_j$, we compute
+\begin{equation}\label{eq-ordered-scalar-variation}
+\begin{aligned}
+(S_{\mathrm{BV}},\nabla_{+\dot a}\nabla_+{}^{\dot b}\bar\phi_i)
+={}&ic_{\mathrm{gh}}^A(t_A)^j{}_i\nabla_{+\dot a}\nabla_+{}^{\dot b}\bar\phi_j\\
+&-2i\Big[
+ \frac12\left(\nabla_{+\dot a}\bar\lambda^{A\dot b}
+ +\nabla_+{}^{\dot b}\bar\lambda_{\dot a}^A\right)\bar\phi_j
+ +\bar\lambda_{\dot a}^A\nabla_+{}^{\dot b}\bar\phi_j
+ +\bar\lambda^{A\dot b}\nabla_{+\dot a}\bar\phi_j
+ \Big](t_A)^j{}_i\\
+&-i\delta_{\dot a}{}^{\dot b}
+ (\nabla_{+\dot c}\bar\lambda^{A\dot c})
+ (t_A)^j{}_i\bar\phi_j,
+\end{aligned}
+\end{equation}
+whose gaugino-divergence term cancels against the variation of $g^2\delta_{\dot a}{}^{\dot b}\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}(t_A)^j{}_i\bar\phi_j$:
+\begin{equation}\label{eq-ordered-scalar-complement}
+\begin{aligned}
+&\left(S_{\mathrm{BV}},
+g^2\delta_{\dot a}{}^{\dot b}\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}
+ (t_A)^j{}_i\bar\phi_j\right)
+=ig^2\delta_{\dot a}{}^{\dot b}\delta^{AB}c_{\mathrm{gh}}^C
+\lambda_{B,\mathrm{old}}^{\ddagger-}(t_C)^j{}_i(t_A)^k{}_j\bar\phi_k\\
+&\qquad+i\delta_{\dot a}{}^{\dot b}
+ (\nabla_{+\dot c}\bar\lambda^{A\dot c})(t_A)^j{}_i\bar\phi_j
+-i\sqrt2g^2\delta_{\dot a}{}^{\dot b}\delta^{AB}
+ \bar\phi_k(t_B)^k{}_\ell
+ \left(\psi_+^\ell+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger\ell}\right)
+ (t_A)^j{}_i\bar\phi_j.
+\end{aligned}
+\end{equation}
+Adding the two gives the transferred representative
+\begin{equation}\label{eq-B-16}
+\begin{aligned}
+&\nabla_{+\dot a}\nabla_+{}^{\dot b}\bar\phi_i
++g^2\delta_{\dot a}{}^{\dot b}\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}
+ (t_A)^j{}_i\bar\phi_j\\
+&\quad=\frac12\left(\nabla_{+\dot a}\nabla_+{}^{\dot b}
++\nabla_+{}^{\dot b}\nabla_{+\dot a}\right)\bar\phi_i
++\frac{i}{2}\delta_{\dot a}{}^{\dot b}
+ \left(f_{++}^A-2ig^2\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}\right)
+ (t_A)^j{}_i\bar\phi_j\\
+&\quad\longleftrightarrow
+\partial_{+\dot a}\partial_+{}^{\dot b}\gamma_i^{(0)}
+-2ig^2\delta_{\dot a}{}^{\dot b}\delta^{AB}b_B^{(0)}
+ (t_A)^j{}_i\gamma_j^{(0)}.
+\end{aligned}
+\end{equation}
+Likewise, for the antisymmetric derivative of the gaugino~\cite[Eq.~(2.4)]{ChangYin}, equation~\eqref{eq-CY-antifield-equations} supplies the explicit BV coboundary
+\begin{equation}\label{eq-B-17}
+\begin{aligned}
+&\nabla_{+\dot a}\bar\lambda^{A\dot b}
+-\frac{ig^2}{2}\delta_{\dot a}{}^{\dot b}\delta^{AB}
+ C^C{}_{BD}c_{\mathrm{gh}}^D\lambda_{C,\mathrm{old}}^{\ddagger-}\\
+&\quad-\left[\frac12\left(\nabla_{+\dot a}\bar\lambda^{A\dot b}
++\nabla_+{}^{\dot b}\bar\lambda_{\dot a}^A\right)
++\frac{g^2}{\sqrt2}\delta_{\dot a}{}^{\dot b}\delta^{AB}
+ \bar\phi_j(t_B)^j{}_i
+ \left(\psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}\right)\right]\\
+&=\left(S_{\mathrm{BV}},
+ -\frac{ig^2}2\delta_{\dot a}{}^{\dot b}\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}\right),
+\end{aligned}
+\end{equation}
+so the bracketed representative transfers to
+\begin{equation}\label{eq-CY-gaugino-transferred}
+\begin{aligned}
+&\frac12\left(\nabla_{+\dot a}\bar\lambda^{A\dot b}
++\nabla_+{}^{\dot b}\bar\lambda_{\dot a}^A\right)
++\frac{g^2}{\sqrt2}\delta_{\dot a}{}^{\dot b}\delta^{AB}
+\bar\phi_j(t_B)^j{}_i
+\left(\psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}\right)\\
+&\qquad\longleftrightarrow
+-\frac12\partial_{+\dot a}\partial_+{}^{\dot b}c^{A(0)}
++ig^2\delta_{\dot a}{}^{\dot b}\delta^{AB}(t_B)^j{}_i
+\gamma_j^{(0)}\beta^{(0)i}.\quad\qedsymbol
+\end{aligned}
+\end{equation}
+\end{proofbox}
+
+\subsection{The formal path integral}\label{sec-ch3-formal-ward}
+
+Without a regulator, the Gaussian integral over nonzero modes~\cite[Section 6.6]{CostelloBV} gives
+\begin{equation}\label{eq-C-Gaussian-Wick}
+\frac{\displaystyle\int_{\mathcal L}\mathcal O(e)\,
+ e^{-(S_{\mathrm{free}}(e)+I(e))/\hbar}\,\mathcal D e}
+ {\displaystyle\int_{\mathcal L}e^{-S_{\mathrm{free}}(e)/\hbar}\,\mathcal D e}
+=\left.e^{\hbar\partial_{P_{0,\infty}}}
+ \bigl(\mathcal O\,e^{-I/\hbar}\bigr)\right|_{e=0},
+\qquad
+P_{0,\infty}=\bigl(Q^{\mathrm{GF}}H^{-1}\otimes1\bigr)\omega_E^{-1},
+\end{equation}
+The formal BV Laplacian $\Delta=\partial_{K_0}$ satisfies
+\begin{equation}\label{eq-C-formal-QME}
+\hbar^2\Delta e^{-S_{\mathrm{BV}}/\hbar}
+=\left[\frac12(S_{\mathrm{BV}},S_{\mathrm{BV}})-\hbar\Delta S_{\mathrm{BV}}\right]e^{-S_{\mathrm{BV}}/\hbar},\qquad
+\int_{\mathcal L}\Delta\bigl(\mathcal O e^{-S_{\mathrm{BV}}/\hbar}\bigr)\,\mathcal D e=0,
+\end{equation}
+where the second identity is Stokes' theorem on the Lagrangian subspace $\mathcal L$. When $S_{\mathrm{BV}}$ solves the master equation, these two identities give the formal Ward identity
+\begin{equation}\label{eq-C-formal-Ward}
+\frac{\displaystyle\int_{\mathcal L}
+ \bigl[(S_{\mathrm{BV}},\mathcal O)-\hbar\Delta\mathcal O\bigr]e^{-S_{\mathrm{BV}}/\hbar}\,\mathcal D e}
+ {\displaystyle\int_{\mathcal L}e^{-S_{\mathrm{BV}}/\hbar}\,\mathcal D e}
+=\frac{\displaystyle-\hbar\int_{\mathcal L}
+ \Delta\bigl(\mathcal O e^{-S_{\mathrm{BV}}/\hbar}\bigr)\,\mathcal D e}
+ {\displaystyle\int_{\mathcal L}e^{-S_{\mathrm{BV}}/\hbar}\,\mathcal D e}=0.
+\end{equation}
+Both steps are singular. $\Delta$ evaluates $K_0$ at coincident points, and $\bar\partial$ acting on a product of propagators produces $K_0$ on the collision diagonals. With $\varepsilon>0$ these singular terms become the heat-kernel insertions of~\eqref{eq-C-regularized-insertion}, whose finite limits are $Q_1,Q_2,\ldots$.

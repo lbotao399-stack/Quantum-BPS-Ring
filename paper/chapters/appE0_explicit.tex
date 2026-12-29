@@ -1,0 +1,259 @@
+\section{Explicit formulas}\label{app-explicit}
+
+This appendix collects explicit formulas that are not needed in the main text.
+
+\subsection{The two-loop product}\label{sec-product-two-loop}
+
+For the superfield action~\eqref{eq-A-15}, at two loops ($|V|=4$ with interactions $1,2$ and insertions $3:A,4:B$, marked edge $\gamma=\{(3,4)\}$), three Laman topologies contribute (Figure~\ref{fig-two-loop-product}), with ordered edge lists
+\begin{equation}\label{eq-productedges}
+\begin{aligned}
+\Gamma_{\mathrm{fan}}&:(13,14,23,24,34),\\
+\Gamma_A&:(12,13,23,24,34),\\
+\Gamma_B&:(12,14,23,24,34).
+\end{aligned}
+\end{equation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/figures-two_loop_product_feynarts.pdf}
+\caption{The two-loop quantum-product graphs $\Gamma_{\mathrm{fan}}$, $\Gamma_A$ and $\Gamma_B$. Squares are the insertions $3:A$ and $4:B$; dots are cubic interactions. Black arrows orient the physical contractions, and the blue edge $(3,4)$ carries the auxiliary pairing. The fan leaves $C^X,C^U$ uncontracted; each triangle leaves $C^X$.}
+\label{fig-two-loop-product}
+\end{figure}
+
+All three two-loop topologies reduce via series--parallel moves to fan-type integrals with independent external momenta at both interactions and $A$: in~\eqref{eq-product2A} below, the first integral (carrying $1/2!=1/2$ from exchanging $1\leftrightarrow2$) is $\Gamma_{\mathrm{fan}}$ with two surviving output superfields $C^X(x_1,\theta^{(1)})$ and $C^U(x_2,\theta^{(2)})$, while the second and third integrals (where the two labellings $1\leftrightarrow2$ double $1/2!$ to $1$) are the asymmetric graphs $\Gamma_A$ and $\Gamma_B$ leaving a single twice-differentiated superfield $C^X(x_1,\theta)$. Writing $\partial_1,\partial_2,\partial_3$ for holomorphic derivatives acting on $C^X(x_1)$, $C^U(x_2)$, and the uncontracted letters of $A(x_3)$ respectively before setting $x_1=x_2=x_3=x$, the complete two-loop product is
+\begin{align}
+&(A\star B)_{\mathrm{2\text{-}loop}}(x)=\frac{\hbar^2}{2}\{\mathcal I,\mathcal I,A,B\}^{\gamma,0}(x)\notag\\*
+&=\frac{\hbar^2}{2(32\pi^2)^2}C_X{}^{YZ}C_U{}^{VW}
+\int_0^1dr_1\int_0^1dr_3
+\int_{\substack{r_2,r_4>0\\r_2+r_4<1}}dr_2\,dr_4\,(1-r_2-r_4)\notag\\*
+&\quad\times\int d^3\theta^{(1)}d^3\theta^{(2)}
+\int\prod_{e\in\{13,14,23,24\}}d^4z_e\notag\\*
+&\quad\times\exp\!\Big\{-\tfrac12[r_1z_{13}+(1-r_1)z_{14}]^{+\dot c}\partial_{1,+\dot c}
+-\tfrac12[r_3z_{23}+(1-r_3)z_{24}]^{+\dot d}\partial_{2,+\dot d}\notag\\*
+&\hspace{60pt}-\tfrac12[r_2(z_{14}-z_{13})+r_4(z_{24}-z_{23})]^{+\dot e}
+(r_1\partial_1+r_3\partial_2+\partial_3)_{+\dot e}\Big\}\notag\\*
+&\quad\times\partial_{1,+\dot a}(\partial_3+r_3\partial_2)_+{}^{\dot a}
+\partial_{2,+\dot b}(\partial_3+r_1\partial_1)_+{}^{\dot b}\notag\\*
+&\quad\times\Bigg[C^X(x_1,\theta^{(1)})C^U(x_2,\theta^{(2)})
+\frac{\delta^2 A(x_3)}{\delta C^Y(x_3+z_{13},\theta^{(1)})\,
+\delta C^V(x_3+z_{23},\theta^{(2)})}\notag\\*
+&\hspace{60pt}\times
+\frac{\delta^2 B(x)}{\delta C^Z(x+z_{14},\theta^{(1)})\,
+\delta C^W(x+z_{24},\theta^{(2)})}\Bigg]_{x_1=x_2=x_3=x}\notag\\[4pt]
+&+\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{YR}C_R{}^{ZW}
+\int_0^1dr_1\int_0^1dr_2
+\int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,
+ r_2(1-r_1)(1-r_3-r_4)\notag\\*
+&\quad\times\int d^3\theta\int\prod_{e\in\{13,23,24\}}d^4z_e\notag\\*
+&\quad\times\exp\!\Big\{-\tfrac12\Big[
+\big[r_1r_2+(1-r_2)(r_1r_3+r_4)\big]z_{13}
+-r_2\big[r_1(1-r_3)-r_4\big]z_{23}\notag\\*
+&\hspace{60pt}+(1-r_1r_3-r_4)z_{24}\Big]^{+\dot c}\partial_{1,+\dot c}
+-\tfrac12(1-r_3-r_4)
+[z_{24}-(1-r_2)z_{13}-r_2z_{23}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
+&\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
+\partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
+\Bigg[C^X(x_1,\theta)
+\frac{\delta^2 A(x_3)}{\delta C^Y(x_3+z_{13},\theta)\,\delta C^Z(x_3+z_{23},\theta)}\notag\\*
+&\hspace{60pt}\times\frac{\delta B(x)}{\delta C^W(x+z_{24},\theta)}
+\Bigg]_{x_1=x_3=x}\notag\\[4pt]
+&-\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{ZR}C_R{}^{YW}
+\int_0^1dr_1\int_0^1dr_2
+\int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,r_1r_2r_4\notag\\*
+&\quad\times\int d^3\theta\int\prod_{e\in\{14,23,24\}}d^4z_e\notag\\*
+&\quad\times\exp\!\Big\{-\tfrac12\Big[
+\big[1-r_1r_2-r_1(1-r_2)r_3\big]z_{14}
++r_1r_3z_{23}+r_1r_2(1-r_3)z_{24}\Big]^{+\dot c}\partial_{1,+\dot c}\notag\\*
+&\hspace{60pt}-\tfrac12r_4[(1-r_2)z_{14}-z_{23}+r_2z_{24}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
+&\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
+\partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
+\Bigg[C^X(x_1,\theta)
+\frac{\delta A(x_3)}{\delta C^Y(x_3+z_{23},\theta)}\notag\\*
+&\hspace{60pt}\times\frac{\delta^2 B(x)}{\delta C^Z(x+z_{14},\theta)\,\delta C^W(x+z_{24},\theta)}
+\Bigg]_{x_1=x_3=x}.
+\label{eq-product2A}
+\end{align}
+
+\subsection{Three-loop kernels that are not fans}\label{sec-product-four-loops}
+
+Write a tree by its nested structure, so that $(A,(B,(A,B)))$ is a chain of three vertices whose spokes end on $A$, on $B$, and on both. The root $1$ carries the source $\lambda_1$. Two applications of Theorem~\ref{b-01159}, at the vertices $3$ and $2$, give for this chain
+\begin{equation}\label{eq-ch7-alt-chain-kernel}
+\begin{aligned}
+\mathcal I_{(A,(B,(A,B)))}(\lambda;z)
+={}&-\langle \lambda_{1},\lambda_{A}\rangle^3
+\int_{(0,1)^4}dr_1\,dr_2\,dr_3\,dr_4
+\int_{\substack{r_5,r_6>0\\r_5+r_6<1}}dr_5\,dr_6\\
+&\quad\times r_1r_2r_3r_4^2\,r_5(1-r_5-r_6)\,
+e^{-\sum_{e\in I}y_{e,+\dot d}(r)z_e^{+\dot d}},
+\end{aligned}
+\end{equation}
+The fork $((A,B),(A,B))$ has two leaves attached to the root. One application of Theorem~\ref{b-01173} gives
+\begin{equation}\label{eq-ch7-fork-kernel}
+\begin{aligned}
+\mathcal I_{((A,B),(A,B))}(\lambda;z)
+={}&\langle \lambda_{1},\lambda_{A}\rangle^3
+\int_{(0,1)^2}dr_1\,dr_2
+\int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4
+\int_{\substack{r_5,r_6>0\\r_5+r_6<1}}dr_5\,dr_6\\
+&\quad\times (r_1-r_2)(1-r_3-r_4)\,r_5(1-r_5-r_6)\,
+e^{-\sum_{e\in I}y_{e,+\dot d}(r)z_e^{+\dot d}},
+\end{aligned}
+\end{equation}
+At zero displacement
+\begin{equation}\label{eq-product-four-loop-evaluated}
+\mathcal I_{(A,(B,(A,B)))}(\lambda;0)
+=-\frac{1}{576}\langle \lambda_{1},\lambda_{A}\rangle^3,\qquad
+\mathcal I_{((A,B),(A,B))}(\lambda;0)=0.
+\end{equation}
+The first value lies outside the fan sequence $1/[(n!)^3(n+1)]$. The fork vanishes because its integrand is odd under $r_1\leftrightarrow r_2$, and it first contributes when an input letter carries a derivative:
+\begin{equation}\label{eq-ch7-fork-first-jet}
+\left.-\frac{\partial}{\partial z_{2A}^{+\dot c}}
+\mathcal I_{((A,B),(A,B))}(\lambda;z)\right|_{z=0}
+=\frac{1}{8640}\langle \lambda_{1},\lambda_{A}\rangle^3\,
+\bigl(2\lambda_{1,+\dot c}-\lambda_{A,+\dot c}\bigr).
+\end{equation}
+
+\subsection{A nonzero associator}\label{an-explicit-associator}
+
+\rthm{Example}{b-00610}{Nonvanishing chain-level associator in $\mathcal N=4$ Yang--Mills theory} In $\mathcal N=4$ Yang--Mills theory, let $A$ and $B$ be gauge-invariant polynomials in the undifferentiated scalars $(\gamma^I)_X$ (a subsector of the chiral BMN sector), and set $D=(\gamma^3)_X(\beta_2)^X$. Then $A$, $B$, and $D$ are exact all-loop quantum cocycles ($\mathbf QA=\mathbf QB=\mathbf QD=0$), and their chain-level associator is the nonzero $\mathbf Q$-coboundary
+\begin{equation}\label{eq-ring-scalar-associator}
+\begin{aligned}
+&(A\star B)\star D-A\star(B\star D)\\
+&\quad=\mathbf Q\left\{
+\frac{\hbar}{64\pi^2}
+\left[
+(\partial_{+\dot a}B)\partial_+{}^{\dot a}
+\frac{\partial A}{\partial(\gamma^2)_X}
++(\partial_{+\dot a}A)\partial_+{}^{\dot a}
+\frac{\partial B}{\partial(\gamma^2)_X}
+\right](\gamma^3)_X\right\}.
+\end{aligned}
+\end{equation}
+
+\begin{proofbox}
+\textbf{Proof.} Gauge invariance gives $Q_0A=Q_0B=0$, and $Q_0D\propto C^{XYZ}(\gamma^3)_X(\gamma^3)_Y(\gamma^1)_Z=0$ by antisymmetry of $C^{XYZ}$. At loop level, $Q_1D$ vanishes because $(\theta_1\theta_2)\theta_2=0$ in~\eqref{eq-A-16}, while $Q_{n\ge2}D=0$ because $D$ has only two letters; similarly $Q_{n\ge1}A=Q_{n\ge1}B=0$ by Corollary~\ref{b-00235} since $A,B$ contain no $(b,\beta)$ antifields. Thus $\mathbf QA=\mathbf QB=\mathbf QD=0$.
+
+By Corollary~\ref{local-ch8-finite-product-corollary}, $A\star B=AB$ receives no loop corrections ($\#(b,\beta)=0$), whereas any product involving $D$ ($\#(b,\beta)=1$) is one-loop exact. Evaluating~\eqref{eq-2-34} on $(A,D)$ at $z_1=z_2=0$ gives
+\begin{equation*}
+\{\mathcal I,A,D\}^{\gamma,0}
+=\chg{-\frac{1}{64\pi^2}}C_{EX}{}^Y
+(\partial_{+\dot a}c^E)
+\partial_+{}^{\dot a}
+\left(\frac{\partial A}{\partial(\gamma^2)_X}\right)
+(\gamma^3)_Y.
+\end{equation*}
+Subtracting $A\star(B\star D)=A(BD+\hbar\{\mathcal I,B,D\}^{\gamma,0})+\hbar\{\mathcal I,A,BD\}^{\gamma,0}$ from $(A\star B)\star D=(AB)\star D=ABD+\hbar\{\mathcal I,AB,D\}^{\gamma,0}$ leaves the cross-derivative terms of $\partial_{+\dot a}\partial/\partial(\gamma^2)_X$:
+\begin{equation*}
+\begin{aligned}
+&(A\star B)\star D-A\star(B\star D)\\
+&\quad=\chg{-\frac{\hbar}{64\pi^2}}C_{EX}{}^Y
+(\partial_{+\dot a}c^E)
+\left[
+\frac{\partial A}{\partial(\gamma^2)_X}
+\partial_+{}^{\dot a}B
++(\partial_+{}^{\dot a}A)
+\frac{\partial B}{\partial(\gamma^2)_X}
+\right](\gamma^3)_Y.
+\end{aligned}
+\end{equation*}
+On the other hand, since $A$ is gauge invariant ($c^EC_{EY}{}^X(\gamma^I)_X\partial A/\partial(\gamma^I)_Y=0$), differentiating with respect to $(\gamma^2)_X$ and contracting with $(\gamma^3)_X$ gives
+\begin{equation*}
+Q_0\left[
+\partial_+{}^{\dot a}\left(
+\frac{\partial A}{\partial(\gamma^2)_X}\right)(\gamma^3)_X
+\right]
+=\chg{C_{EX}{}^Y}(\partial_+{}^{\dot a}c^E)
+\frac{\partial A}{\partial(\gamma^2)_X}(\gamma^3)_Y,
+\end{equation*}
+and analogously for $B$. Because the primitive inside braces in~\eqref{eq-ring-scalar-associator} is built purely from $\gamma$ and its holomorphic derivatives, $Q_{n\ge1}$ annihilates it identically, so $\mathbf Q$ reduces on it to $Q_0$; using $(\partial_{+\dot a}B)(\partial_+{}^{\dot a}c^E)=-(\partial_{+\dot a}c^E)(\partial_+{}^{\dot a}B)$ yields~\eqref{eq-ring-scalar-associator}.~\hfill\qedsymbol
+\end{proofbox}
+
+\subsection{Spiders in chamber coordinates}
+
+\rthm{\chg{Corollary}}{rev-s57-sp-cor}{\chg{Chamber form of the spider supercharge kernel}}
+\chg{\emph{In~\eqref{eq-1-54}, set $\lambda_i=\lambda_{v_{i,1}}$, $p_i=r_{i,2\ell_i}$, $p_0=1-\sum_{i=1}^a p_i$ and $\tau_i=\prod_{j=1}^{\ell_i}r_{i,2j-1}$, so that $J:=y_{AB}^{\mathrm{red}}=\lambda_A+\sum_{k=1}^a\tau_k\lambda_k$ by~\eqref{eq-spider-qn-sources}, and define $\alpha_i,\beta_i\in\Delta^{\ell_i-1}$ by the spoke and arm currents~\eqref{eq-1-51}:}}
+\begin{equation}\label{rev-s57-sp-eq1}
+\chg{\begin{gathered}
+y_{v_{i,j}B,+\dot a}=(1-\tau_i)\alpha_{ij}\lambda_{i,+\dot a}+p_i\beta_{ij}J_{+\dot a},\qquad
+y_{AB,+\dot a}=p_0J_{+\dot a},\\
+y_{v_{i,j}v_{i,j+1},+\dot a}=\lambda_{i,+\dot a}-\sum_{m\le j}y_{v_{i,m}B,+\dot a}.
+\end{gathered}}
+\end{equation}
+\chg{\emph{Then $r\mapsto(p,\tau,\alpha,\beta)$ maps~\eqref{eq-spiderdomain} bijectively onto $\Delta^a\times(0,1)^a\times\prod_{i=1}^a\mathcal C_{\ell_i-1}$, where $\mathcal C_m$ is the fan chamber~\eqref{rev-s57-eq1} ($\mathcal C_0=\{(1,1)\}$), and}}
+\begin{equation}\label{rev-s57-sp-eq2}
+\chg{\begin{aligned}
+\left.\mathcal I_\Gamma(\lambda;z)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
+={}&\int_{\Delta^a\times(0,1)^a\times\prod_{i=1}^a\mathcal C_{\ell_i-1}}
+d^ap\,d^a\tau\prod_{i=1}^a d^{\ell_i-1}\alpha_i\,d^{\ell_i-1}\beta_i\\
+&\times p_0\prod_{i=1}^a\bigl[p_i(1-\tau_i)\bigr]^{\ell_i-1}
+\bigl(\lambda_{i,+\dot a}J_+{}^{\dot a}\bigr)^{\ell_i}\;
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}z_e^{+\dot c}}.
+\end{aligned}}
+\end{equation}
+
+\begin{v3proofbox}
+\textbf{Proof.} On arm $i$, let $L_j=\prod_{k<j}r_{i,2k-1}$ and $R_j=\prod_{k=j}^{\ell_i-1}r_{i,2k}$ ($L_{\ell_i+1}=\tau_i$, $R_{\ell_i}=1$, $r_{i,0}=0$). The recursion~\eqref{eq-1-51} at the endpoint sources~\eqref{eq-spider-qn-sources} gives
+\begin{equation*}
+\begin{gathered}
+\beta_{ij}=(1-r_{i,2j-2})R_j,\qquad
+\alpha_{ij}=\frac{\beta_{ij}}{1-\tau_i}\sum_{k=j}^{\ell_i}\frac{L_k-L_{k+1}}{R_k},\qquad
+\frac{\alpha_{ij}}{\beta_{ij}}-\frac{\alpha_{i,j+1}}{\beta_{i,j+1}}=\frac{L_j-L_{j+1}}{(1-\tau_i)R_j}>0,\\[3pt]
+\begin{aligned}
+(1-\tau_i)^{\ell_i-1}d\tau_i\,d^{\ell_i-1}\alpha_i\,d^{\ell_i-1}\beta_i
+&=\prod_{j=1}^{\ell_i}L_j\prod_{j=2}^{\ell_i}\beta_{ij}\prod_{k=1}^{2\ell_i-1}dr_{i,k}\\
+&=\prod_{j=1}^{\ell_i-1}r_{i,2j-1}^{\ell_i-j}r_{i,2j}^{j-1}(1-r_{i,2j})\prod_{k=1}^{2\ell_i-1}dr_{i,k},
+\end{aligned}
+\end{gathered}
+\end{equation*}
+whose Jacobian is the product of the three triangular Jacobians in the proof of Proposition~\ref{rev-s57-prop} with $R$ in place of $B$. Conversely, $L_j-L_{j+1}=(1-\tau_i)R_j(\alpha_{ij}/\beta_{ij}-\alpha_{i,j+1}/\beta_{i,j+1})$ ($\alpha_{i,\ell_i+1}=0$) sums by parts to $(1-\tau_i)\sum_{j=1}^{\ell_i}\alpha_{ij}=1-\tau_i$, so each point of $(0,1)\times\mathcal C_{\ell_i-1}$ has a unique preimage with all $r_{i,k}\in(0,1)$. With $r_{i,2\ell_i}^{\ell_i-1}=p_i^{\ell_i-1}$, $d^ap=\prod_{i=1}^a dr_{i,2\ell_i}$ and $\langle \lambda_{v_{i,1}},y_{AB}^{\mathrm{red}}\rangle=\lambda_{i,+\dot a}J_+{}^{\dot a}$, equation~\eqref{eq-1-54} becomes~\eqref{rev-s57-sp-eq2}.\hfill\qedsymbol
+\end{v3proofbox}
+
+\chg{Integrating~\eqref{rev-s57-sp-eq2} at $z=0$ instead over $p\in\Delta^a$ by~\eqref{eq-Dirichlet} and over $(\alpha_i,\beta_i)\in\mathcal C_{\ell_i-1}$ by $\operatorname{vol}\mathcal C_{\ell_i-1}=((\ell_i-1)!)^{-2}/\ell_i!$ (Proposition~\ref{rev-s57-prop}) collapses the $n$-cube directly to the $a$-cube of arm products $\tau_i$; expanding with $\langle \lambda_{i},\lambda_{i}\rangle=0$ and $\int_0^1(1-\tau)^{\ell-1}\tau^M\,d\tau=M!\,(\ell-1)!/(M+\ell)!$ over multinomial exponents $m_{is}\ge0$ ($s\in\{A,1,\ldots,a\}\setminus\{i\}$, $\sum_{s\ne i}m_{is}=\ell_i$) with $M_k=\sum_{i\ne k}m_{ik}$ yields the closed finite factorial sum}
+\begin{equation}\label{rev-s57-sp-eq3}
+\chg{\begin{aligned}
+\left.\mathcal I_\Gamma(\lambda;0)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
+&=\frac{1}{(n+1)!\prod_{i=1}^a(\ell_i-1)!\,\ell_i!}
+\int_{(0,1)^a}\prod_{i=1}^a d\tau_i\,(1-\tau_i)^{\ell_i-1}\\
+&\qquad\times\prod_{i=1}^a\Bigl(\lambda_{i,+\dot a}\bigl(\lambda_A+\textstyle\sum_{k\ne i}\tau_k\lambda_k\bigr)_+{}^{\dot a}\Bigr)^{\ell_i}\\
+&=\frac{1}{(n+1)!}\sum_{(m_{is})}\prod_{i=1}^a\prod_{s\ne i}
+\frac{\langle \lambda_{i},\lambda_{s}\rangle^{m_{is}}}{m_{is}!}
+\prod_{k=1}^a\frac{M_k!}{(M_k+\ell_k)!}.
+\end{aligned}}
+\end{equation}
+At $a=1$ and $\ell_1=n$, the pairing $\langle \lambda_{v_{1,1}},y_{AB}^{\mathrm{red}}\rangle=\langle \lambda_{v_{1,1}},\lambda_{A}\rangle$ is independent of $r$, and the remaining cube integral $\prod_{j=1}^n\int_0^1 r^{n-j}\,dr=\frac{1}{n!}$ reproduces the all-loop fan value~\eqref{eq-1-42}, $\frac{\langle \lambda_{v_{1,1}},\lambda_{A}\rangle^n}{(n!)^3(n+1)}$. At $a=2$ and $\ell_1=\ell_2=1$ ($n=2$), \eqref{eq-spider-zero-displacement} evaluates directly to
+\begin{equation}\label{eq-spider-two-arm-value}
+\left.\mathcal I_\Gamma(\lambda;0)\right|_{a=2,\,\ell_1=\ell_2=1}
+=\frac{1}{24}
+\bigl(\lambda_{v_{1,1},+\dot a}(\lambda_{v_{2,1}}+2\lambda_A)_+{}^{\dot a}\bigr)
+\bigl(\lambda_{v_{2,1},+\dot b}(\lambda_{v_{1,1}}+2\lambda_A)_+{}^{\dot b}\bigr),
+\end{equation}
+which simplifies to $-\frac{1}{24}\langle \lambda_{v_{1,1}},\lambda_{v_{2,1}}\rangle^2$ when all four legs of a quartic superpotential vertex at $A$ are contracted ($\lambda_A=0$).
+
+Inserting~\eqref{eq-1-54} into the general supercharge formula~\eqref{eq-2-3}, a labelled spider $\Gamma$ of arm lengths $(\ell_1,\ldots,\ell_a)$ with $\sum_{i=1}^a\ell_i=n$ contributes to $Q_n\mathcal O(x)$ the local operator
+\begin{equation}\label{eq-spider-supercharge}
+(Q_n\mathcal O)_{\mathrm{spider},\,\Gamma}(x)
+=\frac{(-1)^n}{(n+1)!\,(8\pi^2)^n}
+\left.\Bigl[\mathcal I_\Gamma(\lambda;z)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
+W_\Gamma[\mathcal I_1,\ldots,\mathcal I_{n+1},\mathcal O]\Bigr]_{\mathrm{jets},\,x_v=x,\,z=0},
+\end{equation}
+where only the spoke displacements $z_{v_{i,j}B}$ and $z_{AB}$ act on the differentiated letters of $\mathcal O$, while $\lambda_{v_{i,1}}$ and $\lambda_A$ act as holomorphic derivatives on the surviving interaction fields at $v_{i,1}$ ($1\le i\le a$) and $A$.
+
+\subsection{Divisions by \texorpdfstring{$\hbar$}{hbar} from trace identities}\label{sec-app-divisions}
+
+The classes obtained by dividing products by $\hbar$ can be counted inside the ideal of trace identities.
+
+\rthm{\chg{Proposition}}{prop-qf-identity-division-criterion}{\chg{Finite trace-identity criterion for product divisions}}
+\emph{On a complete conserved-charge block of the universal trace complex $C$ over $\mathbb Q[[\hbar]]$ with finite-rank trace-identity ideal $I=\ker\pi_N$ (such that $C$ and $C/I$ are finite free with surjective evaluation commuting with $\mathbf Q$, and the marked polynomials span $H(C)$), let $J:=\operatorname{sat}_{C^i}(I^i+\mathbf QC^{i-1})$ denote the saturation of incoming boundaries and finite identities in degree~$i$, and set $H_{\mathrm{fr}}:=H(C/I)/H(C/I)_{\hbar\text{-tors}}$. Then~\cite{FiniteDivision20261223}}
+\begin{equation}\label{eq-qf-identity-division-criterion}
+\frac{H_{\mathrm{fr}}^i(C/I)}{\operatorname{im}H^i(C)}
+\;\cong\;
+\frac{I^{i+1}\cap\mathbf QC^i}{\mathbf QJ},
+\qquad
+\operatorname{rank}\!\left(\frac{H_{\mathrm{fr}}^i(C/I)}{\operatorname{im}H^i(C)}\right)
+=\operatorname{rank}(I^{i+1}\cap\mathbf QC^i)-\operatorname{rank}(\mathbf QI^i).
+\end{equation}
+\emph{Setting $V_k:=\{-\hbar^{-k}\mathbf QA\bmod\hbar : A\in J,\ \mathbf QA\in\hbar^k I^{i+1}\}\subseteq I^{i+1}\bmod\hbar$ ($V_0\subseteq V_1\subseteq V_2$), a closed marked input $P\in C^i$ divides through order $k$ in $H_{\mathrm{fr}}$ ($P\equiv A\pmod{\hbar^kC^i}$ for some $A\in J$) with newly released direction measured by $-\hbar^{-k}\mathbf QA\bmod\hbar\in V_k/V_{k-1}$; the order-$k$ elementary-divisor multiplicity is $\dim V_k-\dim V_{k-1}=b_k-2b_{k-1}+b_{k-2}$, where $b_m:=\operatorname{rank}(\mathbf Q|_J\bmod\hbar^{m+1})$ ($b_{-1}:=0$). Replacing $J$ by $I^i$ suffices if and only if $\mathbf QJ=\mathbf QI^i$ (equivalently, every finite state torsion class in $C^i/I^i$ is the image of a universal cycle).}
+
+\begin{v3proofbox}
+\textbf{Proof.} A finite cycle in $C^i/I^i$ lifts to $v\in C^i$ with $\mathbf Qv\in I^{i+1}$; sending $v$ to $\mathbf Qv\bmod\mathbf QJ$ hits $I^{i+1}\cap\mathbf QC^i$ and vanishes precisely when $v$ differs from a universal $\mathbf Q$-cycle by an element of $J$, removing exactly $\operatorname{im}H^i(C)$ and all $\hbar$-power state torsion in degree~$i$. Because $I^{i+1}\cap\mathbf QC^i$ is saturated in $I^{i+1}$, the free rank formula follows over $\mathbb Q((\hbar))$ (where $\mathbf QJ$ and $\mathbf QI^i$ agree). If $P\equiv A\pmod{\hbar^kC^i}$ with $A\in J$, subtracting $\hbar$-multiples gives $\hbar^{-k}(P-A)$ finite-closed since $I$ is saturated, and because universal boundaries are saturated, choosing $\mathbf Qv=\hbar^{-k}\mathbf QA$ gives the closed marked lift $A-\hbar^kv$ releasing the finite class in $V_k/V_{k-1}$, whereas vanishing in $V_k/V_{k-1}$ modifies $A$ by $\hbar A'$ to raise the vanishing order to $\hbar^{k+1}$; restricting $\mathbf Q|_J\bmod\hbar^{k+1}$ to the last $\hbar^k$-component shows $\ker\bigl(\mathbf Q|_J\bmod\hbar^k\to\mathbf Q|_J\bmod\hbar^{k-1}\bigr)$ projects onto $V_k$, giving $\dim V_k=b_k-b_{k-1}$ and $\dim V_k-\dim V_{k-1}=b_k-2b_{k-1}+b_{k-2}$.~\hfill\qedsymbol
+\end{v3proofbox}

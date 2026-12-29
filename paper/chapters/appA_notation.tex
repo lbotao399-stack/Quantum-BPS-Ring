@@ -1,0 +1,303 @@
+\section{Notation and conventions}\label{sec-notation}
+
+This appendix fixes the conventions of the whole paper. Table~\ref{tab-symbols} lists the symbols that are used in more than one section.
+
+\needspace{10\baselineskip}
+{\small\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{5pt}
+\begin{xltabular}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}
+\caption{Symbols used throughout the paper.}\label{tab-symbols}\\
+\toprule
+Symbol & Meaning & Defined in\\
+\midrule\endfirsthead
+\toprule
+Symbol & Meaning & Defined in\\
+\midrule\endhead
+$c,b,\gamma,\beta$ & Dolbeault fields of the twisted theory & \eqref{eq-B-7}\\
+$C^A(\theta)$ & superfield of $\mathcal N=4$ Yang--Mills theory & \eqref{eq-A-13}\\
+$\mathcal I$, $\bar W$ & interaction density, antichiral superpotential & \eqref{eq-B-10}\\
+$\mathbf Q=\sum_n\hbar^nQ_n$ & quantum supercharge and its $n$-loop part & \eqref{eq-1-1}\\
+$\{\mathcal O_1,\ldots,\mathcal O_k\}$ & higher bracket & \eqref{eq-A-28}\\
+$A\star B$ & quantum product & \eqref{b-00504}\\
+$\mathcal I_\Gamma(\lambda;z)$ & scalar kernel of the graph $\Gamma=(V,I)$ & \eqref{eq-operatope}\\
+$t_e$, $y_e$, $z_e$ & resistance, current and displacement of the edge $e$ & Table~\ref{tab-sum-dictionary}\\
+$\lambda_v$ & current injected at the vertex $v$ & \eqref{eq-D-lambda}\\
+$r_j$ & current-division ratios & \eqref{eq-1-37}\\
+$\langle u,v\rangle$ & spinor contraction $u_{+\dot a}v_+{}^{\dot a}$ & \eqref{eq-not-bracket}\\
+$d_r$, $\mathrm{BPS}_{\hbar^r}$ & $r$-loop differential, classes that survive through order $\hbar^r$ & \eqref{eq-sum3-dr}\\
+$(\theta_1,\theta_2,\theta_3;n_+,n_-)_Y$ & charge sector with $Y$ letters & \eqref{eq-E-sector}\\
+$j=2(E+J_L)$ & level & \eqref{eq-E-charges}\\
+$FFF_{11}^{-}$ & block of a Taylor diagram, here with rows $(6,6,6)$, $Y=11$ and $\mathcal C=-1$ & Section~\ref{sec-alg-blocks}\\
+\bottomrule
+\end{xltabular}}
+
+\subsection{Coordinates and spinors}\label{sec-not-spinors}
+
+We work in Euclidean signature, with $x^0=ix_E^0$ and
+\begin{equation*}
+\begin{gathered}
+(\sigma^\mu)_{a\dot b}=(-i\mathbf 1_2,\sigma_1,\sigma_2,\sigma_3)_{a\dot b},\qquad
+(\bar\sigma^\mu)^{\dot ab}=\epsilon^{\dot a\dot c}\epsilon^{bd}(\sigma^\mu)_{d\dot c}=(-i\mathbf 1_2,-\sigma_1,-\sigma_2,-\sigma_3)^{\dot ab},\\
+x^{a\dot a}=x_E^\mu\bar\sigma_\mu^{\dot aa},\qquad
+\partial_{a\dot a}=\sigma^\mu_{a\dot a}\frac{\partial}{\partial x_E^\mu}.
+\end{gathered}
+\end{equation*}
+The coordinates $x^{+\dot a}$ are holomorphic and $x^{-\dot a}$ antiholomorphic, with
+\begin{equation}\label{eq-sum-spinor-conventions}
+\frac{\partial}{\partial x^{a\dot a}}=-\frac12\partial_{a\dot a},\qquad
+\epsilon^{\dot+\dot-}=1=-\epsilon_{\dot+\dot-},\qquad
+\bar\partial=dx^{-\dot a}\frac{\partial}{\partial x^{-\dot a}},\qquad
+\Omega=2\,dx^{+\dot+}\wedge dx^{+\dot-},
+\end{equation}
+and $\epsilon^{+-}=1=-\epsilon_{+-}$. Indices are raised and lowered by $v^a=\epsilon^{ab}v_b$, $v_a=\epsilon_{ab}v^b$, and in the same way for dotted indices. For example, $\partial_+{}^{\dot a}=\epsilon^{\dot a\dot b}\partial_{+\dot b}$ and $z^+{}_{\dot b}=\epsilon_{\dot b\dot c}z^{+\dot c}$. The contraction of two holomorphic momenta is
+\begin{equation}\label{eq-not-bracket}
+\langle u,v\rangle=u_{+\dot a}v_+{}^{\dot a}=-\langle v,u\rangle .
+\end{equation}
+The volume forms are related by
+\begin{equation}\label{b-00919}
+\Omega\wedge dx^{-\dot+}\wedge dx^{-\dot-}=-8\,d^4x_E,
+\qquad d^4x_E=dx_E^0\wedge dx_E^1\wedge dx_E^2\wedge dx_E^3,
+\end{equation}
+
+\subsection{Gauge algebra and BRST transformations}\label{sec-not-gauge}
+
+The compact Lie algebra $\mathfrak g$ has generators $[t_B,t_C]=iC^A{}_{BC}t_A$ and an invariant form $\delta_{AB}$, with $C_{ABC}=\delta_{AD}C^D{}_{BC}$ totally antisymmetric. The gauge coupling is $g$. The generators act by
+\begin{equation*}
+\rho(t_A)\Phi^i=(t_A)^i{}_k\Phi^k,\qquad
+\rho(t_A)\bar\Phi_j=-\bar\Phi_m(t_A)^m{}_j,\qquad
+\rho(t_A)X^B=iC^B{}_{AC}X^C
+\end{equation*}
+on chiral, antichiral and adjoint fields. The covariant derivative is $\nabla_\mu=\partial_\mu-iA_\mu^A\rho(t_A)$, and $\nabla_{a\dot a}=\sigma^\mu_{a\dot a}\nabla_\mu$. The curvature splits into
+\begin{equation*}
+\begin{gathered}
+[\nabla_{b\dot b},\nabla_{a\dot a}]=i(\epsilon_{\dot b\dot a}f_{ba}^A+\epsilon_{ba}\bar f_{\dot b\dot a}^A)\rho(t_A),\\
+f_{++}^A=\partial_{+\dot c}A_+^{A\dot c}+\tfrac12C^A{}_{BC}A_{+\dot c}^BA_+^{C\dot c}.
+\end{gathered}
+\end{equation*}
+The BRST differential is
+\begin{equation*}
+sc_{\mathrm{gh}}^A=\tfrac12C^A{}_{BC}c_{\mathrm{gh}}^Bc_{\mathrm{gh}}^C,\qquad
+sA_\mu^A=-(\nabla_\mu c_{\mathrm{gh}})^A,\qquad
+sX=-ic_{\mathrm{gh}}^A\rho(t_A)X
+\end{equation*}
+for matter and covariant adjoint fields $X$. The BV antibracket is
+\begin{equation}\label{eq-A-8}
+(F,G)=\int d^4x\left[
+\frac{\delta_RF}{\delta\Phi^\ddagger_{\mathcal A}}
+\frac{\delta_LG}{\delta\Phi^{\mathcal A}}
+-\frac{\delta_RF}{\delta\Phi^{\mathcal A}}
+\frac{\delta_LG}{\delta\Phi^\ddagger_{\mathcal A}}\right].
+\end{equation}
+
+\subsection{Superspace derivatives and components}\label{sec-not-superspace}
+
+The gauge-covariant spinor derivatives satisfy~\cite[Chapters 26--27]{Weinberg}
+\begin{equation}\label{eq-ch3-superspace-algebra}
+\begin{gathered}
+\{\nabla_a,\nabla_b\}=0,\qquad \{\bar\nabla_{\dot a},\bar\nabla_{\dot b}\}=0,\qquad
+\{\nabla_a,\bar\nabla_{\dot a}\}=2\nabla_{a\dot a},\\
+[\bar\nabla_{\dot b},\nabla_{a\dot a}]=2\epsilon_{\dot b\dot a}W_a^A\rho(t_A),\qquad
+[\nabla_b,\nabla_{a\dot a}]=2i\epsilon_{ba}\bar W_{\dot a}^A\rho(t_A),\\
+\nabla^2:=\nabla^a\nabla_a=2\nabla_-\nabla_+,\qquad
+\bar\nabla^2:=\bar\nabla^{\dot a}\bar\nabla_{\dot a}=2\bar\nabla_{\dot-}\bar\nabla_{\dot+},
+\end{gathered}
+\end{equation}
+Hence $\nabla_a\nabla_b=\tfrac12\epsilon_{ab}\nabla^2$, $\nabla^a\nabla^b=-\tfrac12\epsilon^{ab}\nabla^2$ and $\nabla_a\nabla^2=0$, and the same relations hold for $\bar\nabla$. The superfields obey $\bar\nabla_{\dot a}\Phi^i=\nabla_a\bar\Phi_j=\bar\nabla_{\dot b}W_a^A=\nabla_b\bar W_{\dot a}^A=0$ and $\nabla^aW_a^A=i\bar\nabla_{\dot a}\bar W^{A\dot a}$. In Wess--Zumino gauge the component fields are the lowest components
+\begin{equation}\label{eq-ch3-component-projections}
+\begin{aligned}
+\Phi^i\big|&=\phi^i,&(\nabla_a\Phi^i)\big|&=-i\sqrt2\,\psi_a^i,&(\nabla^2\Phi^i)\big|&=4\mathcal F^i,\\
+\bar\Phi_j\big|&=\bar\phi_j,&(\bar\nabla_{\dot a}\bar\Phi_j)\big|&=\sqrt2\,\bar\psi_{j\dot a},&(\bar\nabla^2\bar\Phi_j)\big|&=4\bar{\mathcal F}_j,\\
+W_a^A\big|&=\lambda_a^A,&(\nabla_bW_a^A)\big|&=if_{ba}^A-\epsilon_{ba}D^A,&(\nabla^2W_a^A)\big|&=-4i\nabla_{a\dot a}\bar\lambda^{A\dot a},\\
+\bar W_{\dot a}^A\big|&=\bar\lambda_{\dot a}^A,&(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|&=\bar f_{\dot b\dot a}^A-i\epsilon_{\dot b\dot a}D^A,&(\bar\nabla^2\bar W_{\dot a}^A)\big|&=-4i\nabla^a{}_{\dot a}\lambda_a^A,
+\end{aligned}
+\end{equation}
+
+\subsection{Wick contractions and signs}\label{sec-not-wick}
+
+The contraction of conjugate fields at $v$ and $w$ is
+\begin{equation}\label{eq-A-20}
+\Delta_{vw}=
+\frac{\partial_L}{\partial b_{A,v}}
+\frac{\partial_L}{\partial c_w^A}
++\frac{\partial_L}{\partial c_v^A}
+\frac{\partial_L}{\partial b_{A,w}}
+-\frac{\partial_L}{\partial\beta_v^i}
+\frac{\partial_L}{\partial\gamma_{i,w}}
+-\frac{\partial_L}{\partial\gamma_{i,v}}
+\frac{\partial_L}{\partial\beta_w^i}.
+\end{equation}
+A subscript $\Omega$ on a kernel means that $-\Delta_{vw}$ has been stripped off. For an odd kernel $K_t$ we write $\Delta_t=\partial_{K_t}$, and for an even propagator $\partial_P$ is the contraction of an unordered pair. In~\cite{CostelloBV} the path-integral weight is $e^{S/\hbar}$ and $\Delta_t=-\partial_{K_t}$, so the action functional there is $-S_{\mathrm{BV}}$.
+
+For operators without holomorphic derivatives and a form $F$, the Wick operator in~\eqref{eq-A-28} is
+\begin{equation}\label{eq-W-fibre-explicit}
+W_\Gamma[F;\mathcal O_1,\ldots,\mathcal O_k]
+=F\,\prod_{a=1}^{|I|}\!{}^{\mathrm{edge\ order}}
+\Delta_{v_aw_a}\,
+(\mathcal O_1\cdots\mathcal O_k),
+\end{equation}
+When a contracted letter carries derivatives, the contraction acts at displaced points,
+\begin{equation}\label{eq-W-jet-edge}
+\frac{\partial_L}{\partial X_v}\frac{\partial_L}{\partial Y_w}
+\;\longmapsto\;
+\int d^4z_v\,d^4z_w\,
+\frac{\delta_L}{\delta X(x_v+z_v)}\,
+\frac{\delta_L}{\delta Y(x_w+z_w)},
+\end{equation}
+and the edge kernel is evaluated at $x_v-x_w+z_e$ with $z_e=z_v-z_w$. Derivatives of the letters become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z^+)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
+
+The signs in the Feynman rules of Section~\ref{sec-ch3-feynman-rules} follow from one ordering rule. Put $+[P_e]_\Omega$ (for $c^A\to b_B$) or $-[P_e]_\Omega$ (for $\beta^i\to\gamma_j$) in the position of the contracted odd letter, and $1$ in the position of $b_B$ or $\gamma_j$. Then move the $2n+1$ one-forms to the left, with a factor $-1$ each time a one-form crosses an uncontracted odd letter $c$ or $\beta$. The resulting order of the edges is $e_1,\ldots,e_{2n+1}$, and the remaining overall sign is $(-1)^n$. A general bracket has in addition the sign displayed in~\eqref{eq-A-28}.
+
+\subsection{The \texorpdfstring{$\mathcal N=4$}{N=4} Yang--Mills superfield}\label{sec-N4-superfield}
+
+The $\mathcal N=4$ SYM theory has the antichiral superpotential
+\begin{equation}\label{b-01022}
+\bar W(\gamma,0)=\frac i{3!}\varepsilon_{IJK}C_{ABC}
+\delta^{AD}\delta^{BE}\delta^{CF}(\gamma^I)_D(\gamma^J)_E(\gamma^K)_F.
+\end{equation}
+For the twist by $Q_-^4$, the three adjoint chiral multiplets combine with the gauge fields into one superfield $C^A(\theta)$ on $\mathbb C^{2|3}$ \cite{ChangYin,BK}. The odd coordinates obey $\theta_I\bar\partial=-\bar\partial\theta_I$, with $\int d^3\theta\,\theta_1\theta_2\theta_3=1$ and $\varepsilon^{123}=\varepsilon_{123}=1$:
+\begin{equation}\label{eq-A-13}
+C^A(\theta)=\chg{-i\,c^A}+\theta_I\delta^{AB}(\gamma^I)_B-\frac12\varepsilon^{IJK}\theta_I\theta_J(\beta_K)^A\chg{+i\theta_1\theta_2\theta_3}\delta^{AB}b_B,
+\end{equation}
+where each $\theta_I$ implements $Q_+^I C^A=\partial_L C^A/\partial\theta_I$ \chg{(Appendix~\ref{app-n4-symmetries} gives the full $\mathcal N=4$ supercharges and twisted $\mathfrak{psu}(1,2|3)$ action)}. With $(t_A^{\mathrm{adj}})^B{}_C=iC^B{}_{AC}$, the \chg{Euclidean BV} action and tree differential take the holomorphic Chern--Simons form
+\begin{equation}\label{eq-A-15}
+\begin{aligned}
+\chg{S_{\mathrm{BV}}}
+&=\chg{-}\int_{\mathbb C^2}\Omega\wedge
+\left[\int d^3\theta\left(
+\frac12\delta_{AB}C^A\bar\partial C^B
++\frac{i}{3!}C_{ABC}C^AC^BC^C\right)\right]_{(0,2)},\\
+Q_0C^A&=\frac i2C^A{}_{BC}C^BC^C.
+\end{aligned}
+\end{equation}
+Left differentiation with respect to the superfield and Berezin integration reproduce the component BV pairing and edge contraction operator:
+\begin{equation}\label{eq-A-16}
+\begin{aligned}
+\frac{\delta}{\delta C^A(\theta)}
+={}&\chg{i\theta_1\theta_2\theta_3}
+\frac{\partial_L}{\partial c^A}
+-\frac12\varepsilon^{IJK}\theta_J\theta_K
+\frac{\partial}{\partial(\gamma^I)_A}
+-\theta_I\frac{\partial_L}{\partial(\beta_I)^A}
+\chg{+i}\frac{\partial}{\partial b_A},\\
+\frac{\delta C^B(\theta^{(2)})}{\delta C^A(\theta^{(1)})}
+={}&\delta_A{}^B\prod_{I=1}^3
+(\theta_I^{(1)}-\theta_I^{(2)}),
+\end{aligned}
+\end{equation}
+\begin{equation}\label{eq-A-17}
+\Delta_{vw}=-\delta^{DE}\int d^3\theta\,\frac{\delta}{\delta C_v^D(\theta)}\frac{\delta}{\delta C_w^E(\theta)} .
+\end{equation}
+At displaced points the functional derivative is normalized by
+\begin{equation}\label{eq-sum-deltaC-norm}
+\frac{\delta C^B(y,\theta')}{\delta C^A(y',\theta)}
+=\delta_A{}^B\,\delta^{(\chg{2})}(y-y')\prod_{I=1}^3(\theta_I-\theta'_I).
+\end{equation}
+
+\begin{v3proofbox}
+\textbf{Proof of \eqref{eq-A-15}.} Taking the coefficient of $\theta_1\theta_2\theta_3$ gives, modulo a total $\bar\partial$-derivative in the kinetic term,
+\begin{equation*}
+\begin{aligned}
+\frac12\delta_{AB}\int d^3\theta\,C^A\bar\partial C^B
+&\equiv b_A\bar\partial c^A+\bigl(\bar\partial(\gamma^I)_A\bigr)(\beta_I)^A,\\
+\frac{i}{3!}C_{ABC}\int d^3\theta\,C^AC^BC^C
+&=\frac12 b_A C^A{}_{BC}c^Bc^C+i(\gamma^I)_B(t_A^{\mathrm{adj}})^B{}_C c^A(\beta_I)^C+\bar W(\gamma,0).
+\end{aligned}
+\end{equation*}
+Here $(t_A^{\mathrm{adj}})^B{}_C=iC^B{}_{AC}$, and the three linear $\theta$-terms give the potential~\eqref{b-01022} because $\int d^3\theta\,\theta_I\theta_J\theta_K=\varepsilon_{IJK}$. The three cyclic variations of the cubic term coincide, so the inverse BV pairing~\eqref{eq-A-16} gives $Q_0 C^A=(3i/3!)C^A{}_{BC}C^BC^C$.\hfill$\square$
+\end{v3proofbox}
+
+\subsection{Charge sectors and the grading of the loop corrections}\label{sec-E-sectors}
+
+For $\mathcal N=4$ Yang--Mills theory, we organize cochains by their letter weights and derivative counts; counting vertices and contractions determines the target sector of each loop correction and bounds the admissible obstruction orders. For the $\mathcal N=4$ letters, $\theta_I$ counts the $I$th odd-coordinate weight in $C$, and $n_\pm$ counts $\partial_{+\dot\pm}$ derivatives. For a monomial with $Y$ letters, let $e_I$ be the $I$th unit vector and write
+\begin{equation}\label{eq-E-sector}
+\begin{gathered}\lambda=(\theta_1,\theta_2,\theta_3;n_+,n_-),\qquad \Theta=\theta_1+\theta_2+\theta_3,\qquad \mathbf d=(1,1,1;-1,-1),\\ \theta(\gamma^I)=e_I,\qquad \theta(\beta_I)=(1,1,1)-e_I,\qquad \theta(b)=(1,1,1),\qquad \theta(c)=0.\end{gathered}
+\end{equation}
+Here $C^Y(\lambda)$, also written $(\lambda)_Y$, denotes the cochain sector of weight $\lambda$ and $Y$ letters, with total component degree $\Theta=\deg_\theta$:
+\begin{equation}\label{eq-2-62}
+\deg_\theta c=0,\quad\deg_\theta\gamma=1,\quad\deg_\theta\beta=2,\quad\deg_\theta b=3,\qquad\deg_\theta(\partial_{+\dot a}X)=\deg_\theta X.
+\end{equation}
+At loop order $n$, a marked product graph has $n$ cubic vertices and $2n$ physical edges, each pairing component degrees that sum to three, so degree losses add under iterated products:
+\begin{equation}\label{eq-2-63}
+\deg_\theta\mathcal O_n=\deg_\theta\mathcal O_0+{3n}-{6n}=\deg_\theta\mathcal O_0-3n,\qquad\mathcal O_n=0\quad\text{if }3n>\deg_\theta\mathcal O_0.
+\end{equation}
+Similarly, for a nonzero $Q_nX$, the $n+1$ cubic vertices and $2n+1$ edges give
+\begin{equation}\label{eq-graviton-differential-degree}
+\deg_\theta(Q_nX)
+=\deg_\theta X+3(n+1)-3(2n+1)=\deg_\theta X-3n.
+\end{equation}
+
+The physical conserved charges are the scaling dimension $E$, the three $SU(4)_R$ Cartan charges $R_I$, and the spins $J_L,J_R$:
+\begin{equation}\label{eq-E-charges}
+\begin{gathered}E=\tfrac12(\Theta+Y)+n_++n_-,\qquad R_I=\theta_I-\tfrac12(\Theta-Y),\\ J_L=\tfrac12(\Theta-Y+n_++n_-),\qquad J_R=\tfrac12(n_+-n_-),\\ E=R_1+R_2+R_3+2J_L,\qquad 2(E+J_L)=2\Theta+3(n_++n_-).\end{gathered}
+\end{equation}
+By \eqref{eq-E-charges}, only finitely many sectors occur at each fixed level $2(E+J_L)$.
+
+\needspace{15\baselineskip}
+{\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xllllll@{}}
+\caption{Letters of $\mathcal N=4$ Yang--Mills theory and their charges.}\label{appE2-0020}\\
+\toprule
+letter & physical field & $\theta$ & $(n_+,n_-)$ & $E$ & $(R_1,R_2,R_3)$ & $J_L$ & $J_R$\\
+\midrule\endfirsthead
+\toprule
+letter & physical field & $\theta$ & $(n_+,n_-)$ & $E$ & $(R_1,R_2,R_3)$ & $J_L$ & $J_R$\\
+\midrule\endhead
+$\gamma^I$ & scalar $\bar\phi_I$ & $e_I$ & $(0,0)$ & $1$ & $e_I$ & $0$ & $0$\\
+$\beta_I$ & fermion $\psi^I_+$ & $(1,1,1)-e_I$ & $(0,0)$ & $\tfrac32$ & $(\tfrac12,\tfrac12,\tfrac12)-e_I$ & $\tfrac12$ & $0$\\
+$b$ & field strength $f_{++}$ & $(1,1,1)$ & $(0,0)$ & $2$ & $(0,0,0)$ & $1$ & $0$\\
+$\partial_{+\dot\pm}c$ & gaugino $\bar\lambda_{\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $\tfrac32$ & $(\tfrac12,\tfrac12,\tfrac12)$ & $0$ & $\pm\tfrac12$\\
+$\partial_{+\dot\pm}$ & covariant derivative $\nabla_{+\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $1$ & $(0,0,0)$ & $\tfrac12$ & $\pm\tfrac12$\\
+\bottomrule
+\end{xltabular}}
+
+Because the current form \eqref{eq-operatope} has degree $n$ in each dotted component, independent rescaling at fixed $\dot a\in\{\dot+,\dot-\}$ gives
+\begin{equation}\label{eq-derivative-homogeneity}
+\mathcal I_\Gamma
+\bigl(\lambda_{v,+\dot a}\mapsto \kappa\lambda_{v,+\dot a};\,
+z_e^{+\dot a}\mapsto \kappa^{-1}z_e^{+\dot a}\bigr)
+=\kappa^n\,\mathcal I_\Gamma(\lambda;z),
+\qquad \kappa>0.
+\end{equation}
+The $\lambda$ powers supply output derivatives while the $z$ powers remove input derivatives, so $Q_n$ adds $n$ derivatives in each dotted direction \cite[Equations (3.44)--(3.45)]{semichiral}. Since $Q_0$ preserves both derivative totals, we may choose homogeneous contractions $(i_r,\pi_r,h_r)$ in \eqref{eq-page-transfer}.
+
+\rthm{Proposition}{appE2-0024}{Sector shifts and charge increments} \emph{For $n\ge0$ and $r\ge1$,}
+\begin{equation}\label{eq-E-grading}
+Q_n:C^Y(\lambda)\to C^{Y+1-n}(\lambda-n\mathbf d),\qquad d_r:\mathrm{BPS}_{\hbar^{r-1}}^Y(\lambda)\to \mathrm{BPS}_{\hbar^{r-1}}^{Y+1-r}(\lambda-r\mathbf d),
+\end{equation}
+\emph{and both maps carry $(\Delta E;\Delta R_I;\Delta J_L,\Delta J_R)=(\tfrac12;\tfrac12,\tfrac12,\tfrac12;-\tfrac12,0)$.}
+
+\begin{proofbox}
+\textbf{Proof.} Counting vertices and edges gives the letter and flavour shifts
+\begin{equation*}
+\Delta Y=3(n+1)-2(2n+1)=1-n,\qquad\theta_I(Q_nX)-\theta_I(X)=(n+1)-(2n+1)=-n,
+\end{equation*}
+while \eqref{eq-derivative-homogeneity} supplies $n$ derivatives in each dotted direction. By induction from $\mathbf Q^{(0)}=\mathbf Q$, the homogeneous contractions and transferred coefficients obey
+\begin{equation}\label{local-ch8-transfer-grading}
+\begin{gathered}
+h_r:\mathrm{BPS}_{\hbar^{r-1}}^Y(\lambda)\longrightarrow \mathrm{BPS}_{\hbar^{r-1}}^{Y+r-1}(\lambda+r\mathbf d),\\
+[\hbar^m]\mathbf Q^{(r)}:
+\mathrm{BPS}_{\hbar^{r-1}}^Y(\lambda)\longrightarrow \mathrm{BPS}_{\hbar^{r-1}}^{Y+1-r-m}\bigl(\lambda-(r+m)\mathbf d\bigr).
+\end{gathered}
+\end{equation}
+Indeed, if a term of $[\hbar^m]\mathbf Q^{(r+1)}$ contains $\ell$ perturbation factors of total order $m+1$ and $\ell-1$ copies of $h_r$, then
+\begin{equation}\label{local-ch8-transfer-grading-calculation}
+\begin{aligned}
+\Delta Y&=\ell(1-r)-(m+1)+(\ell-1)(r-1)=-r-m,\\
+\Delta\lambda&=-(\ell r+m+1)\mathbf d+(\ell-1)r\mathbf d=-(r+m+1)\mathbf d.
+\end{aligned}
+\end{equation}
+Setting $m=0$ for $d_{r+1}$ and inserting the shifts into \eqref{eq-E-charges} gives
+\begin{equation*}
+\Delta\Theta=-3n,\qquad\Delta(n_++n_-)=2n,\qquad(\Delta E;\Delta R_I;\Delta J_L,\Delta J_R)=\left(\frac12;\frac12,\frac12,\frac12;-\frac12,0\right).
+\end{equation*}
+\par\vspace{-\medskipamount}\noindent\hspace*{\fill}\qedsymbol
+\end{proofbox}
+
+Although the sectors $(\lambda+k\mathbf d)_{Y+k}$ ($k\in\mathbb Z$) share identical physical charges, the cochain grading separates distinct loop orders and bounds the active differentials on any sector.
+
+\rthm{Corollary}{b-00758}{Obstruction and $d_r$-exactness bounds} \emph{A nonvanishing obstruction $d_r[\mathcal O_0]_{\hbar^{r-1}}\ne0$ requires $r\le\min_I\theta_I$, and $d_r$-exactness $[\mathcal O_0]_{\hbar^{r-1}}\in\operatorname{im}d_r$ requires $r\le\min(n_+,n_-)$. In particular, no nonzero class with zero input derivatives is $d_r$-exact for $r\ge1$.}
+
+\begin{proofbox}
+\textbf{Proof.} Nonnegativity of the target weights in \eqref{eq-E-grading} requires $\theta_I-r\ge0$ ($\Longleftrightarrow r\le\min_I\theta_I$) and, for a source mapping into $(\lambda)_Y$, $n_\pm-r\ge0$ ($\Longleftrightarrow r\le\min(n_+,n_-)$).~\hfill\qedsymbol
+\end{proofbox}
+
+

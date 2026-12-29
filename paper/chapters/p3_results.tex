@@ -1,0 +1,240 @@
+\section{Results by gauge group}\label{sec-glueball-exceptional}
+
+We collect what the algorithm gives for each theory. Table~\ref{tab-census-overview} contains the totals. Here we describe the classes that lift and those that survive, and link to the calculations. Superscripts mark the origin of a class: $^{\mathrm a}$ is outside the BMN sector, $^{\mathrm b}$ was predicted by an index, and $^{\mathrm c}$ belongs to the BMN sector or an earlier construction.
+
+\subsection{\texorpdfstring{$SU(N)$}{SU(N)}}\label{sec-results-SU}
+
+\paragraph{Thresholds.}
+Below level $2N+2$ no trace identity enters and every class is a graviton~\cite{ChangYin,ChangLinWords}. The first fortuitous classes are
+\begin{equation}\label{local-ch9-su-classes}
+\begin{array}{llll}
+SU(2):&\mathcal O_0^{\mathrm c}\in(4,4,4;0,0)_7,&j=24,&\text{survives},\\
+SU(3):&X_7^{\mathrm a}\in(2,2,2;2,2)_7,&j=24,&\text{survives},\\
+SU(4):&(4,2,2;2,2)_9^{\mathrm a},&j=28,&\text{survives}.
+\end{array}
+\end{equation}
+The $SU(2)$ class is that of~\cite{ChangLinWords,microstates}. The other two are new, and lighter than the BMN thresholds $30$ and $36$~\cite{CCKLL,KLLS,BraneFused}. The class $X_7$ is visible on the Cartan subalgebra, where $\HQ=\HQC=26$ while gravitons span only $25$ dimensions. For $5\le N\le15$ our ranges, up to level $36$, contain no fortuitous class. BMN classes are known to exist for every $N$ at higher charges~\cite{EveryN,MultiCore}.
+
+\paragraph{$SU(2)$.}
+The cores of the BMN tower $\mathcal O_m\in(4+2m,4+2m,4+2m;0,0)_{7+2m}$~\cite{microstates} generate the odd-length BMN cohomology. One takes their descendants and multiplies by the three gravitons $w^I=\operatorname{tr}(\gamma^Ib-\beta_J\beta_K)$~\cite{SU2Tower}. The fate of these states depends only on $m$ and on the number $r$ of graviton factors:
+\begin{equation}\label{eq-res-su2-tower}
+\begin{array}{lll}
+m=0:&\text{survives to all orders,}\\
+m\ge1,\ r\le1:&d_1\text{ injective,}\\
+m\ge1,\ r=2:&d_1=0,\ d_2\text{ injective, of rank }48\text{ for each }m,\\
+m\ge1,\ r\ge3:&d_1=0.
+\end{array}
+\end{equation}
+For $m=1$ and $r=0$ the lift was found in~\cite{KKLP}. Two gravitons screen the one-loop obstruction, and the state lifts at two loops instead, starting at level $52$. At which order the states with $r\ge3$ lift is an open question. The two further cores required by the index~\cite{microstates}, $\mathrm{P39}^{\mathrm b}\in(5,5,5;3,0)_9$ and $\mathrm{X40}^{\mathrm b}\in(7,5,5;1,1)_{10}$, survive to all orders (\repo{algorithms/collision_multiplets_20261224/README.md}{calculation}).
+
+\paragraph{$SU(3)$.}
+Through level $36$ the only lift is~\eqref{eq-alg-level36}~\cite{FullJetWindows,SUQuantum20261221}. The BMN towers $F_1$ and $B_1$~\cite{BraneFused,KLLS} survive to all orders. We continued to higher levels on selected blocks. Table~\ref{tab-su3-higher} lists the new generators and the lifts found there.
+
+\begin{table}[ht!]
+\centering
+\caption{New classes and first differentials in $SU(3)$ above the complete range~\cite{SU3Level38Vanishing,SUObstructions20261223,SU4SingletSU3Higher20261224}. The notation is that of Section~\ref{sec-alg-blocks}. ``New'' means outside products and derivatives.}\label{tab-su3-higher}
+{\small\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}lll>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+Level & Block & $\dim H$ & Result & Details\\
+\midrule
+$38$ & $GFF_{12}^+$ & $2$ & new flavour triplet, quantum fortuitous & \repo{algorithms/su_obstructions_20261223/triplet/README.md}{link}\\
+$38$ & $IEE_{12}^-$ & $5$ & new $15$-plet, quantum fortuitous & \repo{algorithms/su_obstructions_20261223/transfer/README.md}{link}\\
+$42$ & $GGG_{12}^+$ & $3$ & new singlet, lifts into $FFFB_{12}^+$, $\operatorname{rank}d_1=1$ & \repo{algorithms/su_obstructions_20261223/singlet/README.md}{link}\\
+$42$ & $BBBBBBBB_9^-$ & --- & new singlet, visible on the Cartan subalgebra, survives & \repo{algorithms/su_higher_20261223/README.md}{link}\\
+$44$ & $HGG_{13}^-$ & $4$ & new triplet, $\operatorname{rank}d_1=2$ into $GFFB_{13}^-$ & \repo{algorithms/su_obstructions_20261223/quadratic/README.md}{link}\\
+$46$ & $IGG_{14}^+$ & $4$ & all classical products, but one sextet is a new generator after $d_1$ & \repo{algorithms/su_obstructions_20261223/transfer/IGG.md}{link}\\
+$48$ & $HHH_{13}^-$ & $3$ & new singlet, all three classes lift, $\operatorname{rank}d_1=3$ & \repo{algorithms/su_obstructions_20261223/transfer/HHH.md}{link}\\
+$50$ & $IHH_{13}^-$ & $3$ & all lift, $\operatorname{rank}d_1=3$ & \repo{algorithms/su_obstructions_20261223/transfer/IHH.md}{link}\\
+$50$ & $IHH_{14}^+$ & $8$ & new classical triplet & \repo{algorithms/su_obstructions_20261223/transfer/IHH.md}{link}\\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+The sextet at level $46$ illustrates a general point. It is a product with a factor that has been lifted. The product survives although the factor does not, and so becomes a generator of the ring of survivors.
+
+Two-loop lifts exist from level $72$ on. For even $j=52+2k$ the map
+\begin{equation}\label{eq-res-su3-d2}
+d_2:\ (10+k,8,8;0,0)_{13+k}\longrightarrow(8+k,6,6;2,2)_{12+k}
+\end{equation}
+has rank one for charge conjugation $(-1)^k$ and every $k\ge10$. At level $72$ the source space shrinks as $125\to91\to90$ under $d_1$ and $d_2$. The proof restricts the scalars to a vacuum with an unbroken $SU(2)$, where the lift becomes the one in~\eqref{eq-res-su2-tower}. This argument applies to every simple Lie algebra. For $SU(N)$ with $N\ge4$ it gives two-loop lifts at every even level $j\ge52+160(N-2)$~\cite{AllRankTwoLoop20261224}. The lowest two-loop lift of $SU(3)$ is not known. It lies above level $36$ and no higher than $72$ (\repo{algorithms/su3_residue_20261224/README.md}{calculation}, \repo{algorithms/su_collision_family_20261224/README.md}{all $N$}).
+
+\paragraph{$SU(4)$ and $SU(5)$.}
+For $SU(4)$ through level $31$ and $SU(5)$ through level $27$ no class lifts. The four fortuitous generators of $SU(4)$ are the threshold class, $BBBBBB_9^-$ and $EBBBB_{10}^+$ at level $30$, and $DBBBBA_{10}^+$ at level $31$. At level $36$ there is a new BMN singlet $FFF_{13}^+$, which survives to all orders and whose completion needs $Q_2\mathcal O_0$~\cite{SU4SingletSU3Higher20261224}. The direct two-loop operator is needed even for a much simpler class. For every $N\ge3$ the product
+\begin{equation}\label{eq-res-level18}
+\mathcal O_0=\operatorname{tr}(\gamma^1\beta_3)\operatorname{tr}(\gamma^2\beta_1)\operatorname{tr}(\gamma^3\beta_2)
+\end{equation}
+at level $18$ survives and satisfies $Q_0Q_2\mathcal O_0=-Q_1^2\mathcal O_0\ne0$~\cite{N4TwoLoopG2}.
+
+\subsection{\texorpdfstring{$SO(N)$ and $Sp(n)$}{SO(N) and Sp(n)}}\label{sec-results-SOSp}
+
+\paragraph{The first lifts.}
+The Lie algebras of $SO(2n+1)$ and $Sp(n)$ are different for $n\ge3$, and so are their classical spectra~\cite{ChangLin,GLRT}. For $n=3,4,5$ the BMN threshold class of $SO(2n+1)$ lifts at one loop,
+\begin{equation}\label{local-ch9-sosp-classes}
+d_1:\ (2n-3,3,3;0,0)_{2n+2}\longrightarrow(2n-4,2,2;1,1)_{2n+2},\qquad j=4n+6 .
+\end{equation}
+For $n=3$ this is the lift of~\cite{KonishiBH}, and the BMN counts agree with~\cite{FortuityAI}. The $Sp(n)$ theories have no lift in our ranges for $n=3,4$. Their fortuitous thresholds are $(5,2,2;1,1)_9^{\mathrm a}$ at level $24$ for $n=3$, and $(3,2,2;1,1)_7^{\mathrm a}$ at level $20$ for $Sp(2)=SO(5)$.
+
+\paragraph{Comparison of the spectra.}
+Table~\ref{tab-sosp-sduality} records how $d_1$ removes the disagreement. Every remaining dimension agrees, charge by charge. The comparison of the rings is the subject of Section~\ref{sec-qf-archetypes-sduality}. In $SO(8)$, triality forces $d_1=0$ on the class $CCC_8$ at level $18$. The first lift is $CCCB_{10}\to BBBBB_{10}$ at level $24$~\cite{SO8F4SU5Windows}.
+
+\begin{table}[ht!]
+\centering
+\caption{Restoration of S-duality by $d_1$. The second column counts the charges at which the classical dimensions of $SO(2n+1)$ and $Sp(n)$ differ.}\label{tab-sosp-sduality}
+{\small\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrl}
+\toprule
+Pair and range & Different & $\operatorname{rank}d_1$ & Survivors & Different after $d_1$ & Details\\
+\midrule
+$SO(7)$, $Sp(3)$, $j\le30$ & $1{,}668$ & $9{,}568$ & $20{,}623{,}082$ & $0$ & \repo{algorithms/so7_window_20261221/level30/README.md}{link}\\
+$SO(9)$, $Sp(4)$, $j\le33$ & $4{,}120$ & $76{,}260$ & $118{,}848{,}816$ & $0$ & \repo{algorithms/so9_sp4_33_20261221/README.md}{link}\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsubsection*{Glueball powers}\phantomsection\label{sec-orthogonal-glueball-details}
+
+The simplest excess of $SO(2n+1)$ over $Sp(n)$ involves the gaugino bilinear
+\begin{equation}\label{eq-orthogonal-glueball-def}
+S=\operatorname{tr}_N\bigl((\partial_{+\dot+}c)(\partial_{+\dot-}c)\bigr)\in(0,0,0;1,1)_2,\qquad j=6 .
+\end{equation}
+All its powers are gravitons, and $\mathbf Q(S^p)=0$. Classically $[S^p]\ne0$ for $p\le N-3$ in $SO(N)$ but only for $p\le n$ in $Sp(n)$~\cite{CDSW,WittenSpSO,EtingofII,KvLM}. In $SO(2n+1)$ there are thus $n-2$ extra powers, $S^{n+1},\ldots,S^{2n-2}$. They vanish on the Cartan subalgebra, so they may be targets of a lift. We find that all of them are.
+
+The finite-$N$ trace identities of $SO(N)$ are generated by Pfaffians and Gram determinants of degree larger than $N$~\cite{GoodmanWallach,LehrerZhang}. A Pfaffian of degree $p+5$ gives a source for~\cite{Repo}
+\begin{equation}\label{eq-ch10-d1-family}
+d_1[\mathcal O_0]_{\hbar^0}=c_1\,\frac{3\cdot2^{p-5}}{(p-4)!}\,(2N-3p-4)\,[S^p]_{\hbar^0}\qquad(p\ge4,\ N\le p+4),
+\end{equation}
+with $c_1\neq0$ independent of $N$ and $p$. This removes $S^4$ in $SO(7)$, as found in~\cite{KvLM}, and $S^{N-3},S^{N-4}$ for every $N\ge9$. For $p\le N-5$ the Pfaffian is no longer zero and higher loops are needed. On the chains that end on $S^p$ each term contains a single letter of size two and all others of size one. Counting $\theta$'s then shows that $Q_{r\ge2}$ vanishes, and $d_R$ is an $R$-fold iteration of $Q_1$:
+\begin{equation}\label{eq-ch10-d3-chain}
+Q_0\mathcal O_{k}=-Q_1\mathcal O_{k-1}\quad(1\le k<R),\qquad
+d_R[\mathcal O_0]_{\hbar^{R-1}}=[Q_1\mathcal O_{R-1}]_{\hbar^{R-1}} .
+\end{equation}
+
+Set $c=N-p-2$, which counts how far the power is from the largest one, and $a=\lceil c/2\rceil$. For every $N\ge7$ and $\lfloor N/2\rfloor<p<N-2$ the power $S^p$ is lifted, at an order $R$ with~\cite{OrthogonalAllPowers}
+\begin{equation}\label{eq-ch10-all-power-bound}
+a\ \le\ R\ \le\ 2a-1 .
+\end{equation}
+All $n-2$ extra powers of $SO(2n+1)$ therefore disappear, for every $n\ge3$. The exact order is determined by two families of polynomials in $d=2p-N$ (\repo{algorithms/power_rule_20261220/RULE.md}{rule}). Table~\ref{tab-orthogonal-d3-lifts} lists an example at each order. Two families have simple closed forms, one at three loops~\cite{UniformLift} and one at four:
+\begin{equation}\label{eq-v3-uniform-third}
+d_3[\mathcal O_0]_{\hbar^2}=\frac{720\cdot2^{p-6}}{(p-6)!}\,(p-2)(p^2-7p+9)\,[S^p]_{\hbar^2}\ne0\qquad(N=p+5,\ p\ge6),
+\end{equation}
+\begin{equation}\label{eq-ch10-d4-family}
+d_4[\mathcal O_0]_{\hbar^3}=-\frac{2^{d-3}\,4!\,5!\,6!}{24\,(d+3)\,(d-3)!}\,[S^{N-7}]_{\hbar^3}\ne0\qquad(N\ge17,\ d=N-14).
+\end{equation}
+
+\begin{table}[ht!]
+\centering
+\caption{Examples of lifts in $SO(N)$ at each loop order $R$. The third column lists infinite families at the same order, with $c=N-p-2$~\cite{UniformLift,OrthogonalAllPowers,HigherDirect20261224}. No power of $S$ is first lifted at eight loops. The example there is a mixed target containing four scalars of each flavour.}\label{tab-orthogonal-d3-lifts}
+{\small\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{clll}
+\toprule
+$R$ & Example & Family & Level\\
+\midrule
+$1$ & $S^4$ in $SO(7)$ & $c=1,2$ & $24$\\
+$3$ & $S^6$ in $SO(11)$ & $c=3,4$ & $36$\\
+$4$ & $S^{10}$ in $SO(17)$ & $c=5$, $N\ge17$ & $60$\\
+$5$ & $S^{45}$ in $SO(53)$ & $c=6$, and $c=7$ with $d\ge3$ & $270$\\
+$6$ & $S^{13}$ in $SO(23)$ & $c=8$, $d\ge3$ & $78$\\
+$7$ & $S^{10}$ in $SO(19)$ & $c=9,10$, $d\ge3$ & $60$\\
+$8$ & mixed target in $SO(39)$ & $c=16$, $d\ge3$ & $126$\\
+$9$ & $S^{13}$ in $SO(25)$ & $c=11,12$, $d\ge3$ & $78$\\
+$10$ & $S^{18}$ in $SO(33)$ & $c=13$, $d\ge3$ & $108$\\
+$11$ & $S^{19}$ in $SO(35)$ & $c=14,15$, $d\ge3$ & $114$\\
+$13$ & $S^{22}$ in $SO(41)$ & $c=17$, $d\ge3$ & $132$\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+These lifts use only $Q_1$, applied many times. Multiplying by gravitons brings in the direct operators. Let $V$ be one of the sources above, carried to a larger group, and $D=\operatorname{tr}(\gamma^1b+\beta_2\beta_3)$. Then~\cite{HigherDirect20261224}
+\begin{equation}\label{eq-ch10-higher-direct-forced}
+d_r[D^rV]_{\hbar^{r-1}}\ne0,\qquad Q_0Q_r(D^rV)\ne0
+\end{equation}
+for $r=3,\ldots,11$ and $13$, and for arbitrarily large $r$. On these representatives closure fails if $Q_r$ is omitted, whatever the lower corrections (\repo{algorithms/higher_direct_20261224/README.md}{calculation}).
+
+Lifts also occur in the BMN sector. In $SO(13)$ at level $34$ a class in $(7,5,5;0,0)_{16}$ survives two loops and lifts at three~\cite{Repo}. Finally, expanding around a commuting scalar vacuum gives a local version of the same statement. Let $s$ be the number of opposite eigenvalue pairs that vanish. The first vanishing power of $S$ in $SO(2n+1)$ is $n+1+\max(0,s-2)$ over $\mathbb Q[[\hbar]]$, and $n+1$ after inverting $\hbar$. In $Sp(n)$ it is $n+1$ in both cases~\cite{ScalarRestriction}.
+
+\subsection{Exceptional groups}\label{sec-exceptional-details}
+
+\paragraph{$G_2$.}\phantomsection\label{sec-results-G2}
+Two simple classes show that a graviton can vanish on the Cartan subalgebra and still survive to all orders. These are $[S^3]$ at level $18$~\cite{EtingofKac,CederwallFerretti} and the determinant of the scalar bilinears,
+\begin{equation}\label{eq-ch10-g2-gram-class}
+\Bigl[\det_{1\le I,J\le3}\operatorname{tr}_7(\gamma^I\gamma^J)\Bigr]\ne0\qquad\text{in }(2,2,2;0,0)_6 .
+\end{equation}
+The first fortuitous classes appear at level $24$, in $(5,2,2;1,1)_9^{\mathrm a}$ and $(4,3,2;1,1)_9^{\mathrm a}$, and survive. Through level $31$ there are five nonzero blocks of $d_1$, starting at level $28$~\cite{G2OneLoop20261221,G2Level31}:
+\begin{equation}\label{eq-ch10-g2-d1-lift}
+\begin{gathered}
+ECCAA_{10}\to DBBBAA_{10},\qquad FCCAA_{10}\to EBBBAA_{10},\qquad EDCAA_{10}\to DCBBAA_{10},\\
+ECCBA_{10}\to DBBBBA_{10},\qquad ECCAAA_{10}\to DBBBAAA_{10}.
+\end{gathered}
+\end{equation}
+They lift $1{,}170$ pairs in total. The two-loop lift at level $36$ is the example of Section~\ref{sec-alg-higher},
+\begin{equation}\label{eq-ch10-g2-d2-lift}
+d_2:\ (6,6,6;0,0)_{13}\longrightarrow(4,4,4;2,2)_{12},\qquad
+Q_0(Q_2\mathcal O_0)=-Q_0(Q_1\mathcal O_1)\ne0 .
+\end{equation}
+It is injective on all $64$ components of the source representation, at levels $36$--$42$. This lift can be compared with the physical theory at weak coupling. There the anomalous dimension $\Delta=2\{Q,Q^\dagger\}$ of the lifted state first appears at order $g_{\mathrm{YM}}^6$~\cite{G2PhysicalCurrent},
+\begin{equation}\label{eq-ch10-g2-physical-current}
+[g_{\mathrm{YM}}^2]\Delta=[g_{\mathrm{YM}}^4]\Delta=0,\qquad[g_{\mathrm{YM}}^6]\Delta>0 .
+\end{equation}
+
+\paragraph{$F_4$.}
+Through level $27$ there is one new lift, at level $26$, together with its translates~\cite{SO8F4SU5Windows}:
+\begin{equation}\label{eq-ch10-f4-d1-lift}
+d_1:\ GCC_{12}\longrightarrow FBBB_{12} .
+\end{equation}
+It removes $105$ pairs. The power $[S^5]$ is the first that vanishes on the Cartan subalgebra, and it survives to all orders~\cite{Repo}. For $G_2$ through level $31$ and for $F_4$ through level $27$, the vanishing of $d_{r\ge2}$ uses that the generators in this range have closed completions.
+
+\subsection{Deformations and theories with less supersymmetry}\label{sec-results-deformations}
+
+These theories have fewer symmetries, and we work in individual charge sectors. The potentials below enter the action~\eqref{eq-B-8}. The complete tables are in~\cite{Repo}.
+
+\paragraph{Leigh--Strassler deformation.}\phantomsection\label{sec-results-LS}
+The $\mathcal N=1$ superconformal deformation of $SU(3)$~\cite{LeighStrassler,BundzikMansson} has
+\begin{equation}\label{local-ch9-ls-action}
+\bar W(\gamma)=\operatorname{tr}(\gamma^1\gamma^2\gamma^3)-q\operatorname{tr}(\gamma^1\gamma^3\gamma^2)
++\frac h3\sum_{I=1}^{3}\operatorname{tr}\bigl((\gamma^I)^3\bigr) .
+\end{equation}
+At generic couplings through level $22$, $d_1$ is nonzero in $53$ sectors, $d_2$ in twelve, and there is no candidate for $d_3$. The lowest example is at level $14$, where the $\theta$-weights add to seven and $Y=5$. All five classes there are fortuitous:
+\begin{equation}\label{local-ch9-ls-first-pages}
+\dim\mathrm{BPS}_{\hbar^0}=5\ \xrightarrow{\operatorname{rank}d_1=3}\ \dim\mathrm{BPS}_{\hbar}=2\ \xrightarrow{\operatorname{rank}d_2=1}\ \dim\mathrm{BPS}_{\hbar^2}=1 .
+\end{equation}
+Three lift at one loop, one at two loops, and one survives to all orders. Here $Q_2\mathcal O_0=0$, and the two-loop obstruction is $[Q_1\mathcal O_1]_{\hbar}$.
+
+\paragraph{$\beta$-deformation.}\phantomsection\label{sec-results-beta}
+For $h=0$ the three weights are conserved separately. The first two-loop lift moves up to level $21$~\cite{Repo},
+\begin{equation}\label{local-ch9-beta-first-lift}
+d_2:\ (5,2,2;1,0)_8\longrightarrow(3,0,0;3,2)_7,\qquad\operatorname{rank}d_2=1,\qquad Q_2\mathcal O_0=0 .
+\end{equation}
+
+\paragraph{$\mathcal N=2$ quivers and SQCD.}\phantomsection\label{sec-results-quiver}
+The $SU(N)\times SU(N)$ quiver is the $\mathbb Z_2$ projection of the $SU(2N)$ theory. Its cohomology does not depend on the ratio of the couplings as long as this is nonzero. For $N=2$ through level $21$ and $N=3$ through level $18$ we find $d_1\ne0$ in $61$ and $43$ blocks. Setting one coupling to zero gives\phantomsection\label{sec-results-SQCD} superconformal SQCD with $2N$ flavours. In its flavour-singlet sector, $d_1=0$ for $SU(2)$ through level $24$, and $d_1\ne0$ in eight sectors for $SU(3)$ through level $18$. No $d_2$ is nonzero in these ranges~\cite{Repo}.
+
+\paragraph{Mass deformations.}\phantomsection\label{sec-results-masses}
+A mass $M$ for $\gamma^3$ gives, after integrating it out, a quartic potential, so that spiders contribute to $Q_n$ (Section~\ref{sec-forests}):
+\begin{equation}\label{local-ch9-mass-ir-potential}
+\bar W_{\mathrm{IR}}(\gamma)=\frac1{2M}
+C_{ABC}C_{DEF}\delta^{CF}\delta^{AG}\delta^{BH}\delta^{DI}\delta^{EJ}
+(\gamma^1)_G(\gamma^2)_H(\gamma^1)_I(\gamma^2)_J.
+\end{equation}
+For $SU(2)$ the fortuitous classes $\mathcal O_7$ and $\mathcal O_{16}$ of~\cite{CK} survive to all orders. We find one nonzero $d_1$ for $SU(2)$ in our range, none for $SU(3)$, and no $d_2$~\cite{Repo}.
+
+\paragraph{Massive SQED.}\phantomsection\label{sec-results-SQED}
+The simplest two-loop lift we know, and the first that we found, occurs for $U(1)$ with chiral multiplets of charges $+1,-1,0$ and $\bar W=\frac m2\gamma_0^2+y\gamma_0\gamma_+\gamma_-$. The class
+\begin{equation}\label{local-ch9-sqed-source}
+\mathcal O_0=-i\Big[\beta^+\beta^-b^2
++\frac ym(\gamma_-\beta^--\gamma_+\beta^+)\beta^0b^2
++\frac{iy^2}{3m}\gamma_+\gamma_-b^3\Big]\partial_{+\dot a}c
+\end{equation}
+has $d_1=0$ and
+\begin{equation}\label{local-ch9-sqed-lift}
+d_2[\mathcal O_0]_{\hbar}
+=\frac{2y^4}{m^2(64\pi^2)^2}\Big[
+\partial_{+\dot a}(\gamma_+\gamma_-)
+\,\partial_{+\dot b}\partial_{+\dot c}(\gamma_+\gamma_-)
+\,\partial_+{}^{\dot b}\partial_+{}^{\dot c}(\gamma_+\gamma_-)
+\Big]_{\hbar}\ne0 .
+\end{equation}
+The matrices are small, so the example is a convenient first test of an implementation of $Q_1$ and $Q_2$.
+
+\paragraph{Three and four loops.}\phantomsection\label{sec-results-higher}
+Abelian theories also provide small examples at higher order. $\mathcal N=2$ SQED with one flavour, the infrared theory at the monopole point of pure $SU(2)$, has $d_2=0$ wherever we tested it and first lifts at three loops. Adding $\frac h3\gamma_0^3$ to its potential gives an example at four loops. Pure $\mathcal N=2$ $SU(2)$ and $SU(3)$ Yang--Mills theories have two-loop lifts, and $SU(2)$ coupled to a singlet by $\frac12\gamma_S\operatorname{tr}\gamma_\Phi^2$ has lifts at two and three loops~\cite{Repo}.

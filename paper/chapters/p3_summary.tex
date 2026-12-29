@@ -1,0 +1,117 @@
+\section{Summary of Part III}\label{sec-summary-three}
+
+Part~II supplies explicit operators $Q_1,Q_2,\ldots$ and an explicit product $\star$. Part~III uses them to answer two questions about a gauge theory. Which classical BPS operators remain BPS once loop corrections are included? And how do the surviving operators multiply? This section gives the definitions, the general consequences and the main findings. Section~\ref{sec-lifting} contains the obstruction theory, Section~\ref{sec-algorithm} the algorithm, Section~\ref{sec-quantum-fortuity-ring} the quantum ring and quantum fortuity, and Section~\ref{sec-glueball-exceptional} the results group by group. Matrices, bases and scripts are in the repository~\cite{Repo}, and each entry of our tables links to the calculation it quotes.
+
+\subsection{Quantum BPS cohomology from \texorpdfstring{$Q_n$}{Q\_n}}\label{the-quantum-product-and-the-quantum-bps-ring}
+
+A series $\mathcal O=\sum_{s\ge0}\hbar^s\mathcal O_s$ is a perturbative quantum cocycle, $\mathbf Q\mathcal O=0$, when
+\begin{equation}\label{eq-sum3-closure}
+\sum_{j=0}^{s}Q_j\mathcal O_{s-j}=0\qquad(s\ge0).
+\end{equation}
+We solve these equations order by order. Classical cohomology $\mathrm{BPS}_{\hbar^0}=H(Q_0)$ is the space of candidates. Suppose that $\mathcal O_1,\ldots,\mathcal O_{r-1}$ solve the equations below order $r$. The next one asks that the residual $R_r=\sum_{j=1}^{r}Q_j\mathcal O_{r-j}$ be $Q_0$-exact, and its failure defines a differential
+\begin{equation}\label{eq-sum3-dr}
+\begin{gathered}
+d_r[\mathcal O_0]_{\hbar^{r-1}}=[R_r]_{\hbar^{r-1}},\qquad
+\mathrm{BPS}_{\hbar^r}=H(\mathrm{BPS}_{\hbar^{r-1}},d_r)\qquad(r\ge1),\\
+d_1[\mathcal O_0]_{\hbar^0}=[Q_1\mathcal O_0]_{\hbar^0},\qquad
+d_2[\mathcal O_0]_{\hbar}=[Q_2\mathcal O_0+Q_1\mathcal O_1]_{\hbar},\qquad
+Q_0\mathcal O_1=-Q_1\mathcal O_0.
+\end{gathered}
+\end{equation}
+Cochains are graded by the twisted ghost number $\mathrm{gh}'=\mathrm{gh}-2J_L$, which every $Q_n$ raises by one. The ranks of the $d_r$ do not depend on the choices made (Proposition~\ref{prop-ch9-subspace-certificate}). A class is \emph{lifted at $r$ loops} when $d_r$ is nonzero on it or when it lies in the image of $d_r$. The source and target of a nonzero $d_r$ leave the BPS spectrum together. Whenever $\mathcal O_0$ is a polynomial local operator and all obstructions vanish, the completion can be chosen finite in $\hbar$ (Proposition~\ref{ch9-finiteness}).
+
+\rthm{Lemma}{b-00094}{Derivative grading and $d_r$-exactness bound} \emph{For an interaction without holomorphic derivatives, $Q_n$ raises both holomorphic derivative totals---the numbers $n_+$ and $n_-$ of $\partial_{+\dot+}$ and $\partial_{+\dot-}$ derivatives---by $n$ \cite[Theorem 6]{Wang}, \cite[Section 2.8]{operatope}.} \emph{Choosing the transfer homotopies homogeneous in $(n_+,n_-)$, the obstruction differential $d_r$ raises both totals by $r$ (Proposition~\ref{appE2-0024}); consequently, a nonzero class in $\mathrm{BPS}_{\hbar^{r-1}}$ can be $d_r$-exact only if $\min(n_+,n_-)\ge r$ on its leading representative.} \emph{In particular, a class whose leading representative has $\min(n_+,n_-)=0$ is $d_r$-exact for no $r\ge1$.}
+
+The same shift holds after eliminating a massive neutral multiplet, as in the SQED lift of Section~\ref{sec-results-SQED}.
+
+\paragraph{Monotone and fortuitous classes.}\label{uses-of-the-quantum-product}
+For a family $SU(N)$, $SO(N)$ or $Sp(N)$, a classical class is \emph{monotone} if it comes from the large-rank cohomology, where no trace identity holds, and \emph{fortuitous} otherwise~\cite[Section 2.3]{ChangLinCover} (see also~\cite{microstates,ChangChevalley}). A fortuitous class is closed only by virtue of finite-rank trace relations. In $\mathcal N=4$ Yang--Mills theory the multi-gravitons are monotone.
+
+\paragraph{Consequences of the product.}
+Theorem~\ref{b-00106} makes every $d_r$ a derivation and gives the following tools.
+
+(a) \emph{Multi-gravitons stay closed at all loop orders (Theorem~\ref{b-00630}).} The single gravitons $G$ of $\mathcal N=4$ Yang--Mills theory are the components of $\operatorname{Tr}(dC)^p$ ($p\ge2$)~\cite[Section 4]{ChangYin}. Counting odd coordinates gives $Q_nG=0$ for every $n\ge0$. Hence
+\begin{equation}\label{eq-sum-multigraviton}
+\mathcal O=G_1\star\cdots\star G_m,\qquad
+\mathbf Q\mathcal O=0,\qquad
+\left.\mathcal O\right|_{\hbar=0}=G_1\cdots G_m .
+\end{equation}
+The series stops at loop order $2m-3$, for any trace lengths and derivatives~\cite{GravitonLoopBound}.
+
+(b) \emph{Lifts are bounded by the fortuitous dimension.} Every $d_r$ vanishes on multi-gravitons, so in each finite-dimensional charge sector (Corollary~\ref{cor-ch9-fortuitous-bound})
+\begin{equation}\label{eq-sum-rank}
+\sum_{r=1}^{R}\operatorname{rank}d_r^{\mathrm{gh}'}
+\le\dim\mathrm{BPS}_{\hbar^0}^{\mathrm{gh}'}
+-\dim\operatorname{span}\{\text{multi-gravitons in }\mathrm{BPS}_{\hbar^0}^{\mathrm{gh}'}\}.
+\end{equation}
+A multi-graviton can still be the \emph{target} of a lift.\footnote{If $\mathbf QX=\hbar^r\mathcal O$, then $[\mathcal O]_{\mathbf Q}$ is annihilated by $\hbar^r$ and vanishes once $\hbar$ is inverted.}
+
+(c) \emph{Generators suffice.} Since $d_r$ is a derivation, its value on ring generators determines it on all products. If $\mathcal O_0$ has a closed completion $\mathcal O[\mathcal O_0]$, then $G\star\mathcal O[\mathcal O_0]$ completes $G\mathcal O_0$.
+
+(d) \emph{Images are invisible on the Cartan subalgebra (Proposition~\ref{prop-cartan-image-vanishing}).} For the classical groups every class in $\operatorname{im}d_r$ within the multi-trace ring restricts to zero on the Cartan subalgebra. A target sector on which Cartan restriction is injective therefore receives no $d_r$ at any order.
+
+\subsection{Quantum fortuity}\label{sec-sum-quantum-fortuity}
+
+The survivor spaces carry only the associated graded ring. The full product on $H(\mathbf Q)$ remembers more. If a protected product $P(\hbar)=P_0+\hbar P_1+\cdots$ has a classically exact leading term $P_0=Q_0K$, then
+\begin{equation}\label{eq-sum3-division}
+\mathcal O=\frac{P(\hbar)-\mathbf QK}{\hbar},\qquad \mathbf Q\mathcal O=0,\qquad [P(\hbar)]_{\mathbf Q}=\hbar[\mathcal O]_{\mathbf Q},
+\end{equation}
+and $\mathcal O$ can be a nonzero class that no classical product reaches. This happens at level $24$ in $Sp(3)$, where
+\begin{equation}\label{sum-filtered-product-remainder}
+[P_1-Q_1K]_{\hbar^0}=-112[\omega_{\mathrm{low}}]_{\hbar^0}\ne0
+\end{equation}
+for a classically fortuitous class $\omega_{\mathrm{low}}$ (equation~\eqref{eq-v3-omega-lower}). In the S-dual $SO(7)$ theory the corresponding state is an ordinary multi-graviton. Classical fortuity is therefore not S-duality invariant, whereas the notion of Proposal~\ref{prop-intro-quantum-fortuity} is: a class is \emph{quantum fortuitous} if it lies outside the ring generated by the protected gravitons after inverting $\hbar$. Section~\ref{sec-quantum-fortuity-ring} develops this definition, proves that at most $\min(n_+,n_-)$ powers of $\hbar$ can be divided out, and tests S-duality with it.
+
+\subsection{Charges, levels and main findings}\label{sec-applications}
+
+\paragraph{Sectors.}
+In $\mathcal N=4$ Yang--Mills theory a sector is written $(\theta_1,\theta_2,\theta_3;n_+,n_-)_Y$ (Appendix~\ref{sec-E-sectors}). Here $Y$ is the number of letters, $n_\pm$ count the derivatives $\partial_{+\dot\pm}$, and $\theta_I$ adds the $\theta_I$-weights of the letters, with $\theta(\gamma^I)=e_I$, $\theta(\beta_I)=(1,1,1)-e_I$, $\theta(b)=(1,1,1)$ and $\theta(c)=0$. With $\Theta=\theta_1+\theta_2+\theta_3$,
+\begin{equation}\label{eq-sum3-charges}
+\begin{gathered}
+E=\tfrac12(\Theta+Y)+n_++n_-,\qquad R_I=\theta_I-\tfrac12(\Theta-Y),\\
+J_L=\tfrac12(\Theta-Y+n_++n_-),\qquad J_R=\tfrac12(n_+-n_-),\qquad
+j:=2(E+J_L)=2\Theta+3(n_++n_-).
+\end{gathered}
+\end{equation}
+We call $j$ the \emph{level}. The operator $Q_n$ preserves it and maps $(\theta;n_+,n_-)_Y$ to $(\theta-n(1,1,1);n_++n,n_-+n)_{Y+1-n}$. A calculation is \emph{complete through} level $j$ when it covers every charge, derivative order and length up to $j$. The BMN sector~\cite{ChangYin,microstates} is the subsector $n_+=n_-=0$ without gauginos. We write $\HQ$ for the dimension of a sector of $H(Q_0)$ and $\HQC$ for the rank of its restriction to the Cartan subalgebra.
+
+\paragraph{Findings.}
+\begin{enumerate}[leftmargin=1.6em]
+\item \emph{Lifting occurs beyond one loop in undeformed $\mathcal N=4$ Yang--Mills theory.} Two-loop lifts exist for every compact simple gauge group. In $G_2$ the first example we know is a singlet at level $36$, where the direct term $Q_2\mathcal O_0$ is indispensable~\cite{N4TwoLoopG2}. In $SU(2)$ an infinite tower starts at level $52$~\cite{SU2Tower}, and in $SU(3)$ we find lifts from level $72$~\cite{AllRankTwoLoop20261224}. In $SO(N)$ we find first lifts at every loop order from three to eleven and at thirteen, and at arbitrarily high orders as $N$ grows~\cite{OrthogonalAllPowers,HigherDirect20261224}.
+\item \emph{Lifting restores S-duality.} The classical spectra of $SO(2n+1)$ and $Sp(n)$ disagree for $n\ge3$. After $d_1$ they agree at every charge through level $30$ for $n=3$ and level $33$ for $n=4$. For every $n\ge3$ all $n-2$ excess glueball powers of $SO(2n+1)$ are lifted, at loop orders bounded by~\eqref{eq-ch10-all-power-bound}.
+\item \emph{Quantum fortuity restores the S-duality of the ring.} With the quantum product, the truncated rings of $SO(7)$ and $Sp(3)$ agree through level $30$ and those of $SO(9)$ and $Sp(4)$ through level $33$, with $870$ and $986$ quantum fortuitous components on each side.
+\item \emph{Fortuity starts earlier than the BMN sector shows.} The fortuitous threshold is level $24$ in $SU(3)$ and level $28$ in $SU(4)$, both with $n_+=n_-=2$, compared with levels $30$ and $36$ in the BMN sector~\cite{CCKLL,KLLS,BraneFused}. Both classes survive to all orders. For $5\le N\le15$ there is no fortuitous class within the ranges of Table~\ref{tab-census-overview}.
+\item \emph{Cartan restriction does not separate the two kinds.} Some fortuitous classes are visible on the Cartan subalgebra, for example the $SU(3)$ threshold class. Some monotone classes vanish there, for example $[S^3]$ in $G_2$ and $[S^5]$ in $F_4$, with $S$ the gaugino bilinear, and these survive to all orders.
+\item \emph{Less supersymmetry lifts more.} The Leigh--Strassler deformation of the $SU(3)$ theory has two-loop lifts from level $14$. Abelian and nonconformal $\mathcal N=2$ theories have lifts at two, three and four loops.
+\end{enumerate}
+
+\needspace{8\baselineskip}
+{\footnotesize\renewcommand{\arraystretch}{1.24}\setlength{\tabcolsep}{3.5pt}
+\begin{xltabular}{\linewidth}{@{}l>{\centering\arraybackslash}p{1.25cm}rr>{\raggedright\arraybackslash}Xl@{}}
+\caption{Complete calculations in $\mathcal N=4$ Yang--Mills theory. The second column is the level through which every charge is covered. The third and fourth count weight components of $H(Q_0)$ and of the survivors of all $d_r$. The fifth gives the number $f_{\hbar}$ of components outside all protected products after inverting $\hbar$, where it has been determined, and the first lifts. The last column links to the calculation.}\label{tab-census-overview}\\
+\toprule
+Group & Level & Classical & Surviving & Quantum fortuitous part and first lifts & Details\\
+\midrule\endfirsthead
+\toprule
+Group & Level & Classical & Surviving & Quantum fortuitous part and first lifts & Details\\
+\midrule\endhead
+\bottomrule\endfoot
+$SU(2)$ & $33$ & --- & --- & Threshold class at $24$ survives. $d_1\ne0$ on excited cores, $d_2\ne0$ from $52$ & \repo{algorithms/collision_multiplets_20261224/README.md}{tower}\\
+$SU(3)$ & $36$ & $248{,}278{,}033$ & $248{,}278{,}031$ & $f_\hbar=13{,}739$. $d_1\ne0$ from $36$, $d_2\ne0$ from $72$ & \repo{algorithms/su3_window_20261221/level36/README.md}{window}, \repo{algorithms/su3_residue_20261224/README.md}{$d_2$}\\
+$SU(4)$ & $31$ & $87{,}038{,}125$ & $87{,}038{,}125$ & $f_\hbar=479$ from four generators & \repo{algorithms/su4_window_20261221/level31/README.md}{window}\\
+$SU(5)$ & $27$ & $16{,}613{,}879$ & $16{,}613{,}879$ & $f_\hbar=0$ & \repo{algorithms/su5_window_20261222/README.md}{window}\\
+$SU(6)$--$SU(15)$ & $30$--$36$ & --- & --- & No fortuitous class & \repo{guide/reference.md}{tables}\\
+$SO(5)=Sp(2)$ & $32$ & $25{,}476{,}393$ & $25{,}476{,}343$ & $f_\hbar=4{,}260$. $d_1\ne0$ from $30$, $d_2\ne0$ from $92$ & \repo{algorithms/sp2_window_20261221/level32/README.md}{window}\\
+$SO(7)$ & $30$ & $20{,}642{,}218$ & $20{,}623{,}082$ & $f_\hbar=870$. $d_1\ne0$ from $18$ & \repo{algorithms/so7_window_20261221/level30/README.md}{window}\\
+$Sp(3)$ & $30$ & $20{,}623{,}082$ & $20{,}623{,}082$ & $f_\hbar=870$ & \repo{algorithms/sp3_window_20261221/level30/README.md}{window}\\
+$SO(8)$ & $24$ & $1{,}753{,}749$ & $1{,}753{,}747$ & $d_1\ne0$ at $24$ & \repo{algorithms/so8_window_20261222/README.md}{window}\\
+$SO(9)$ & $33$ & $119{,}001{,}336$ & $118{,}848{,}816$ & $f_\hbar=986$. $d_1\ne0$ from $22$ & \repo{algorithms/so9_sp4_33_20261221/README.md}{window}\\
+$Sp(4)$ & $33$ & $118{,}848{,}816$ & $118{,}848{,}816$ & $f_\hbar=986$ & \repo{algorithms/so9_sp4_marked_20261221/README.md}{products}\\
+$SO(11)$ & $36$ & $593{,}499{,}017$ & --- & $d_1\ne0$ at $26$, $d_3\ne0$ at $35$ and $36$ & \repo{algorithms/so11_window_20261220/README.md}{window}\\
+$SO(N)$ & all $[S^p]$ & --- & --- & First lifts at $R=3,\ldots,11,13$ and beyond & \repo{algorithms/power_rule_20261220/README.md}{powers}, \repo{algorithms/higher_direct_20261224/README.md}{direct $Q_r$}\\
+$G_2$ & $31$ & $10{,}230{,}364$ & $10{,}228{,}024$ & $d_1\ne0$ from $28$, $d_2\ne0$ at $36$ & \repo{algorithms/g2_window_20261221/level31/README.md}{window}, \repo{algorithms/g2_d2_20261219/README.md}{$d_2$}\\
+$F_4$ & $27$ & $2{,}140{,}953$ & $2{,}140{,}743$ & $d_1\ne0$ from $26$ & \repo{algorithms/f4_window_20261222/README.md}{window}\\
+\end{xltabular}}
+
+\paragraph{Relation to earlier work.}
+We organize classical cohomology and its fortuitous classes as in~\cite{ChangYin,microstates,ChangLinWords,ChangChevalley}, and extend the enumerations of~\cite{ChangLin,GLRT,KLLS,BraneFused}. Our results reproduce the $SU(2)$ data of~\cite{BPSCounting}, the one-loop lifts of~\cite{KonishiBH,KKLP} and the mass-deformed classes of~\cite{CK}, and our one- and two-loop operators agree with~\cite{BK,KKLP,GWW,FortuityAI} where they overlap. The analysis of classes that vanish on the Cartan subalgebra uses Chevalley restriction and commuting schemes~\cite{ChenNgo,ChenNgoSp,SXX,Vaccarino,Domokos,Hunziker,Richardson,LNY,SemplinerYang,Goyal}, the chiral-ring theorems~\cite{CDSW,EtingofKac,CederwallFerretti,Kumar,WittenSpSO,EtingofII} and the super-commuting schemes of~\cite{KvLM}. From invariant theory we use~\cite{Sergeev,BereleRegev,GoodmanWallach,LehrerZhang,Bourbaki}. Exact linear algebra over $\mathbb Q$ is done with FLINT~\cite{FLINT}.
