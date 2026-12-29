@@ -192,6 +192,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [States which vanish on the Coulomb branch, from the exact index](black_hole_window_20261229/README.md) · [Confinement](black_hole_window_20261229/CONFINEMENT.md) · [Exact units](black_hole_window_20261229/UNIT.md) · [Checks](black_hole_window_20261229/receipt.txt) | 2026-12-29 |
 | [Physical probes](physical_probes_20261220/README.md) | 2026-12-20 |
 | [Chaos calibration](chaos_calibration_20261211/README.md) | 2026-12-11 |
 | [Chaos observable](chaos_observable_20261208/README.md) | 2026-12-08 |

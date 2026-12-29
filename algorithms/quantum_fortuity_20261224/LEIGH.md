@@ -1,6 +1,6 @@
 # A class which becomes a flavour-current product
 
-[Rank dependence](TRACE.md) · [Level 18](BIRTH.md) · [Sum of cubes](FERMAT.md) · [Product relations at every rank](COLOURS.md) · [Polynomial identities](CUBIC.md) · [Initial states](DIRECTIONS.md) · [Two-loop product relation](RELATION.md) · [Deformation orders](ARCS.md) · [Exact counts](leigh.py) · [Operator](cayley.py) · [Checks](receipt.txt)
+[Rank dependence](TRACE.md) · [Level 18](BIRTH.md) · [Sum of cubes](FERMAT.md) · [Product relations at every rank](COLOURS.md) · [Polynomial identities](CUBIC.md) · [Initial states](DIRECTIONS.md) · [Two-loop product relation](RELATION.md) · [Deformation orders](ARCS.md) · [Exact counts](leigh.py) · [Operator](cayley.py) · [Checks](receipt.txt) · [Counts at larger charge](../black_hole_window_20261229/README.md)
 
 In four-dimensional $\mathcal N=1$ Leigh–Strassler theory take $X,Y,Z$ to be the adjoint scalars $\gamma^1,\gamma^2,\gamma^3$, with the defining trace. Use the superpotential of [Li, Liu and Chang, (2.27)](https://arxiv.org/abs/2611.24160)
 $$

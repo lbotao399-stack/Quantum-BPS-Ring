@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-29 — Charges where fortuitous states dominate
+
+The [index at a generic Leigh–Strassler point](../algorithms/black_hole_window_20261229/README.md) bounds from below the classes which vanish on diagonal fields. The upper bound for the others uses one scalar and one fermion. It is positive in 338 charge sectors through level 72. The computed classical cohomology is dominated by fortuitous classes from level 24 at few derivatives and has nearly one left spin per charge. [Checks](../algorithms/black_hole_window_20261229/receipt.txt). Score unchanged.
+
 ## 2026-12-25 — The relations between extending operators
 
 At four colours in the sum-of-cubes theory the [generalized Konishi calculation](../algorithms/quantum_fortuity_20261224/massey/ANOMALY.md) gives two independent relations lost at every higher colour dimension. [Secondary products](../algorithms/quantum_fortuity_20261224/massey/README.md) give 15 primitive singlets at level 14 and 11 doublets at level 15. The full counts in these charge sectors are 36 and 20 primitive fortuitous multiplets. At level 18 the [mixed first and second orders](../algorithms/quantum_fortuity_20261224/massey/SECOND.md) account for 16 of the known 105. Nine are detected on the leading row. Seven more appear after subtracting a product completion. [Input, output and colour checks](../algorithms/quantum_fortuity_20261224/massey/receipt.txt). Score unchanged.

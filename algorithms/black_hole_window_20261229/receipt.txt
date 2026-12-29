@@ -1,0 +1,14 @@
+2026-12-29
+python3 -I verify.py --rebuild
+sector.cpp and universal.cpp agree in 106 sectors
+direct 3x3 matrix ranks agree in 9 sectors
+exact index agrees in 114 SU(3) sectors
+Euler number of the undeformed table agrees in 66 SU(4) sectors
+translations act freely in the numerical counts of 164 sectors
+rebuilt N=3 and N=4 at n=(0,0) through Theta=10, (1,0) through 8, (1,1) through 6
+python3 -I coulomb.py
+1225 sectors with j<=72; 338 with a positive bound
+restriction.cpp at h_123=0: even and odd diagonal cohomology equal coulomb.py in 25 sectors
+python3 -I large_level.py: |a_j| exceeds the diagonal count from level 4700; same logarithms to 1e-3 for contour radii 1.6-1.8 and grids 512, 1024
+python3 -I phase_fit.py: |Y*-<Y>| <= 0.25 in 14 sectors
+python3 -I theta.py; python3 -I unit.py: all identities hold
