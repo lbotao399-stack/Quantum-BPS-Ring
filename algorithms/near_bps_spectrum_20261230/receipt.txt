@@ -1,0 +1,7 @@
+2026-12-30
+python3 -I verify.py: dimensions agree with the Weyl integral; zero modes agree with the classical cohomology; six blocks rebuilt from the letters, levels reproduced to 5e-7 (stored precision) at couplings 0, 1, 2, 1001
+Q^2 = 0 to 2e-9 on random vectors at every coupling
+Konishi multiplet at energy 1 at the N=4 point and at every generic coupling (Theta=6, Y=2, even block)
+largest numerical zero 1e-20, smallest nonzero level 7e-11 (coupling 1017, |kappa| about 1e-4)
+levels without derivative found again with one derivative to 1e-12
+hardedge.py, onset.py, schwarzian.py, projected_stats.py: numbers as in README.md

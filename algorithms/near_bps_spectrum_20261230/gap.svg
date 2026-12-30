@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" font-family="system-ui,Helvetica,Arial,sans-serif"><rect width="1000" height="360" fill="#ffffff"/>
+<text x="58" y="24" font-size="16" font-weight="600" fill="#191919">The lowest nonzero level comes down at the charges where BPS states sit</text>
+<text x="58" y="44" font-size="12" fill="#666666">Mean square root of the lowest one-loop energy of pairs (Y, Y+1), Konishi = 1. Grey: Y with BPS states at generic coupling, and their number.</text>
+<circle cx="64" cy="62" r="4.5" fill="#257de0"/><text x="74" y="66" font-size="12" fill="#191919">generic Leigh–Strassler coupling</text><rect x="276" y="57.5" width="9" height="9" fill="#f47230"/><text x="291" y="66" font-size="12" fill="#191919">N = 4 point</text>
+<text x="58" y="82" font-size="12.5" font-weight="600" fill="#191919">No derivative, Θ = 9</text>
+<rect x="170.6" y="92" width="15.8" height="200" fill="#ececec"/><text x="178.5" y="105" font-size="11.5" text-anchor="middle" fill="#191919">2</text>
+<line x1="58" x2="263" y1="292.0" y2="292.0" stroke="#666666" stroke-width="1"/><text x="51" y="296.0" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="58" x2="263" y1="225.3" y2="225.3" stroke="#e4e4e4" stroke-width="1"/><text x="51" y="229.3" font-size="11" text-anchor="end" fill="#666666">0.4</text>
+<line x1="58" x2="263" y1="158.7" y2="158.7" stroke="#e4e4e4" stroke-width="1"/><text x="51" y="162.7" font-size="11" text-anchor="end" fill="#666666">0.8</text>
+<line x1="58" x2="263" y1="92.0" y2="92.0" stroke="#e4e4e4" stroke-width="1"/><text x="51" y="96.0" font-size="11" text-anchor="end" fill="#666666">1.2</text>
+<text x="70.6" y="308" font-size="11" text-anchor="middle" fill="#666666">4</text>
+<text x="106.6" y="308" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<text x="142.5" y="308" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<text x="178.5" y="308" font-size="11" text-anchor="middle" fill="#666666">7</text>
+<text x="214.4" y="308" font-size="11" text-anchor="middle" fill="#666666">8</text>
+<text x="250.4" y="308" font-size="11" text-anchor="middle" fill="#666666">9</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="88.6,143.0 124.5,173.2 160.5,188.3 196.5,191.4 232.4,160.3"/>
+<rect x="84.1" y="138.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="120.0" y="168.7" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="156.0" y="183.8" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="192.0" y="186.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="227.9" y="155.8" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="88.6,127.6 124.5,220.4 160.5,269.0 196.5,255.1 232.4,245.9"/>
+<circle cx="88.6" cy="127.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="124.5" cy="220.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="160.5" cy="269.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="196.5" cy="255.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="232.4" cy="245.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="293" y="82" font-size="12.5" font-weight="600" fill="#191919">No derivative, Θ = 10</text>
+<rect x="385.9" y="92" width="19.2" height="200" fill="#ececec"/><text x="395.5" y="105" font-size="11.5" text-anchor="middle" fill="#191919">3</text>
+<line x1="293" x2="498" y1="292.0" y2="292.0" stroke="#666666" stroke-width="1"/>
+<line x1="293" x2="498" y1="225.3" y2="225.3" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="293" x2="498" y1="158.7" y2="158.7" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="293" x2="498" y1="92.0" y2="92.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="308.3" y="308" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<text x="351.9" y="308" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<text x="395.5" y="308" font-size="11" text-anchor="middle" fill="#666666">7</text>
+<text x="439.1" y="308" font-size="11" text-anchor="middle" fill="#666666">8</text>
+<text x="482.7" y="308" font-size="11" text-anchor="middle" fill="#666666">9</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="330.1,173.2 373.7,188.6 417.3,204.5 460.9,174.0"/>
+<rect x="325.6" y="168.7" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="369.2" y="184.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="412.8" y="200.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="456.4" y="169.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="330.1,176.5 373.7,270.0 417.3,284.5 460.9,252.1"/>
+<circle cx="330.1" cy="176.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="373.7" cy="270.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="417.3" cy="284.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="460.9" cy="252.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="528" y="82" font-size="12.5" font-weight="600" fill="#191919">One derivative, Θ = 7</text>
+<rect x="640.6" y="92" width="15.8" height="200" fill="#ececec"/><text x="648.5" y="105" font-size="11.5" text-anchor="middle" fill="#191919">10</text>
+<line x1="528" x2="733" y1="292.0" y2="292.0" stroke="#666666" stroke-width="1"/>
+<line x1="528" x2="733" y1="225.3" y2="225.3" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="528" x2="733" y1="158.7" y2="158.7" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="528" x2="733" y1="92.0" y2="92.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="540.6" y="308" font-size="11" text-anchor="middle" fill="#666666">3</text>
+<text x="576.6" y="308" font-size="11" text-anchor="middle" fill="#666666">4</text>
+<text x="612.5" y="308" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<text x="648.5" y="308" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<text x="684.4" y="308" font-size="11" text-anchor="middle" fill="#666666">7</text>
+<text x="720.4" y="308" font-size="11" text-anchor="middle" fill="#666666">8</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="558.6,105.7 594.5,164.4 630.5,190.6 666.5,178.8 702.4,171.7"/>
+<rect x="554.1" y="101.2" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="590.0" y="159.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="626.0" y="186.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="662.0" y="174.3" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="697.9" y="167.2" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="558.6,104.1 594.5,227.3 630.5,261.2 666.5,282.4 702.4,277.6"/>
+<circle cx="558.6" cy="104.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="594.5" cy="227.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="630.5" cy="261.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="666.5" cy="282.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="702.4" cy="277.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="763" y="82" font-size="12.5" font-weight="600" fill="#191919">One derivative, Θ = 8</text>
+<rect x="855.9" y="92" width="19.2" height="200" fill="#ececec"/><text x="865.5" y="105" font-size="11.5" text-anchor="middle" fill="#191919">2</text>
+<rect x="899.5" y="92" width="19.2" height="200" fill="#ececec"/><text x="909.1" y="105" font-size="11.5" text-anchor="middle" fill="#191919">19</text>
+<line x1="763" x2="968" y1="292.0" y2="292.0" stroke="#666666" stroke-width="1"/>
+<line x1="763" x2="968" y1="225.3" y2="225.3" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="763" x2="968" y1="158.7" y2="158.7" stroke="#e4e4e4" stroke-width="1"/>
+<line x1="763" x2="968" y1="92.0" y2="92.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="778.3" y="308" font-size="11" text-anchor="middle" fill="#666666">4</text>
+<text x="821.9" y="308" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<text x="865.5" y="308" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<text x="909.1" y="308" font-size="11" text-anchor="middle" fill="#666666">7</text>
+<text x="952.7" y="308" font-size="11" text-anchor="middle" fill="#666666">8</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="800.1,164.4 843.7,190.6 887.3,188.6 930.9,191.4"/>
+<rect x="795.6" y="159.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="839.2" y="186.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="882.8" y="184.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="926.4" y="186.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="800.1,192.3 843.7,248.9 887.3,276.9 930.9,270.4"/>
+<circle cx="800.1" cy="192.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="843.7" cy="248.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="887.3" cy="276.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="930.9" cy="270.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="513" y="332" font-size="12" text-anchor="middle" fill="#666666">Number of letters Y (points lie between the two members of a pair)</text></svg>

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-30 — Levels next to the BPS states
+
+The [one-loop spectrum at random Leigh–Strassler couplings](../algorithms/near_bps_spectrum_20261230/README.md) for three colours reproduces the classical BPS numbers in real arithmetic. The levels in the bulk have random-matrix statistics. The lowest forty or so do not, and a parameter-free test excludes a gap produced by repulsion from the BPS states when there are five or fewer. [Checks](../algorithms/near_bps_spectrum_20261230/receipt.txt). Score unchanged.
+
 ## 2026-12-29 — Charges where fortuitous states dominate
 
 The [index at a generic Leigh–Strassler point](../algorithms/black_hole_window_20261229/README.md) bounds from below the classes which vanish on diagonal fields. The upper bound for the others uses one scalar and one fermion. It is positive in 338 charge sectors through level 72. The computed classical cohomology is dominated by fortuitous classes from level 24 at few derivatives and has nearly one left spin per charge. [Checks](../algorithms/black_hole_window_20261229/receipt.txt). Score unchanged.

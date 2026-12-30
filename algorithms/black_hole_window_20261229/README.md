@@ -108,7 +108,7 @@ At level ten thousand the classes which vanish on commuting matrices outnumber a
 * Restriction and the bound use characteristic zero semicontinuity. The matrices are over $p=134217689$, which can only enlarge the upper bound. The index is a contour integral in extended precision with rounding error at most $2\cdot10^{-4}$.
 * The diagonal cohomology agrees with an independent calculation on all invariant words in 25 sectors ([restriction.cpp](restriction.cpp)).
 * The tables of classical classes are the second page at one random cubic. An independent matrix calculation of the full complex agrees in nine sectors, where the sequence stops ([direct.cpp](direct.cpp)). In all 114 sectors at three colours the Euler number agrees with the exact index after adding the $\mathcal N=4$ classes outside $M$, listed in [cartan_kernel.csv](data/cartan_kernel.csv). Those classes are not divided into monotone and fortuitous.
-* These are statements on the holomorphic complex. Anomalous dimensions, a radial inner product or random-matrix behaviour are not computed in this note.
+* These are statements on the holomorphic complex. Anomalous dimensions and level statistics at one loop are in the [note on near-BPS levels](../near_bps_spectrum_20261230/README.md).
 * The counts supplement the [finite-coupling index bounds at level 18](../quantum_fortuity_20261224/INDEX.md) and the [formal four-colour census](../quantum_fortuity_20261224/CENSUS.md).
 
 Related work: [five-charge index of the classical theory](https://arxiv.org/abs/2606.27955), [deformations and fortuity](https://arxiv.org/abs/2611.24160), [Cartan restriction](https://arxiv.org/abs/2610.22332).
