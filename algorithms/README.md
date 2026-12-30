@@ -192,6 +192,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [BPS states as a vector bundle over the conformal manifold](bps_bundle_20261230/README.md) · [Checks](bps_bundle_20261230/receipt.txt) | 2026-12-30 |
 | [One-loop levels next to the BPS states at a generic Leigh–Strassler point](near_bps_spectrum_20261230/README.md) · [Origin of the gap](near_bps_spectrum_20261230/GAP.md) · [Checks](near_bps_spectrum_20261230/receipt.txt) | 2026-12-30 |
 | [States which vanish on the Coulomb branch, from the exact index](black_hole_window_20261229/README.md) · [Confinement](black_hole_window_20261229/CONFINEMENT.md) · [Exact units](black_hole_window_20261229/UNIT.md) · [Checks](black_hole_window_20261229/receipt.txt) | 2026-12-29 |
 | [Physical probes](physical_probes_20261220/README.md) | 2026-12-20 |

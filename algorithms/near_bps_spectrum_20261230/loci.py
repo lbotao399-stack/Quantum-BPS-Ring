@@ -7,7 +7,8 @@ def vec(cp): return np.array([cp[0],cp[1]/np.sqrt(3.6),cp[2]/np.sqrt(1.8)])     
 def point(a,b,c): v=vec(((a-b)/2,c,(a+b)/2)); return v/np.linalg.norm(v)
 def normal(n): m=np.array([n[0]-n[1],n[2]*np.sqrt(3.6),(n[0]+n[1])*np.sqrt(1.8)],complex); return m/np.linalg.norm(m)   # line n.(a,b,c)=0
 flex=[point(1,-w**k,0) for k in range(3)]+[point(0,1,-w**k) for k in range(3)]+[point(-w**k,0,1) for k in range(3)]
-LINES={"anti":[(1,-1,0)],"diagonal":[(0,0,1)]+[(1,1,w**j) for j in range(3)],"twisted":[(1,0,0),(0,1,0)]+[(1,w**i,w**j) for i in (1,2) for j in range(3)]}
+LINES={"anti":[(1,-1,0)],"diagonal":[(0,0,1)]+[(1,1,w**j) for j in range(3)],"twisted":[(1,0,0),(0,1,0)]+[(1,w**i,w**j) for i in (1,2) for j in range(3)],
+ "cubes":[(1,1,0)]+[(1,1,-2*w**j) for j in range(3)]}      # h equivalent to a sum of three cubes: h0=0, h1=w^j h0
 NORMALS={k:np.array([normal(n) for n in v]) for k,v in LINES.items()}
 corner=[point(0,0,1)]+[point(1,1,w**j) for j in range(3)],[point(1,0,0),point(0,1,0)]+[point(1,w**i,w**j) for i in (1,2) for j in range(3)]      # Fermat cubics; Tr phi1 phi2 phi3 and its images
 POINTS={"N4":np.array(flex[:1]),"order3":np.array(flex[1:]),"fermat":np.array(corner[0]),"monomial":np.array(corner[1])}

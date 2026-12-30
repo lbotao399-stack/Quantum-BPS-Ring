@@ -1,0 +1,9 @@
+2026-12-30
+python3 -I verify.py: index and Chern number in 216 sectors at other contour radii; sum rule rebuilt from the letters in six blocks; assumption-free search finds the line h1=h0 in (1,0,6), c=1; block sums equal the colour integral for (0,0,7), (1,0,4); universal Q^2=0
+degree.py, fastdeg.py: sum rule closes in 27 blocks; largest distance of a degree from an integer 0.08, (1,0,7); (2,0,6) c=1 not converged and not listed
+pencil.py: 28 blocks, no rank drop outside the seventeen lines
+c1 72 256 0.40 0.545: 2197 sectors, distance from integers at most 1e-4
+curv.py against the direct formula: eigenvalues equal to 1e-8; descendants reproduce the curvature with one derivative less to 4e-11
+mix.py: monotone dimensions 4, 2, 0, 10, 4 as in universal.csv; dropped singular values below 3e-9
+novacuum.py: smallest F and D terms 1e-14 on one line of each older kind, 0.07 and 0.10 on two new lines, 0.18 at a generic coupling
+asymptotics.py: saddle converges to -(0.746+0.402i) j^(2/3)

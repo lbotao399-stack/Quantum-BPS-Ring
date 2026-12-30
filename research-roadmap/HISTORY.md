@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-30 — BPS states as a vector bundle
+
+Over the Leigh–Strassler conformal manifold the one-loop BPS states of $SU(3)$ form a [holomorphic bundle](../algorithms/bps_bundle_20261230/README.md). Its Chern class follows from the index with one more fugacity. The sum rule with the light states closes in 27 blocks. It exposed four lines of couplings with extra BPS states and no vacuum moduli space. The explicit monotone subspace shows that a projected letter number and the sign of the Berry curvature distinguish fortuitous states. [Checks](../algorithms/bps_bundle_20261230/receipt.txt). Score unchanged.
+
 ## 2026-12-30 — Levels next to the BPS states
 
 The [one-loop spectrum at random Leigh–Strassler couplings](../algorithms/near_bps_spectrum_20261230/README.md) for three colours reproduces the classical BPS numbers in real arithmetic. The levels in the bulk have random-matrix statistics. The lowest do not, and a parameter-free test excludes a gap produced by repulsion from the BPS states. [The gap is the squared distance](../algorithms/near_bps_spectrum_20261230/GAP.md) to thirteen lines of couplings with a vacuum moduli space. The constants fitted at complex couplings predict real ones with median correlation 0.99. [Checks](../algorithms/near_bps_spectrum_20261230/receipt.txt). Score unchanged.
