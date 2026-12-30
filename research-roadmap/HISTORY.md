@@ -2,7 +2,7 @@
 
 ## 2026-12-30 — Levels next to the BPS states
 
-The [one-loop spectrum at random Leigh–Strassler couplings](../algorithms/near_bps_spectrum_20261230/README.md) for three colours reproduces the classical BPS numbers in real arithmetic. The levels in the bulk have random-matrix statistics. The lowest forty or so do not, and a parameter-free test excludes a gap produced by repulsion from the BPS states when there are five or fewer. [Checks](../algorithms/near_bps_spectrum_20261230/receipt.txt). Score unchanged.
+The [one-loop spectrum at random Leigh–Strassler couplings](../algorithms/near_bps_spectrum_20261230/README.md) for three colours reproduces the classical BPS numbers in real arithmetic. The levels in the bulk have random-matrix statistics. The lowest do not, and a parameter-free test excludes a gap produced by repulsion from the BPS states. [The gap is the squared distance](../algorithms/near_bps_spectrum_20261230/GAP.md) to thirteen lines of couplings with a vacuum moduli space. The constants fitted at complex couplings predict real ones with median correlation 0.99. [Checks](../algorithms/near_bps_spectrum_20261230/receipt.txt). Score unchanged.
 
 ## 2026-12-29 — Charges where fortuitous states dominate
 

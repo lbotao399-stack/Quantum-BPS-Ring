@@ -88,9 +88,9 @@
 <rect x="839.2" y="186.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
 <rect x="882.8" y="184.1" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
 <rect x="926.4" y="186.9" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
-<polyline fill="none" stroke="#257de0" stroke-width="2" points="800.1,192.3 843.7,248.9 887.3,276.9 930.9,270.4"/>
-<circle cx="800.1" cy="192.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="843.7" cy="248.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="887.3" cy="276.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<circle cx="930.9" cy="270.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="800.1,190.7 843.7,252.9 887.3,276.7 930.9,270.0"/>
+<circle cx="800.1" cy="190.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="843.7" cy="252.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="887.3" cy="276.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="930.9" cy="270.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="513" y="332" font-size="12" text-anchor="middle" fill="#666666">Number of letters Y (points lie between the two members of a pair)</text></svg>

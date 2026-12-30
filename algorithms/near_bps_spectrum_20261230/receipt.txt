@@ -1,7 +1,11 @@
 2026-12-30
-python3 -I verify.py: dimensions agree with the Weyl integral; zero modes agree with the classical cohomology; six blocks rebuilt from the letters, levels reproduced to 5e-7 (stored precision) at couplings 0, 1, 2, 1001
+python3 -I verify.py: dimensions of 108 spaces agree with the Weyl integral; zero modes of 33 spaces agree with the classical cohomology; seven blocks with zero to three derivatives rebuilt from the letters, levels reproduced to 5e-7 (stored precision) at couplings 0, 1, 2, 1001
 Q^2 = 0 to 2e-9 on random vectors at every coupling
 Konishi multiplet at energy 1 at the N=4 point and at every generic coupling (Theta=6, Y=2, even block)
-largest numerical zero 1e-20, smallest nonzero level 7e-11 (coupling 1017, |kappa| about 1e-4)
-levels without derivative found again with one derivative to 1e-12
-hardedge.py, onset.py, schwarzian.py, projected_stats.py: numbers as in README.md
+zero modes below 1e-20, smallest nonzero level 7e-11 (coupling 1017, |kappa| about 1e-4)
+levels of the sector with one derivative less found again to 4e-12
+python3 -I vacua.py: explicit vacua on all thirteen lines, F-terms below 1e-15 at unit invariants; at coupling 1 the smallest F-terms of the same forms are 0.33
+python3 -I loci.py: equal numbers of extra zero modes at two points of each kind of locus in every block without flavour charge
+python3 -I bound.py: bound holds in four blocks at eight couplings and seven loci, largest ratio 0.883
+python3 -I gap_from_loci.py: 60 pairs, median correlation 0.990 at unused couplings, -0.03 with rotated loci
+hardedge.py, onset.py, collapse.py, schwarzian.py, projected_stats.py: numbers as in README.md and GAP.md

@@ -10,7 +10,7 @@ def count(Ec,m,a,S):
         if e>E0: x=np.linspace(0,np.sqrt(e-E0),200)[1:]; f=np.exp(S)*np.sinh(np.minimum(2*np.sqrt(c)*x,300))/(2*np.pi*(E0+x*x))*2*x; out[i]=f.sum()*(x[1]-x[0])
     return out
 def fit(g,nz,top):
-    sel=[i for i in g if cplx(i)]; Ys=[Y for Y in g[sel[0]] if np.mean([len(g[i][Y]) for i in sel])>=20]
+    sel=[i for i in g if cplx(i)]; Ys=[Y for Y in g[sel[0]] if all(Y in g[i] for i in sel) and np.mean([len(g[i][Y]) for i in sel])>=20]
     Ec=np.linspace(.2,1,8)*top; dat={}
     for Y in Ys: n=np.array([[np.sum(g[i][Y]<e) for e in Ec] for i in sel],float); dat[Y]=(n.mean(0),n.std(0)/np.sqrt(len(sel)))
     cost=lambda p:sum((((np.sqrt(count(Ec,Y+.5-p[2],abs(p[0]),p[1])+.25)-np.sqrt(d[0]+.25)))**2).sum() for Y,d in dat.items())
@@ -21,7 +21,7 @@ if __name__=="__main__":
     S=read(sys.argv[1]); edges(S); primaries(S); tops=[float(x) for x in sys.argv[2:]] or [.15,.3]
     for k,b in sorted(S.items()):
         g=b.get("prim") or b["E"]; z=b.get("zprim") or b["Z"]; i=next(i for i in z if cplx(i)); act={Y:n for Y,n in z[i].items()}
-        if max(b["dims"].values())<400: continue
+        if max(b["dims"].values())<400 or k[0]>1: continue
         for top in tops:
             a,e,y,r,p,t=fit(g,act,top); print(k,"E<%.2f"%top,"a %.3f exp(S0) %.2f Y* %.2f rms(sqrt n) %.2f"%(a,e,y,r),"BPS",{Y:n for Y,n in act.items() if n},"formula",{Y:round(n,1) for Y,n in p.items() if n},flush=True)
             if top==tops[0]: print("     levels below",(round(top*(.2+.8*3/7),3),top),"data, fit:",t)
