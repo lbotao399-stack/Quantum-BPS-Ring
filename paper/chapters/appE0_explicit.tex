@@ -20,9 +20,9 @@ For the superfield action~\eqref{eq-A-15}, at two loops ($|V|=4$ with interactio
 \label{fig-two-loop-product}
 \end{figure}
 
-All three two-loop topologies reduce via series--parallel moves to fan-type integrals with independent external momenta at both interactions and $A$: in~\eqref{eq-product2A} below, the first integral (carrying $1/2!=1/2$ from exchanging $1\leftrightarrow2$) is $\Gamma_{\mathrm{fan}}$ with two surviving output superfields $C^X(x_1,\theta^{(1)})$ and $C^U(x_2,\theta^{(2)})$, while the second and third integrals (where the two labellings $1\leftrightarrow2$ double $1/2!$ to $1$) are the asymmetric graphs $\Gamma_A$ and $\Gamma_B$ leaving a single twice-differentiated superfield $C^X(x_1,\theta)$. Writing $\partial_1,\partial_2,\partial_3$ for holomorphic derivatives acting on $C^X(x_1)$, $C^U(x_2)$, and the uncontracted letters of $A(x_3)$ respectively before setting $x_1=x_2=x_3=x$, the complete two-loop product is
+All three two-loop topologies reduce via series--parallel moves to fan-type integrals with independent external momenta at both interactions and $A$: in~\eqref{eq-product2A} below, the first integral (carrying $1/2!=1/2$ from exchanging $1\leftrightarrow2$) is $\Gamma_{\mathrm{fan}}$ with two surviving output superfields $C^X(z_{(1)},\theta^{(1)})$ and $C^U(z_{(2)},\theta^{(2)})$, while the second and third integrals (where the two labellings $1\leftrightarrow2$ double $1/2!$ to $1$) are the asymmetric graphs $\Gamma_A$ and $\Gamma_B$ leaving a single twice-differentiated superfield $C^X(z_{(1)},\theta)$. Writing $\partial_1,\partial_2,\partial_3$ for holomorphic derivatives acting on $C^X(z_{(1)})$, $C^U(z_{(2)})$, and the uncontracted letters of $A(z_{(3)})$ respectively before setting $z_{(1)}=z_{(2)}=z_{(3)}=z$, the complete two-loop product is
 \begin{align}
-&(A\star B)_{\mathrm{2\text{-}loop}}(x)=\frac{\hbar^2}{2}\{\mathcal I,\mathcal I,A,B\}^{\gamma,0}(x)\notag\\*
+&(A\star B)_{\mathrm{2\text{-}loop}}(z)=\frac{\hbar^2}{2}\{\mathcal I,\mathcal I,A,B\}^{\gamma,0}(z)\notag\\*
 &=\frac{\hbar^2}{2(32\pi^2)^2}C_X{}^{YZ}C_U{}^{VW}
 \int_0^1dr_1\int_0^1dr_3
 \int_{\substack{r_2,r_4>0\\r_2+r_4<1}}dr_2\,dr_4\,(1-r_2-r_4)\notag\\*
@@ -34,12 +34,12 @@ All three two-loop topologies reduce via series--parallel moves to fan-type inte
 (r_1\partial_1+r_3\partial_2+\partial_3)_{+\dot e}\Big\}\notag\\*
 &\quad\times\partial_{1,+\dot a}(\partial_3+r_3\partial_2)_+{}^{\dot a}
 \partial_{2,+\dot b}(\partial_3+r_1\partial_1)_+{}^{\dot b}\notag\\*
-&\quad\times\Bigg[C^X(x_1,\theta^{(1)})C^U(x_2,\theta^{(2)})
-\frac{\delta^2 A(x_3)}{\delta C^Y(x_3+z_{13},\theta^{(1)})\,
-\delta C^V(x_3+z_{23},\theta^{(2)})}\notag\\*
+&\quad\times\Bigg[C^X(z_{(1)},\theta^{(1)})C^U(z_{(2)},\theta^{(2)})
+\frac{\delta^2 A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{13},\theta^{(1)})\,
+\delta C^V(z_{(3)}+z_{23},\theta^{(2)})}\notag\\*
 &\hspace{60pt}\times
-\frac{\delta^2 B(x)}{\delta C^Z(x+z_{14},\theta^{(1)})\,
-\delta C^W(x+z_{24},\theta^{(2)})}\Bigg]_{x_1=x_2=x_3=x}\notag\\[4pt]
+\frac{\delta^2 B(z)}{\delta C^Z(z+z_{14},\theta^{(1)})\,
+\delta C^W(z+z_{24},\theta^{(2)})}\Bigg]_{z_{(1)}=z_{(2)}=z_{(3)}=z}\notag\\[4pt]
 &+\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{YR}C_R{}^{ZW}
 \int_0^1dr_1\int_0^1dr_2
 \int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,
@@ -53,10 +53,10 @@ All three two-loop topologies reduce via series--parallel moves to fan-type inte
 [z_{24}-(1-r_2)z_{13}-r_2z_{23}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
 &\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
 \partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
-\Bigg[C^X(x_1,\theta)
-\frac{\delta^2 A(x_3)}{\delta C^Y(x_3+z_{13},\theta)\,\delta C^Z(x_3+z_{23},\theta)}\notag\\*
-&\hspace{60pt}\times\frac{\delta B(x)}{\delta C^W(x+z_{24},\theta)}
-\Bigg]_{x_1=x_3=x}\notag\\[4pt]
+\Bigg[C^X(z_{(1)},\theta)
+\frac{\delta^2 A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{13},\theta)\,\delta C^Z(z_{(3)}+z_{23},\theta)}\notag\\*
+&\hspace{60pt}\times\frac{\delta B(z)}{\delta C^W(z+z_{24},\theta)}
+\Bigg]_{z_{(1)}=z_{(3)}=z}\notag\\[4pt]
 &-\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{ZR}C_R{}^{YW}
 \int_0^1dr_1\int_0^1dr_2
 \int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,r_1r_2r_4\notag\\*
@@ -67,10 +67,10 @@ All three two-loop topologies reduce via series--parallel moves to fan-type inte
 &\hspace{60pt}-\tfrac12r_4[(1-r_2)z_{14}-z_{23}+r_2z_{24}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
 &\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
 \partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
-\Bigg[C^X(x_1,\theta)
-\frac{\delta A(x_3)}{\delta C^Y(x_3+z_{23},\theta)}\notag\\*
-&\hspace{60pt}\times\frac{\delta^2 B(x)}{\delta C^Z(x+z_{14},\theta)\,\delta C^W(x+z_{24},\theta)}
-\Bigg]_{x_1=x_3=x}.
+\Bigg[C^X(z_{(1)},\theta)
+\frac{\delta A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{23},\theta)}\notag\\*
+&\hspace{60pt}\times\frac{\delta^2 B(z)}{\delta C^Z(z+z_{14},\theta)\,\delta C^W(z+z_{24},\theta)}
+\Bigg]_{z_{(1)}=z_{(3)}=z}.
 \label{eq-product2A}
 \end{align}
 
@@ -229,12 +229,12 @@ At $a=1$ and $\ell_1=n$, the pairing $\langle \lambda_{v_{1,1}},y_{AB}^{\mathrm{
 \end{equation}
 which simplifies to $-\frac{1}{24}\langle \lambda_{v_{1,1}},\lambda_{v_{2,1}}\rangle^2$ when all four legs of a quartic superpotential vertex at $A$ are contracted ($\lambda_A=0$).
 
-Inserting~\eqref{eq-1-54} into the general supercharge formula~\eqref{eq-2-3}, a labelled spider $\Gamma$ of arm lengths $(\ell_1,\ldots,\ell_a)$ with $\sum_{i=1}^a\ell_i=n$ contributes to $Q_n\mathcal O(x)$ the local operator
+Inserting~\eqref{eq-1-54} into the general supercharge formula~\eqref{eq-2-3}, a labelled spider $\Gamma$ of arm lengths $(\ell_1,\ldots,\ell_a)$ with $\sum_{i=1}^a\ell_i=n$ contributes to $Q_n\mathcal O(z)$ the local operator
 \begin{equation}\label{eq-spider-supercharge}
-(Q_n\mathcal O)_{\mathrm{spider},\,\Gamma}(x)
+(Q_n\mathcal O)_{\mathrm{spider},\,\Gamma}(z)
 =\frac{(-1)^n}{(n+1)!\,(8\pi^2)^n}
 \left.\Bigl[\mathcal I_\Gamma(\lambda;z)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
-W_\Gamma[\mathcal I_1,\ldots,\mathcal I_{n+1},\mathcal O]\Bigr]_{\mathrm{jets},\,x_v=x,\,z=0},
+W_\Gamma[\mathcal I_1,\ldots,\mathcal I_{n+1},\mathcal O]\Bigr]_{\mathrm{jets},\,z_{(v)}=z,\,z_e=0},
 \end{equation}
 where only the spoke displacements $z_{v_{i,j}B}$ and $z_{AB}$ act on the differentiated letters of $\mathcal O$, while $\lambda_{v_{i,1}}$ and $\lambda_A$ act as holomorphic derivatives on the surviving interaction fields at $v_{i,1}$ ($1\le i\le a$) and $A$.
 

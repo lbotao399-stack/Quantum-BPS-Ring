@@ -18,7 +18,7 @@ Graph kernel & Electrical network & \\
 \midrule\endhead
 Schwinger time $t_e>0$ & resistance of resistor $e$ & \pictResistor\\
 edge current $y_{e,+\dot a}$, $\dot a=\dot+,\dot-$ & two-component current through $e$ & \pictCurrent\\
-antiholomorphic coordinate $\frac12x^-_{v,\dot a}$ & node potential at $v$ ($t_ey_e=\Delta(\tfrac12x^-)$: Ohm's law) & \\
+antiholomorphic coordinate $\frac12\bar z_{(v),\dot a}$ & node potential at $v$ ($t_ey_e=\Delta(\tfrac12\bar z)$: Ohm's law) & \\
 output momentum $\lambda_{v,+\dot a}$ & external current injected at node $v$ & \pictSource\\
 vertex delta functions & Kirchhoff's current conservation law & \pictKirchhoff\\
 cycle constraint $\sum_{e\in C}\pm t_ey_e=0$ & Kirchhoff's loop voltage law & \pictLoop\\
@@ -59,11 +59,11 @@ In $\mathcal N=4$ Yang--Mills theory the fields combine into one odd superfield 
 \begin{figure}[ht!]
 \centering
 \includegraphics[width=0.97\linewidth]{figures/figures-n4_three_fans.pdf}
-\caption{\chg{The one-, two- and three-loop fans. Spoke $j$ contracts the input $C^{A_j}(x+z_j,\theta)$ at $\mathcal O(x)$, and the path leaves $C^D$ and $C^E$ at its endpoints.}}
+\caption{\chg{The one-, two- and three-loop fans. Spoke $j$ contracts the input $C^{A_j}(z+z_j,\theta)$ at $\mathcal O(z)$, and the path leaves $C^D$ and $C^E$ at its endpoints.}}
 \label{fig-sum-n4-three-fans}
 \end{figure}
 
-\rthm{Theorem}{b-00088}{All-loop supercharge of $\mathcal N=4$ Yang--Mills theory} \emph{For the cubic superfield action \eqref{eq-A-15} and a holomorphic local operator inserted at $x$, the $n$-loop supercharge $Q_n$ ($n\ge1$) is}
+\rthm{Theorem}{b-00088}{All-loop supercharge of $\mathcal N=4$ Yang--Mills theory} \emph{For the cubic superfield action \eqref{eq-A-15} and a holomorphic local operator inserted at $z$, the $n$-loop supercharge $Q_n$ ($n\ge1$) is}
 \begin{equation}\label{eq-sum-N4}
 \begin{aligned}
 Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
@@ -72,10 +72,10 @@ Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
 \int d^3\theta\int\prod_{j=1}^{n+1}d^{\chg{2}}z_j\\
 &\times C_{A_1DR_1}
 \left(\prod_{j=2}^{n}C_{A_jR_{j-1}R_j}\right)C_{A_{n+1}R_nE}\\
-&\times\big(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D\big)(x+x_1(r,z),\theta)
-\big(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E\big)(x+x_{n+1}(r,z),\theta)\\
-&\times\frac{\delta}{\delta C^{A_1}(x+z_1,\theta)}\cdots
-\frac{\delta}{\delta C^{A_{n+1}}(x+z_{n+1},\theta)},
+&\times\big(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D\big)(z+z_{(1)}(r,\{z_j\}),\theta)
+\big(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E\big)(z+z_{(n+1)}(r,\{z_j\}),\theta)\\
+&\times\frac{\delta}{\delta C^{A_1}(z+z_1,\theta)}\cdots
+\frac{\delta}{\delta C^{A_{n+1}}(z+z_{n+1},\theta)},
 \end{aligned}
 \end{equation}
 \emph{integrated over the product of $2n-2$ unit intervals and a two-simplex,}
@@ -86,7 +86,7 @@ Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
 {\footnotesize
 \begin{equation}\label{eq-sum-N4-points}
 \begin{aligned}
-x_1^{+\dot a}(r,z)
+z_{(1)}^{+\dot a}(r,\{z_j\})
 ={}&\sum_{{j=1}}^{n}(1-r_{2j-1})
 \left(\prod_{k=1}^{j-1}r_{2k-1}\right)\\
 &\times\left[
@@ -95,7 +95,7 @@ x_1^{+\dot a}(r,z)
 \left(\prod_{k=i}^{j-1}(1-r_{2k})\right)z_i^{+\dot a}
 \right]\\
 &+\left(\prod_{k=1}^{n}r_{2k-1}\right)z_{n+1}^{+\dot a},\\
-x_{n+1}^{+\dot a}(r,z)
+z_{(n+1)}^{+\dot a}(r,\{z_j\})
 ={}&r_{2n}\left[
 \left(\prod_{k=1}^{n-1}(1-r_{2k})\right)z_1^{+\dot a}
 +\sum_{{i=2}}^{n}r_{2i-2}
@@ -110,8 +110,8 @@ The ratios $r_j$ describe how the currents divide when the fan is reduced vertex
 \begin{equation}\label{eq-sum-N4-letters}
 \int d^{\chg{2}}z_j\,
 \frac{\bigl(-\tfrac12 z_j^{+\dot+}\bigr)^{p_j}\bigl(-\tfrac12 z_j^{+\dot-}\bigr)^{q_j}}{p_j!\,q_j!}
-\frac{\delta}{\delta C^{A_j}(x+z_j,\theta)}
-=\frac{\delta}{\delta\bigl(\partial_{+\dot+}^{p_j}\partial_{+\dot-}^{q_j}C^{A_j}\bigr)(x,\theta)},
+\frac{\delta}{\delta C^{A_j}(z+z_j,\theta)}
+=\frac{\delta}{\delta\bigl(\partial_{+\dot+}^{p_j}\partial_{+\dot-}^{q_j}C^{A_j}\bigr)(z,\theta)},
 \end{equation}
 so only finitely many terms contribute on a given operator. The coefficients of the expansion are the factorial ratios in~\eqref{eq-fan-full-taylor}. On letters without derivatives the integral over $r$ equals $1/[(n!)^3(n+1)]$, and
 \begin{equation}\label{eq-sum-Qnzero}

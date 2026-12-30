@@ -47,14 +47,14 @@ whose representative $\mathcal O|_{\mathcal T=0}$ depends solely on the retained
 In~\eqref{eq-B-7}, $\bar\psi^{\ddagger\dot ai}$ is dual to $\bar\psi_{i\dot a}$ and $A^{\ddagger-}_{A,\dot a}=\epsilon_{\dot a\dot b}A_A^{\ddagger-\dot b}$ is dual to $A_-^{A\dot a}$. The superfield antibrackets are then diagonal,
 \begin{equation*}
 \begin{aligned}
-(b_B(x_1,\bar\theta_1),c^A(x_2,\bar\theta_2))&=\delta_B{}^A\delta^{(4)}(x_1-x_2)(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c},\\
-(\beta^i(x_1,\bar\theta_1),\gamma_j(x_2,\bar\theta_2))&=\delta^i{}_j\delta^{(4)}(x_1-x_2)(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c}.
+(b_B(z_{(1)},\bar\theta_1),c^A(z_{(2)},\bar\theta_2))&=\delta_B{}^A\delta^{(4)}(z_{(1)}-z_{(2)})(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c},\\
+(\beta^i(z_{(1)},\bar\theta_1),\gamma_j(z_{(2)},\bar\theta_2))&=\delta^i{}_j\delta^{(4)}(z_{(1)}-z_{(2)})(\bar\theta_1-\bar\theta_2)_{\dot c}(\bar\theta_1-\bar\theta_2)^{\dot c}.
 \end{aligned}
 \end{equation*}
 
 \begin{v3proofbox}
 \textbf{Proof of Proposition~\ref{b-00164}.}
-From $dx^{-\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\theta_{\dot a}\bar\theta_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}(\bar\theta_{\dot c}\bar\theta^{\dot c})$ and $-\Omega\wedge(\bar\theta_{\dot c}\bar\theta^{\dot c})=d^4x_E$. Projecting each term of~\eqref{eq-B-8} onto $\bar\theta_{\dot c}\bar\theta^{\dot c}=\tfrac18dx^{-\dot+}\wedge dx^{-\dot-}$ via~\eqref{eq-B-7} gives
+From $d\bar z^{\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\theta_{\dot a}\bar\theta_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}(\bar\theta_{\dot c}\bar\theta^{\dot c})$ and $-\Omega\wedge(\bar\theta_{\dot c}\bar\theta^{\dot c})=d^4x_E$. Projecting each term of~\eqref{eq-B-8} onto $\bar\theta_{\dot c}\bar\theta^{\dot c}=\tfrac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}$ via~\eqref{eq-B-7} gives
 \begin{equation*}
 \begin{aligned}
 -\Omega\wedge\Bigl[b_A\Bigl(\bar\partial c^A+\frac12C^A{}_{BC}c^Bc^C\Bigr)\Bigr]_{(0,2)}
@@ -65,7 +65,7 @@ From $dx^{-\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\thet
 &=d^4x_E\,\Bigl[((s+Q_-)\bar\phi_i)\bar\phi^{\ddagger i}
 +((s+Q_-)\bar\psi_{i\dot a})\bar\psi^{\ddagger\dot a i}\\
 &\qquad\qquad+((s+Q_-)\bar{\mathcal F}_i)\bar{\mathcal F}^{\ddagger i}\Bigr],\\
--\Omega\wedge\bigl[\bar W(\gamma,w)\bigr]_{(0,2)}
+-\Omega\wedge\bigl[\bar W(\gamma,\bar w)\bigr]_{(0,2)}
 &=d^4x_E\,\Bigl(\frac14\bar\nabla^2\bar W(\bar\Phi,\bar W_{\dot a})\Big|\Bigr)_{\mathcal T=0}
 =d^4x_E\,[\bar W]_{\bar{\mathcal F}}\big|_{\mathcal T=0},
 \end{aligned}
@@ -107,42 +107,42 @@ and therefore
 +\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}.
 \end{equation}
 
-\rthm{Proposition}{b-00159}{Component dictionary} \emph{For canonical matter and quadratic gauge kinetic terms, the Dolbeault fields and the physical antichiral field-strength form $\bar W_{\dot a}^A|_{\theta=0,\bar\theta=dx^-/4}$ expand in physical components as}
+\rthm{Proposition}{b-00159}{Component dictionary} \emph{For canonical matter and quadratic gauge kinetic terms, the Dolbeault fields and the physical antichiral field-strength form $\bar W_{\dot a}^A|_{\theta=0,\bar\theta=d\bar z/4}$ expand in physical components as}
 \begin{equation}\label{eq-field-form-dictionary}
 \begin{aligned}
-c^A={}&c_{\mathrm{gh}}^A+\frac12dx^-_{\dot a}A_-^{A\dot a}
- -\frac i4dx^{-\dot+}\wedge dx^{-\dot-}\lambda_-^A,\\
-\gamma_i={}&\bar\phi_i-\frac1{2\sqrt2}dx^-_{\dot a}\bar\psi_i^{\dot a}
- +\frac18dx^{-\dot+}\wedge dx^{-\dot-}\bar{\mathcal F}_i,\\
+c^A={}&c_{\mathrm{gh}}^A+\frac12d\bar z_{\dot a}A_-^{A\dot a}
+ -\frac i4d\bar z^{\dot+}\wedge d\bar z^{\dot-}\lambda_-^A,\\
+\gamma_i={}&\bar\phi_i-\frac1{2\sqrt2}d\bar z_{\dot a}\bar\psi_i^{\dot a}
+ +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}\bar{\mathcal F}_i,\\
 \beta^i={}&\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
  -\frac i{\sqrt2}\psi_+^i
- +\frac1{2\sqrt2}dx^-_{\dot a}\bar\psi^{\ddagger\dot a i}
- +\frac18dx^{-\dot+}\wedge dx^{-\dot-}\bar\phi^{\ddagger i},\\
+ +\frac1{2\sqrt2}d\bar z_{\dot a}\bar\psi^{\ddagger\dot a i}
+ +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}\bar\phi^{\ddagger i},\\
 b_A={}&-\frac1{4g^2}\delta_{AB}f_{++}^B
  +\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}
- -\frac14dx^-_{\dot a}A_A^{\ddagger-\dot a}
- +\frac18dx^{-\dot+}\wedge dx^{-\dot-}c_{\mathrm{gh},A}^\ddagger,\\
+ -\frac14d\bar z_{\dot a}A_A^{\ddagger-\dot a}
+ +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}c_{\mathrm{gh},A}^\ddagger,\\
 \left.\bar W_{\dot a}^A\right|_{\substack{\theta=0\\
- \bar\theta^{\dot b}=dx^{-\dot b}/4}}={}&\bar\lambda_{\dot a}^A+\frac i4dx^-_{\dot a}D^A
- +\frac18dx^{-\dot b}\epsilon^{de}
+ \bar\theta^{\dot b}=d\bar z^{\dot b}/4}}={}&\bar\lambda_{\dot a}^A+\frac i4d\bar z_{\dot a}D^A
+ +\frac18d\bar z^{\dot b}\epsilon^{de}
  \sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A
- -\frac i8dx^{-\dot+}\wedge dx^{-\dot-}
+ -\frac i8d\bar z^{\dot+}\wedge d\bar z^{\dot-}
  \nabla^d{}_{\dot a}\lambda_d^A.
 \end{aligned}
 \end{equation}
 
 \begin{v3proofbox}
 \textbf{Proof.}
-Inserting $\bar\theta_{\dot a}=\tfrac14dx^-_{\dot a}$ and~\eqref{eq-B-13} into~\eqref{eq-B-7} gives the first four lines of~\eqref{eq-field-form-dictionary}, while $\bar\nabla_{\dot b}|_{\theta=0}=\partial_L/\partial\bar\theta^{\dot b}$ and~\eqref{eq-ch3-component-projections} expand
+Inserting $\bar\theta_{\dot a}=\tfrac14d\bar z_{\dot a}$ and~\eqref{eq-B-13} into~\eqref{eq-B-7} gives the first four lines of~\eqref{eq-field-form-dictionary}, while $\bar\nabla_{\dot b}|_{\theta=0}=-i\partial_L/\partial\bar\theta^{\dot b}$ and~\eqref{eq-ch3-component-projections} expand
 \begin{equation*}
 \left.\bar W_{\dot a}^A\right|_{\theta=0}
 =\bar W_{\dot a}^A\big|
-+\bar\theta^{\dot b}(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|
++i\bar\theta^{\dot b}(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|
 +\frac14(\bar\theta_{\dot c}\bar\theta^{\dot c})(\bar\nabla^2\bar W_{\dot a}^A)\big|,
 \qquad
 \bar f_{\dot b\dot a}^A=\frac12\epsilon^{de}\sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A,
 \end{equation*}
-yielding the fifth line upon setting $\bar\theta^{\dot b}=\tfrac14dx^{-\dot b}$.~\hfill\qedsymbol
+yielding the fifth line upon setting $\bar\theta^{\dot b}=\tfrac14d\bar z^{\dot b}$.~\hfill\qedsymbol
 \end{v3proofbox}
 
 At $\mathcal T=0$, Table~\ref{b-00904} gives $A_{+\dot a}^A=0$, $\bar\lambda_{\dot a}^A=-\tfrac12\partial_{+\dot a}c_{\mathrm{gh}}^A$, $\lambda_+^A=0$ and $D^A=if_{+-}^A=\tfrac i2\partial_{+\dot b}A_-^{A\dot b}$. All components of $\bar W_{\dot a}$ then combine into $-\tfrac12\partial_{+\dot a}c^A$, which is~\eqref{footnote-16--eq3.4}.

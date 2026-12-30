@@ -41,12 +41,12 @@ x^{a\dot a}=x_E^\mu\bar\sigma_\mu^{\dot aa},\qquad
 \partial_{a\dot a}=\sigma^\mu_{a\dot a}\frac{\partial}{\partial x_E^\mu}.
 \end{gathered}
 \end{equation*}
-The coordinates $x^{+\dot a}$ are holomorphic and $x^{-\dot a}$ antiholomorphic, with
+The coordinates $z^{+\dot a}=x^{+\dot a}$ are holomorphic and $\bar z^{\dot a}=x^{-\dot a}$ antiholomorphic, with
 \begin{equation}\label{eq-sum-spinor-conventions}
 \frac{\partial}{\partial x^{a\dot a}}=-\frac12\partial_{a\dot a},\qquad
 \epsilon^{\dot+\dot-}=1=-\epsilon_{\dot+\dot-},\qquad
-\bar\partial=dx^{-\dot a}\frac{\partial}{\partial x^{-\dot a}},\qquad
-\Omega=2\,dx^{+\dot+}\wedge dx^{+\dot-},
+\bar\partial=d\bar z^{\dot a}\frac{\partial}{\partial \bar z^{\dot a}},\qquad
+\Omega=2\,dz^{+\dot+}\wedge dz^{+\dot-},
 \end{equation}
 and $\epsilon^{+-}=1=-\epsilon_{+-}$. Indices are raised and lowered by $v^a=\epsilon^{ab}v_b$, $v_a=\epsilon_{ab}v^b$, and in the same way for dotted indices. For example, $\partial_+{}^{\dot a}=\epsilon^{\dot a\dot b}\partial_{+\dot b}$ and $z^+{}_{\dot b}=\epsilon_{\dot b\dot c}z^{+\dot c}$. The contraction of two holomorphic momenta is
 \begin{equation}\label{eq-not-bracket}
@@ -54,7 +54,7 @@ and $\epsilon^{+-}=1=-\epsilon_{+-}$. Indices are raised and lowered by $v^a=\ep
 \end{equation}
 The volume forms are related by
 \begin{equation}\label{b-00919}
-\Omega\wedge dx^{-\dot+}\wedge dx^{-\dot-}=-8\,d^4x_E,
+\Omega\wedge d\bar z^{\dot+}\wedge d\bar z^{\dot-}=-8\,d^4x_E,
 \qquad d^4x_E=dx_E^0\wedge dx_E^1\wedge dx_E^2\wedge dx_E^3,
 \end{equation}
 
@@ -90,27 +90,37 @@ for matter and covariant adjoint fields $X$. The BV antibracket is
 
 \subsection{Superspace derivatives and components}\label{sec-not-superspace}
 
-The gauge-covariant spinor derivatives satisfy~\cite[Chapters 26--27]{Weinberg}
+\begingroup\small
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}\setlength{\jot}{1pt}
+Before Wick rotation, $\theta_W=-i(\theta_a,\bar\theta^{\dot a})^{\rm T}$~\cite[Chs.~26--27]{Weinberg}, $(\theta^a)^\dagger=\bar\theta^{\dot a}$, $(W_a^A)^\dagger=\bar W_{\dot a}^A$, $(f_{ab}^A)^\dagger=\bar f_{\dot a\dot b}^A$ and $(D^A)^\dagger=D^A$. For left derivatives and Grassmann parity $|X|$,
+\begin{equation*}
+D_a=i\frac{\partial_L}{\partial\theta^a}+\bar\theta^{\dot b}\partial_{a\dot b},
+\quad \bar D_{\dot b}=-i\frac{\partial_L}{\partial\bar\theta^{\dot b}}-\theta^a\partial_{a\dot b},
+\quad (D_aX)^\dagger=(-1)^{|X|+1}\bar D_{\dot a}X^\dagger .
+\end{equation*}
+This extends to spinor components of $\nabla_{\mathfrak A}=D_{\mathfrak A}-i\Gamma_{\mathfrak A}$ in a real frame ($D_\mu=\partial_\mu$, $\Gamma_\mu|=A_\mu$).
 \begin{equation}\label{eq-ch3-superspace-algebra}
 \begin{gathered}
-\{\nabla_a,\nabla_b\}=0,\qquad \{\bar\nabla_{\dot a},\bar\nabla_{\dot b}\}=0,\qquad
-\{\nabla_a,\bar\nabla_{\dot a}\}=2\nabla_{a\dot a},\\
-[\bar\nabla_{\dot b},\nabla_{a\dot a}]=2\epsilon_{\dot b\dot a}W_a^A\rho(t_A),\qquad
+\{\nabla_a,\nabla_b\}=\{\bar\nabla_{\dot a},\bar\nabla_{\dot b}\}=0,\qquad
+\{\nabla_a,\bar\nabla_{\dot b}\}=-2i\nabla_{a\dot b},\\
+[\bar\nabla_{\dot b},\nabla_{a\dot a}]=-2i\epsilon_{\dot b\dot a}W_a^A\rho(t_A),\qquad
 [\nabla_b,\nabla_{a\dot a}]=2i\epsilon_{ba}\bar W_{\dot a}^A\rho(t_A),\\
 \nabla^2:=\nabla^a\nabla_a=2\nabla_-\nabla_+,\qquad
-\bar\nabla^2:=\bar\nabla^{\dot a}\bar\nabla_{\dot a}=2\bar\nabla_{\dot-}\bar\nabla_{\dot+},
+\bar\nabla^2:=\bar\nabla_{\dot a}\bar\nabla^{\dot a}=2\bar\nabla_{\dot+}\bar\nabla_{\dot-}.
 \end{gathered}
 \end{equation}
-Hence $\nabla_a\nabla_b=\tfrac12\epsilon_{ab}\nabla^2$, $\nabla^a\nabla^b=-\tfrac12\epsilon^{ab}\nabla^2$ and $\nabla_a\nabla^2=0$, and the same relations hold for $\bar\nabla$. The superfields obey $\bar\nabla_{\dot a}\Phi^i=\nabla_a\bar\Phi_j=\bar\nabla_{\dot b}W_a^A=\nabla_b\bar W_{\dot a}^A=0$ and $\nabla^aW_a^A=i\bar\nabla_{\dot a}\bar W^{A\dot a}$. In Wess--Zumino gauge the component fields are the lowest components
+Thus $\nabla_a\nabla_b=\tfrac12\epsilon_{ab}\nabla^2$, $\bar\nabla_{\dot a}\bar\nabla_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}\bar\nabla^2$ and $\nabla_a\nabla^2=\bar\nabla_{\dot a}\bar\nabla^2=0$. We have $\bar\nabla_{\dot a}\Phi^i=\nabla_a\bar\Phi_j=\bar\nabla_{\dot b}W_a^A=\nabla_b\bar W_{\dot a}^A=0$, $\nabla^a W_a^A=-\bar\nabla_{\dot a}\bar W^{A\dot a}$. In Wess--Zumino gauge,
 \begin{equation}\label{eq-ch3-component-projections}
 \begin{aligned}
 \Phi^i\big|&=\phi^i,&(\nabla_a\Phi^i)\big|&=-i\sqrt2\,\psi_a^i,&(\nabla^2\Phi^i)\big|&=4\mathcal F^i,\\
-\bar\Phi_j\big|&=\bar\phi_j,&(\bar\nabla_{\dot a}\bar\Phi_j)\big|&=\sqrt2\,\bar\psi_{j\dot a},&(\bar\nabla^2\bar\Phi_j)\big|&=4\bar{\mathcal F}_j,\\
+\bar\Phi_j\big|&=\bar\phi_j,&(\bar\nabla_{\dot a}\bar\Phi_j)\big|&=-i\sqrt2\,\bar\psi_{j\dot a},&(\bar\nabla^2\bar\Phi_j)\big|&=4\bar{\mathcal F}_j,\\
 W_a^A\big|&=\lambda_a^A,&(\nabla_bW_a^A)\big|&=if_{ba}^A-\epsilon_{ba}D^A,&(\nabla^2W_a^A)\big|&=-4i\nabla_{a\dot a}\bar\lambda^{A\dot a},\\
-\bar W_{\dot a}^A\big|&=\bar\lambda_{\dot a}^A,&(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|&=\bar f_{\dot b\dot a}^A-i\epsilon_{\dot b\dot a}D^A,&(\bar\nabla^2\bar W_{\dot a}^A)\big|&=-4i\nabla^a{}_{\dot a}\lambda_a^A,
+\bar W_{\dot a}^A\big|&=\bar\lambda_{\dot a}^A,&(\bar\nabla_{\dot b}\bar W_{\dot a}^A)\big|&=-i\bar f_{\dot b\dot a}^A-\epsilon_{\dot b\dot a}D^A,&(\bar\nabla^2\bar W_{\dot a}^A)\big|&=-4i\nabla^a{}_{\dot a}\lambda_a^A.
 \end{aligned}
 \end{equation}
 
+\endgroup
 \subsection{Wick contractions and signs}\label{sec-not-wick}
 
 The contraction of conjugate fields at $v$ and $w$ is
@@ -139,10 +149,10 @@ When a contracted letter carries derivatives, the contraction acts at displaced 
 \frac{\partial_L}{\partial X_v}\frac{\partial_L}{\partial Y_w}
 \;\longmapsto\;
 \int d^4z_v\,d^4z_w\,
-\frac{\delta_L}{\delta X(x_v+z_v)}\,
-\frac{\delta_L}{\delta Y(x_w+z_w)},
+\frac{\delta_L}{\delta X(z_{(v)}+z_v)}\,
+\frac{\delta_L}{\delta Y(z_{(w)}+z_w)},
 \end{equation}
-and the edge kernel is evaluated at $x_v-x_w+z_e$ with $z_e=z_v-z_w$. Derivatives of the letters become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z^+)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
+and the edge argument is $z_{(v)}-z_{(w)}+z_e$ with $z_e=z_v-z_w$. Letter derivatives become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z^+)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
 
 The signs in the Feynman rules of Section~\ref{sec-ch3-feynman-rules} follow from one ordering rule. Put $+[P_e]_\Omega$ (for $c^A\to b_B$) or $-[P_e]_\Omega$ (for $\beta^i\to\gamma_j$) in the position of the contracted odd letter, and $1$ in the position of $b_B$ or $\gamma_j$. Then move the $2n+1$ one-forms to the left, with a factor $-1$ each time a one-form crosses an uncontracted odd letter $c$ or $\beta$. The resulting order of the edges is $e_1,\ldots,e_{2n+1}$, and the remaining overall sign is $(-1)^n$. A general bracket has in addition the sign displayed in~\eqref{eq-A-28}.
 

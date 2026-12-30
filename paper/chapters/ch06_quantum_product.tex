@@ -58,7 +58,7 @@ Multiplying~\eqref{eq-2-46} by $\hbar^{N-2}/N!$ and summing over $N\ge2$, the fi
 whose lowest $\hbar$-powers give~\eqref{eq-nilpotence}.~\hfill\qedsymbol
 \end{proofbox}
 
-\rthm{Theorem}{b-00465}{Explicit QME and gauge-anomaly cancellation} ~ \emph{Suppose that $\bar W(\gamma,w)$ is gauge invariant and the chiral matter representation $R$ obeys}
+\rthm{Theorem}{b-00465}{Explicit QME and gauge-anomaly cancellation} ~ \emph{Suppose that $\bar W(\gamma,\bar w)$ is gauge invariant and the chiral matter representation $R$ obeys}
 \begin{equation}\label{eq-2-41}
 \operatorname{Tr}_R\!\left(t_A\{t_B,t_C\}\right)=0.
 \end{equation}
@@ -71,14 +71,14 @@ Q_2\mathcal I=Q_3\mathcal I=\cdots=0.
 \emph{Consequently, $\mathcal I$ solves the all-order QME~\eqref{eq-2-40}, and $\mathbf Q^2=0$ by Lemma~\ref{b-00452}.}
 
 \begin{proofbox}
-\textbf{Proof.} Applying $\bar\partial$ to $[\mathcal I]_{(0,2)}$ produces an antiholomorphic total derivative. At tree level ($n=0$), the gauge and matter kinetic couplings satisfy $\{\mathcal I_{\mathrm{gauge}}+\mathcal I_{\mathrm{matter}},\mathcal I_{\mathrm{gauge}}+\mathcal I_{\mathrm{matter}}\}=0$ by the Jacobi identity $C^A{}_{B[C}C^B{}_{DE]}=0$ and $[t_A,t_B]=iC^C{}_{AB}t_C$. Because $\bar W(\gamma,w)$ contains no $b$ or $\beta$ antifields, $\{\bar W,\bar W\}=0$, and up to holomorphic total derivatives its cross-bracket with the gauge and matter vertices vanishes by gauge invariance of $\bar W$:
+\textbf{Proof.} Applying $\bar\partial$ to $[\mathcal I]_{(0,2)}$ produces an antiholomorphic total derivative. At tree level ($n=0$), the gauge and matter kinetic couplings satisfy $\{\mathcal I_{\mathrm{gauge}}+\mathcal I_{\mathrm{matter}},\mathcal I_{\mathrm{gauge}}+\mathcal I_{\mathrm{matter}}\}=0$ by the Jacobi identity $C^A{}_{B[C}C^B{}_{DE]}=0$ and $[t_A,t_B]=iC^C{}_{AB}t_C$. Because $\bar W(\gamma,\bar w)$ contains no $b$ or $\beta$ antifields, $\{\bar W,\bar W\}=0$, and up to holomorphic total derivatives its cross-bracket with the gauge and matter vertices vanishes by gauge invariance of $\bar W$:
 \begin{equation*}
 \begin{aligned}
 Q_0\mathcal I=\{\mathcal I,\mathcal I\}
 ={}&\chg{2i}c^A(t_A)^j{}_i\gamma_j
 \frac{\partial\bar W}{\partial\gamma_i}
-\chg{+2}c^AC^B{}_{AC}w^C_{\dot a}
-\frac{\partial_L\bar W}{\partial w^B_{\dot a}}=0.
+\chg{+2}c^AC^B{}_{AC}\bar w^C_{\dot a}
+\frac{\partial_L\bar W}{\partial \bar w^B_{\dot a}}=0.
 \end{aligned}
 \end{equation*}
 
@@ -310,7 +310,7 @@ Substituting the operatope representation~\eqref{eq-operatope} into~\eqref{b-005
 \bigwedge_{e\in I\setminus T}(-d^2y_e)\\
 &\qquad\times\prod_{(v,w)\in I\setminus\{(n+1,n+2)\}}^{\mathrm{edge\ order}}
 \Delta_{vw}(\mathcal I_1\cdots\mathcal I_nA_{n+1}B_{n+2})
-\Bigg]_{\mathrm{jets},\,x_v=x,\,z=0}.
+\Bigg]_{\mathrm{jets},\,z_{(v)}=z,\,z_e=0}.
 \end{aligned}
 \end{equation}
 Here $T\subset I$ is any spanning tree containing the marked edge $(n+1,n+2)$, the $n=|I|-|T|$ complementary chords carry $-d^2y_e=-dy_{e,+\dot+}\wedge dy_{e,+\dot-}$, and current conservation holds at every vertex. Derivatives on contracted input letters act via~\eqref{eq-sum-spinor-conventions} and edge displacements,
@@ -320,7 +320,7 @@ e^{-\sum_{f\in I}y_{f,+\dot b}z_f^{+\dot b}}
 =-y_{e,+\dot a}
 e^{-\sum_{f\in I}y_{f,+\dot b}z_f^{+\dot b}},
 \end{equation}
-while $\lambda_v$ differentiates surviving output fields at $v$ before setting $z=0$ and $x_v=x$. Section~\ref{sec-forests} classifies the contributing graphs as product forests and reduces their current integrals polynomially.
+while $\lambda_v$ differentiates surviving output fields at $v$ before setting $z_e=0$ and $z_{(v)}=z$. Section~\ref{sec-forests} classifies the contributing graphs as product forests and reduces their current integrals polynomially.
 
 \rthm{Corollary}{local-ch8-finite-product-corollary}{Finiteness of the quantum product}
 \emph{For polynomial local inputs $A,B$ and any polynomial superpotential $\bar W$ in~\eqref{eq-B-10}, the marked product $A\star B$ terminates at a finite power of $\hbar$.}
@@ -347,29 +347,29 @@ Taking the maximum over the finitely many monomials of $A$ and $B$ proves polyno
 
 \subsection{The one-loop product in \texorpdfstring{$\mathcal N=4$}{N=4} Yang--Mills theory}\label{sec-product-loops}
 
-In $\mathcal N=4$ Yang--Mills theory with superfield action~\eqref{eq-A-15}, the one-loop product $(A\star B)_{\mathrm{1\text{-}loop}}(x)$ comes from the single triangle on vertices $(1:\mathcal I,2:A,3:B)$ with marked edge $\gamma=\{(2,3)\}$. Evaluating its triangle current integral on the two-simplex $\Delta^2=\{r_1,r_2>0,\,r_1+r_2<1\}$ and pairing with the displaced functional derivatives~\eqref{eq-sum-deltaC-norm} yields
+In $\mathcal N=4$ Yang--Mills theory with superfield action~\eqref{eq-A-15}, the one-loop product $(A\star B)_{\mathrm{1\text{-}loop}}(z)$ comes from the single triangle on vertices $(1:\mathcal I,2:A,3:B)$ with marked edge $\gamma=\{(2,3)\}$. Evaluating its triangle current integral on the two-simplex $\Delta^2=\{r_1,r_2>0,\,r_1+r_2<1\}$ and pairing with the displaced functional derivatives~\eqref{eq-sum-deltaC-norm} yields
 \begin{equation}\label{eq-2-34}
 \begin{aligned}
-&(A\star B)_{\mathrm{1\text{-}loop}}(x)
-=\hbar\{\mathcal I,A,B\}^{\{(2,3)\},0}(x)
+&(A\star B)_{\mathrm{1\text{-}loop}}(z)
+=\hbar\{\mathcal I,A,B\}^{\{(2,3)\},0}(z)
 \\
 &\quad=\frac{i\hbar}{32\pi^2}\int_0^1dr_1\int_0^{1-r_1}dr_2
 \int d^3\theta\,C_X{}^{YZ}
 \int d^4z_1\,d^4z_2\\
 &\qquad\times(\partial_{+\dot a}C^X)
-\big(x+r_1z_1+(1-r_1)z_2,\theta\big)\\
+\big(z+r_1z_1+(1-r_1)z_2,\theta\big)\\
 &\qquad\times\left.
 \partial_{2,+}{}^{\dot a}
-\left(\frac{\delta A(x_2)}{\delta C^Y(x_2+z_1,\theta)}\right)
-\right|_{x_2=x+r_2(z_2-z_1)}
-\frac{\delta B(x)}{\delta C^Z(x+z_2,\theta)},
+\left(\frac{\delta A(z_{(2)})}{\delta C^Y(z_{(2)}+z_1,\theta)}\right)
+\right|_{z_{(2)}=z+r_2(z_2-z_1)}
+\frac{\delta B(z)}{\delta C^Z(z+z_2,\theta)},
 \end{aligned}
 \end{equation}
-where $\partial_{2,+}{}^{\dot a}$ differentiates uncontracted fields in $A(x_2)$ prior to setting $x_2=x+r_2(z_2-z_1)$. In particular, when $A$ and $B$ contain no input holomorphic derivatives ($z_1=z_2=0$), integrating $\int_{\Delta^2}dr_1\,dr_2=\tfrac12$ reduces~\eqref{eq-2-34} immediately to
+where $\partial_{2,+}{}^{\dot a}$ differentiates uncontracted fields in $A(z_{(2)})$ prior to setting $z_{(2)}=z+r_2(z_2-z_1)$. In particular, when $A$ and $B$ contain no input holomorphic derivatives ($z_1=z_2=0$), integrating $\int_{\Delta^2}dr_1\,dr_2=\tfrac12$ reduces~\eqref{eq-2-34} immediately to
 \begin{equation*}
-(A\star B)_{\mathrm{1\text{-}loop}}(x)\big|_{\text{no input derivatives}}
+(A\star B)_{\mathrm{1\text{-}loop}}(z)\big|_{\text{no input derivatives}}
 =\frac{i\hbar}{64\pi^2}\int d^3\theta\,C_X{}^{YZ}
-(\partial_{+\dot a}C^X)(x,\theta)\,
+(\partial_{+\dot a}C^X)(z,\theta)\,
 \partial_+{}^{\dot a}\!\left(\frac{\delta A}{\delta C^Y(\theta)}\right)
 \frac{\delta B}{\delta C^Z(\theta)},
 \end{equation*}
@@ -379,16 +379,16 @@ and its $Q_0$-variation cancels~\eqref{eq-2-29}. Appendix~\ref{app-explicit} con
 
 In direct analogy with contour normal ordering in two-dimensional CFT, one can also define a geometric product in four-dimensional holomorphic field theory by integrating a separated insertion against the Bochner--Martinelli kernel over a three-sphere~\cite[Section 2.3]{semichiral}: for scale $L>0$ and $S_R^3=\partial B_R$ the three-sphere of radius $R$ around $0$,
 \begin{equation}\label{eq-contour-product-definition}
-(A\star^{\prime}B)[L]=\int_{S_R^3}\Omega\wedge[P_{0,\infty}(x)]_\Omega\,(A(x)B(0))[L].
+(A\star^{\prime}B)[L]=\int_{S_R^3}\Omega\wedge[P_{0,\infty}(z)]_\Omega\,(A(z)B(0))[L].
 \end{equation}
 We now prove that $\star'$ and the marked-graph product $\star$ of~\eqref{b-00504} represent the exact same cohomology product on $H(\mathbf Q_L)$ in the scale-$L$ effective complex of Section~\ref{sec-brackets}.
 
-At fixed $L>0$, the joint effective two-operator insertion (including Wick contractions between $A(x)$ and $B(0)$, and requiring no UV counterterms by~\cite{Wang}) is
+At fixed $L>0$, the joint effective two-operator insertion (including Wick contractions between $A(z)$ and $B(0)$, and requiring no UV counterterms by~\cite{Wang}) is
 \begin{equation}\label{eq-product-joint-effective}
-(A(x)B(0))[L]e^{\chg{-}I[L]/\hbar}
+(A(z)B(0))[L]e^{\chg{-}I[L]/\hbar}
 =\lim_{\varepsilon\downarrow0}
 e^{\hbar\partial_{P_{\varepsilon,L}}}
-\bigl(A(x)B(0)e^{\chg{-}I/\hbar}\bigr),
+\bigl(A(z)B(0)e^{\chg{-}I/\hbar}\bigr),
 \end{equation}
 with $I=\chg{-}\int_{\mathbb C^2}\Omega\wedge[\mathcal I]_{(0,2)}$, and local insertions intertwine $\mathbf Q$ and $\mathbf Q_L$ via
 \begin{equation}\label{eq-product-local-Ward}
@@ -396,20 +396,20 @@ with $I=\chg{-}\int_{\mathbb C^2}\Omega\wedge[\mathcal I]_{(0,2)}$, and local in
 \qquad
 \mathbf Q_L=\bar\partial+(I[L],\,\cdot\,)_L\chg{-}\hbar\Delta_L.
 \end{equation}
-For separated insertions, holomorphic descent~\cite[Sections 2.2--2.3]{semichiral} provides the antiholomorphic translation homotopy: writing $A(x,\bar\theta)[L]$ for the full Dolbeault multiplet of $A[L]$ in the coordinates~\eqref{eq-B-7}, its $(0,1)$-form descendant satisfies
+For separated insertions, holomorphic descent~\cite[Sections 2.2--2.3]{semichiral} provides the antiholomorphic translation homotopy: writing $A(z,\bar\theta)[L]$ for the full Dolbeault multiplet of $A[L]$ in the coordinates~\eqref{eq-B-7}, its $(0,1)$-form descendant satisfies
 \begin{equation}\label{eq-ring-descendant}
 \begin{aligned}
-A^{(1)}(x)[L]
-&=\frac14dx^{-\dot a}
-\left.\frac{\partial_L A(x,\bar\theta)[L]}{\partial\bar\theta^{\dot a}}
+A^{(1)}(z)[L]
+&=\frac14d\bar z^{\dot a}
+\left.\frac{\partial_L A(z,\bar\theta)[L]}{\partial\bar\theta^{\dot a}}
 \right|_{\bar\theta=0},\\
-\mathbf Q_L A^{(1)}[L]+\bar\partial_x A[L]&=(\mathbf QA)^{(1)}[L].
+\mathbf Q_L A^{(1)}[L]+\bar\partial_z A[L]&=(\mathbf QA)^{(1)}[L].
 \end{aligned}
 \end{equation}
-In particular, when $\mathbf QA=0$, writing $A^{(1)}[L]=dx^{-\dot a}A^{(1)}_{-\dot a}[L]$ expresses antiholomorphic derivatives as $\mathbf Q_L$-exact:
+In particular, when $\mathbf QA=0$, writing $A^{(1)}[L]=d\bar z^{\dot a}A^{(1)}_{-\dot a}[L]$ expresses antiholomorphic derivatives as $\mathbf Q_L$-exact:
 \begin{equation}\label{eq-ring-descendant-component}
-A^{(1)}[L]=dx^{-\dot a}A^{(1)}_{-\dot a}[L],\qquad
-\frac{\partial A[L]}{\partial x^{-\dot a}}
+A^{(1)}[L]=d\bar z^{\dot a}A^{(1)}_{-\dot a}[L],\qquad
+\frac{\partial A[L]}{\partial \bar z^{\dot a}}
 =\bigl(\bar\partial+(I[L],\,\cdot\,)_L\chg{-}\hbar\Delta_L\bigr)
 A^{(1)}_{-\dot a}[L].
 \end{equation}
@@ -417,24 +417,24 @@ A^{(1)}_{-\dot a}[L].
 Recall from~\eqref{eq-C-explicit-propagator} and~\eqref{eq-C-heat-spatial} the Bochner--Martinelli residue normalization on any positively oriented embedded three-sphere $S^3$ linking the origin once:
 \begin{equation}\label{eq-ring-propagator-residue}
 \begin{gathered}
-[P_{0,\infty}(x)]_\Omega
-=-\frac{x^-_{\dot a}dx^{-\dot a}}
-{8\pi^2|x|_E^4},\qquad
+[P_{0,\infty}(z)]_\Omega
+=-\frac{\bar z_{\dot a}d\bar z^{\dot a}}
+{8\pi^2|z|_E^4},\qquad
 d\bigl(\Omega\wedge[P_{0,\infty}]_\Omega\bigr)
-=\delta_E^{(4)}(x)d^4x_E,\\
+=\delta_E^{(4)}(z)d^4x_E,\\
 \int_{S^3}\Omega\wedge[P_{0,\infty}]_\Omega
-=\lim_{\varepsilon\downarrow0}\int_{|x|_E\le r}\Omega\wedge[K_\varepsilon]_\Omega
+=\lim_{\varepsilon\downarrow0}\int_{|z|_E\le r}\Omega\wedge[K_\varepsilon]_\Omega
 =\lim_{\varepsilon\downarrow0}\left[1-\left(1+\frac{r^2}{2\varepsilon}\right)e^{-r^2/(2\varepsilon)}\right]=1.
 \end{gathered}
 \end{equation}
-Writing $(A(x)B(0))^{(1)}[L]$ for the $(0,1)$-form descendant with respect to $x$, any two homologous contours $S_1^3-S_0^3=\partial V$ disjoint from $0$ define the same class in $H(\mathbf Q_L)$: for $\mathbf QA=\mathbf QB=0$, descent gives $\bar\partial_x(A(x)B(0))[L]=-\mathbf Q_L(A(x)B(0))^{(1)}[L]$, and since $d(\Omega\wedge[P_{0,\infty}]_\Omega)=0$ on $V$, Stokes' theorem yields
+Writing $(A(z)B(0))^{(1)}[L]$ for the $(0,1)$-form descendant with respect to $z$, any two homologous contours $S_1^3-S_0^3=\partial V$ disjoint from $0$ define the same class in $H(\mathbf Q_L)$: for $\mathbf QA=\mathbf QB=0$, descent gives $\bar\partial_z(A(z)B(0))[L]=-\mathbf Q_L(A(z)B(0))^{(1)}[L]$, and since $d(\Omega\wedge[P_{0,\infty}]_\Omega)=0$ on $V$, Stokes' theorem yields
 \begin{equation}\label{eq-ring-sphere-homotopy}
 \begin{aligned}
-&\int_{S_1^3}\Omega\wedge[P_{0,\infty}]_\Omega(A(x)B(0))[L]
--\int_{S_0^3}\Omega\wedge[P_{0,\infty}]_\Omega(A(x)B(0))[L]\\
-&\quad=-\int_V\Omega\wedge[P_{0,\infty}]_\Omega\wedge\bar\partial_x(A(x)B(0))[L]
+&\int_{S_1^3}\Omega\wedge[P_{0,\infty}]_\Omega(A(z)B(0))[L]
+-\int_{S_0^3}\Omega\wedge[P_{0,\infty}]_\Omega(A(z)B(0))[L]\\
+&\quad=-\int_V\Omega\wedge[P_{0,\infty}]_\Omega\wedge\bar\partial_z(A(z)B(0))[L]
 =-\mathbf Q_L\int_V\Omega\wedge[P_{0,\infty}]_\Omega
-\wedge(A(x)B(0))^{(1)}[L].
+\wedge(A(z)B(0))^{(1)}[L].
 \end{aligned}
 \end{equation}
 
@@ -443,14 +443,14 @@ Writing $(A(x)B(0))^{(1)}[L]$ for the $(0,1)$-form descendant with respect to $x
 \begin{aligned}
 (A\star^{\prime}B)[L]
 &=(A\star B)[L]
--\mathbf Q_L\int_{B_R}\Omega\wedge[P_{0,\infty}(x)]_\Omega
-\wedge(A(x)B(0))^{(1)}[L],\\
+-\mathbf Q_L\int_{B_R}\Omega\wedge[P_{0,\infty}(z)]_\Omega
+\wedge(A(z)B(0))^{(1)}[L],\\
 [(A\star^{\prime}B)[L]]&=[(A\star B)[L]]\quad\text{in }H(\mathbf Q_L).
 \end{aligned}
 \end{equation}
 
 \begin{proofbox}
-\textbf{Proof.} Shrinking the inner boundary of $V$ to $x=0$ replaces $V$ by the ball $B_R$, where the $(2,2)$-form integrand $\Omega\wedge[P_{0,\infty}(x)]_\Omega\wedge(A(x)B(0))^{(1)}[L]$ is evaluated coefficientwise as a regulated graph limit in the auxiliary extension: physical edges carry $P_{\varepsilon,L}$, while the auxiliary marked edge (ordered last, with zero displacement and its single $\hbar$ factor divided out) carries $P_{\varepsilon,\infty}$. Assigning independent UV cutoffs $\varepsilon_e>0$ to edges produces the same local collision integral once all lower UV facets are summed, because every positive resistance ray intersects their union at
+\textbf{Proof.} Shrinking the inner boundary of $V$ to $z=0$ replaces $V$ by the ball $B_R$, where the $(2,2)$-form integrand $\Omega\wedge[P_{0,\infty}(z)]_\Omega\wedge(A(z)B(0))^{(1)}[L]$ is evaluated coefficientwise as a regulated graph limit in the auxiliary extension: physical edges carry $P_{\varepsilon,L}$, while the auxiliary marked edge (ordered last, with zero displacement and its single $\hbar$ factor divided out) carries $P_{\varepsilon,\infty}$. Assigning independent UV cutoffs $\varepsilon_e>0$ to edges produces the same local collision integral once all lower UV facets are summed, because every positive resistance ray intersects their union at
 \begin{equation}\label{eq-independent-cutoff-section}
 [t]\longmapsto\left(\max_{f\in I}\frac{\varepsilon_f}{t_f}\right)(t_e)_{e\in I},
 \end{equation}
@@ -463,7 +463,7 @@ and the closed projective current form on $\mathbb{RP}_{>0}^{|I|-1}$ is independ
 \frac1\hbar\frac{\hbar^{2n+1}}{n!\hbar^n}=\frac{\hbar^n}{n!}.
 \end{gathered}
 \end{equation}
-Applying~\eqref{eq-normal-ordering-J} with the signs $(-1)^{j-1}$ of~\eqref{eq-A-28}, the upper $K_L$ faces assemble into $\mathbf Q_L$; pure-interaction UV collision clusters cancel by the QME, and single-insertion UV clusters vanish by $\mathbf QA=\mathbf QB=0$. On the remaining UV clusters collapsing both $A,B$ and $n$ interactions to $0$, rescaling $t_e\mapsto\varepsilon t_e$, $x_v\mapsto\sqrt\varepsilon\,x_v$ sends $L/\varepsilon\to\infty$ and reproduces the exact marked kernel~\eqref{eq-2-31} (with $n=0$ sign $+AB$ fixed by~\eqref{b-00504}), while the external Wick contractions reconstruct the scale-$L$ effective operator:
+Applying~\eqref{eq-normal-ordering-J} with the signs $(-1)^{j-1}$ of~\eqref{eq-A-28}, the upper $K_L$ faces assemble into $\mathbf Q_L$; pure-interaction UV collision clusters cancel by the QME, and single-insertion UV clusters vanish by $\mathbf QA=\mathbf QB=0$. On the remaining UV clusters collapsing both $A,B$ and $n$ interactions to $0$, rescaling $t_e\mapsto\varepsilon t_e$, $z_{(v)}\mapsto\sqrt\varepsilon\,z_{(v)}$ sends $L/\varepsilon\to\infty$ and reproduces the exact marked kernel~\eqref{eq-2-31} (with $n=0$ sign $+AB$ fixed by~\eqref{b-00504}), while the external Wick contractions reconstruct the scale-$L$ effective operator:
 \begin{equation}\label{eq-normal-ordering-smeared}
 \left[
 \left.\sum_{n\ge0}\frac{\hbar^n}{n!}
@@ -472,13 +472,13 @@ Applying~\eqref{eq-normal-ordering-J} with the signs $(-1)^{j-1}$ of~\eqref{eq-A
 \right][L]
 =(A\star B)[L].
 \end{equation}
-Combining this UV collision residue at $0$ with the outer sphere boundary $S_R^3$ and $\bar\partial_x(A(x)B(0))[L]=-\mathbf Q_L(A(x)B(0))^{(1)}[L]$ away from collisions (noting that $\Omega\wedge[P_{0,\infty}]_\Omega$ has odd total degree $3$) gives the regulated Stokes identity
+Combining this UV collision residue at $0$ with the outer sphere boundary $S_R^3$ and $\bar\partial_z(A(z)B(0))[L]=-\mathbf Q_L(A(z)B(0))^{(1)}[L]$ away from collisions (noting that $\Omega\wedge[P_{0,\infty}]_\Omega$ has odd total degree $3$) gives the regulated Stokes identity
 \begin{equation}\label{eq-normal-ordering-stokes}
 \begin{aligned}
-&\mathbf Q_L\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge(A(x)B(0))^{(1)}[L]\\
-&\quad=-\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge\mathbf Q_L(A(x)B(0))^{(1)}[L]\\
-&\quad=\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge\bar\partial_x(A(x)B(0))[L]\\
-&\quad=(A\star B)[L]-\int_{S_R^3}\Omega\wedge[P_{0,\infty}]_\Omega\,(A(x)B(0))[L],
+&\mathbf Q_L\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge(A(z)B(0))^{(1)}[L]\\
+&\quad=-\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge\mathbf Q_L(A(z)B(0))^{(1)}[L]\\
+&\quad=\int_{B_R}\Omega\wedge[P_{0,\infty}]_\Omega\wedge\bar\partial_z(A(z)B(0))[L]\\
+&\quad=(A\star B)[L]-\int_{S_R^3}\Omega\wedge[P_{0,\infty}]_\Omega\,(A(z)B(0))[L],
 \end{aligned}
 \end{equation}
 which rearranges to~\eqref{eq-normal-ordering-theorem}.~\hfill\qedsymbol

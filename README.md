@@ -1,8 +1,24 @@
-# Quantum lifts of BPS operators
+# Quantum BPS Ring
+
+## Flagship paper
+
+**[Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring](paper/three_part_paper.pdf)**
+
+Botao Li, Kangning Liu and Chi-Ming Chang
+
+[Read the paper (PDF, 115 pages)](paper/three_part_paper.pdf) · [Download PDF](https://github.com/lbotao399-stack/Quantum-BPS-Ring/raw/refs/heads/main/paper/three_part_paper.pdf) · [LaTeX source and build instructions](paper/)
+
+The paper derives loop corrections to the supercharge from holomorphic Feynman diagrams and uses them to compute which BPS operators survive and how their cohomology classes multiply.
+
+| Part | Topic | Starts on |
+| --- | --- | ---: |
+| I | The holomorphic twist of four-dimensional gauge theories | p. 6 |
+| II | Holomorphic Feynman diagrams, the operators $Q_n$ and the quantum product | p. 18 |
+| III | Quantum BPS states, lifting and the ring structure | p. 56 |
+
+## Quantum lifts of BPS operators
 
 Botao Li · [Results by gauge group](guide/README.md) · [All calculations](algorithms/README.md) · [Data](data/README.md) · [Research history](research-roadmap/HISTORY.md)
-
-[Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring](paper/three_part_paper.pdf) (PDF) · [LaTeX source](paper/)
 
 Which classical supersymmetric operators pair up when the coupling is turned on? These calculations keep finite-colour identities, all allowed Taylor derivatives and the freedom to correct an operator at each order.
 
