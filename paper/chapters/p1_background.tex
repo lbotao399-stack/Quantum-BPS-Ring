@@ -417,12 +417,19 @@ The free action defines an odd pairing $\omega_E$ of $b_A$ with $c^A$ and of $\b
  =-\tfrac12\delta^{\mu\nu}\frac{\partial}{\partial x_E^\mu}\frac{\partial}{\partial x_E^\nu}.
 \end{aligned}
 \end{equation}
-Write $z$ for a point of $\mathbb C^2$, $z_{(v)}$ for the point at vertex $v$, and $z_e$ for an edge displacement. The heat kernel $K_t=(e^{-tH}\otimes1)\omega_E^{-1}$ has the kernel
+Write $z$ for a point of $\mathbb C^2$, $z_{(v)}$ for the point at vertex $v$, and $z_e$ for an edge displacement. By~\eqref{eq-dbar-star} the Euclidean heat time is $t/2$. Converting the scalar Gaussian density to a $(0,2)$-form by~\eqref{b-00919} gives
+\[
+ -\frac18\,\frac{1}{[4\pi(t/2)]^2}
+ =-\frac{1}{2(4\pi)^2t^2}.
+\]
+Thus $K_t=(e^{-tH}\otimes1)\omega_E^{-1}$ satisfies
 \begin{equation}\label{eq-C-heat-spatial}
+\begin{gathered}
 [K_t(z_{(1)},z_{(2)})]_\Omega
-=-\frac{e^{-|z_{(1)}-z_{(2)}|_E^2/(2t)}}{32\pi^2t^2}
- d(\bar z_{(1)}-\bar z_{(2)})^{\bar1}\wedge d(\bar z_{(1)}-\bar z_{(2)})^{\bar2},
-\qquad\int_{\mathbb C^2}\Omega\wedge[K_t]_\Omega=1,
+=-\frac{e^{-|z_{(1)}-z_{(2)}|_E^2/(2t)}}{2(4\pi)^2t^2}
+\,d(\bar z_{(1)}-\bar z_{(2)})^{\bar1}\wedge d(\bar z_{(1)}-\bar z_{(2)})^{\bar2},\\
+\int_{\mathbb C^2}\Omega\wedge[K_t]_\Omega=1.
+\end{gathered}
 \end{equation}
 With an ultraviolet cutoff $\varepsilon$ and an infrared cutoff $L$ in proper time, the propagator is
 \begin{equation}\label{eq-C-heat-homotopy}
@@ -937,18 +944,27 @@ e^{\sum_{{v<n+2}}\lambda_{v,i}z_{(v)}^{i}}\\
 \end{equation}
 where facet $j$ carries orientation $(-1)^{j-1}\bigwedge_{i\ne j}dt_{e_i}$, and reordering the $2n$ differentials $dt_{e_i}$ past the propagator one-forms produces $(-1)^{n(2n-1)}=(-1)^n$ (while the $t_{e_j}=L$ facets vanish for local operators and are absent at $L=\infty$).
 
-On each oriented edge $e=(v,w)$, applying $\bar\partial^*$~\eqref{eq-dbar-star} to $[K_{t_e}]_\Omega$~\eqref{eq-C-heat-spatial} via $|z_{(v)}-z_{(w)}|_E^2=(\bar z_{(v)}-\bar z_{(w)})_{i}(z_{(v)}-z_{(w)})^{i}$ and shifting $(z_{(v)}-z_{(w)})^{i}\mapsto(z_{(v)}-z_{(w)}+z_e)^{i}$ under~\eqref{eq-W-jet-edge} yields~\eqref{eq-C-explicit-propagator}; introducing the two-component current $y_{e,i}$ with $d^2y_e=\tfrac1{4t_e^2}d(\bar z_{(v)}-\bar z_{(w)})^{\bar1}\wedge d(\bar z_{(v)}-\bar z_{(w)})^{\bar2}-\tfrac1{4t_e^3}dt_e\wedge\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j$ combines the two terms in the last line of~\eqref{eq-1-7} into a single Gaussian two-form:
+On an oriented edge $e=(v,w)$, shift the holomorphic difference by $z_e$ as in~\eqref{eq-W-jet-edge}. The factor $-2$ in $\bar\partial^*$ multiplies $-1/(2t_e)$ from differentiating the Gaussian in~\eqref{eq-C-heat-spatial}. Thus the heat coefficient acquires one additional power of $1/t_e$,
 \begin{equation}\label{eq-C-explicit-propagator}
 [P_{\varepsilon,L;e}]_\Omega
-=-\frac{\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j}{32\pi^2}
+=-\frac{\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j}{2(4\pi)^2}
  \int_\varepsilon^L\frac{dt_e}{t_e^3}\,
- \exp\!\left[-\frac{(\bar z_{(v)}-\bar z_{(w)})_{i}(z_{(v)}-z_{(w)}+z_e)^{i}}{2t_e}\right],
+ \exp\!\left[-\frac{(\bar z_{(v)}-\bar z_{(w)})_{i}(z_{(v)}-z_{(w)}+z_e)^{i}}{2t_e}\right].
 \end{equation}
+For the edge current
 \begin{equation}\label{eq-1-8}
 y_{e,i}
 =\frac{(\bar z_{(e(0))}-\bar z_{(e(1))})_{i}}{2t_e},\qquad
  d^2y_e=dy_{e,1}\wedge dy_{e,2},
 \end{equation}
+the two terms in the last line of~\eqref{eq-1-7} combine by expanding
+\[
+\begin{aligned}
+ d^2y_e={}&\frac{1}{4t_e^2}d(\bar z_{(v)}-\bar z_{(w)})^{\bar1}\wedge d(\bar z_{(v)}-\bar z_{(w)})^{\bar2}\\
+ &-\frac{dt_e}{4t_e^3}\wedge\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j .
+\end{aligned}
+\]
+Since $4/[2(4\pi)^2]=1/(8\pi^2)$, we obtain
 \begin{equation}\label{eq-C-current-Jacobian}
 [K_{t_e;e}]_\Omega
 -dt_e\wedge[\bar\partial^*K_{t_e;e}]_\Omega
