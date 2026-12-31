@@ -154,7 +154,24 @@ When a contracted letter carries derivatives, the contraction acts at displaced 
 \end{equation}
 and the edge argument is $z_{(v)}-z_{(w)}+z_e$ with $z_e=z_v-z_w$. Letter derivatives become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z^+)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
 
-The signs in the Feynman rules of Section~\ref{sec-ch3-feynman-rules} follow from one ordering rule. Put $+[P_e]_\Omega$ (for $c^A\to b_B$) or $-[P_e]_\Omega$ (for $\beta^i\to\gamma_j$) in the position of the contracted odd letter, and $1$ in the position of $b_B$ or $\gamma_j$. Then move the $2n+1$ one-forms to the left, with a factor $-1$ each time a one-form crosses an uncontracted odd letter $c$ or $\beta$. The resulting order of the edges is $e_1,\ldots,e_{2n+1}$, and the remaining overall sign is $(-1)^n$. A general bracket has in addition the sign displayed in~\eqref{eq-A-28}.
+\Needspace{8\baselineskip}
+\noindent\textbf{Proof of the loop sign.}
+Let $d_v$ count the arrows leaving vertex $v$, so $\sum_v d_v=|I|$. Each $\Delta_{vw}$ contains one odd derivative, at the tail. Use the leg order of Section~\ref{sec-ch3-feynman-rules}. The operators in~\eqref{eq-W-fibre-explicit} act from the right, hence in forward vertex order and in reverse order within each vertex. Reversing the $d_v$ odd derivatives costs $\binom{d_v}{2}$ transpositions. After these derivatives act, an even vertex leaves parity $d_v\bmod 2$. Each of its remaining odd letters is crossed by the $d_w$ derivatives at every later vertex $w$. Only vertices preceding another derivative enter this count, so the last vertex may have either parity. The total sign beyond the line and vertex factors is therefore
+\[
+ (-1)^{\sum_v\binom{d_v}{2}+\sum_{v<w}d_vd_w}
+ =(-1)^{\binom{|I|}{2}} .
+\]
+For ordinary Wick lines, bringing the one-forms to the left of the odd contractions gives the same sign a second time. For the separated bracket~\eqref{eq-W-fibre-explicit} it occurs once. Thus $|I|=2n+1$ gives $(-1)^n$. With the normalized kernel~\eqref{eq-1-7} in this edge order the combined multiplier is $(-1)^n(-8\pi^2)^{-n}=(8\pi^2)^{-n}$.
+
+If a tabulated kernel uses a different edge order, multiply it once by the sign of the permutation to the prescribed order. Indeed, exchanging two unmarked propagators gives a minus sign. Exchanging the heat edge with a neighbour changes the positional sign instead.
+
+In cut $j$ the heat form has even degree. Moving the $j-1$ earlier propagators past the $2n+1-j$ later ones gives $(-1)^{(j-1)(2n+1-j)}=(-1)^{j-1}$, absorbing the sign in~\eqref{eq-C-heat-edge-cut}. Only the forms are rotated. For example, in edge order $(12,13,23)$ the middle cut is
+\[
+ -[P_{\varepsilon,L;12}]_\Omega\wedge[K_{\varepsilon;13}]_\Omega\wedge[P_{\varepsilon,L;23}]_\Omega
+ =[K_{\varepsilon;13}]_\Omega\wedge[P_{\varepsilon,L;23}]_\Omega\wedge[P_{\varepsilon,L;12}]_\Omega .
+\]
+
+For arbitrary homogeneous inputs the remaining parity at $v$ is $|\mathcal O_v|+d_v$ modulo two. Multiply by $(-1)^{\sum_{v<w}|\mathcal O_v|d_w}$ and, for a bracket, also by the input sign in~\eqref{eq-A-28}. Reordering the final odd letters costs the sign of their permutation. Both input signs are $+1$ for $Q_n\mathcal O$.
 
 \subsection{The \texorpdfstring{$\mathcal N=4$}{N=4} Yang--Mills superfield}\label{sec-N4-superfield}
 

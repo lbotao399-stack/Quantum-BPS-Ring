@@ -827,15 +827,19 @@ Figure~\ref{fig-ch3-feynman-rules} gives the propagators and vertex factors of~\
 \end{figure}
 \FloatBarrier
 
-For correlators and effective amplitudes, divide each unlabelled graph by $|\operatorname{Aut}\Gamma|$. Keep the signs from odd fields and one-forms as in Appendix~\ref{sec-not-wick}.
+\noindent\textbf{Ordering the graph.}
+Read the vertices in input order, with the root last. At each vertex list the contracted odd legs ($c$ or $\beta$, including jets) before the open odd legs. Use the vertex tensor in that order. Wedge the kernels by reading the outgoing arrows in \emph{reverse vertex order}. Preserve their order at each vertex and leave the open legs in input order. For example, the triangle $1\to2\to3\to1$ gives edge order $(31,23,12)$.
 
-For $Q_n\mathcal O(0)$ use the same vertex tensors with the bracket contractions $+\Delta_{vw}$ of~\eqref{eq-W-fibre-explicit} in place of the Wick contractions $-\Delta_{vw}$. Strip off the powers of $\hbar$ from the outset.
+For ordinary Wick graphs with even inputs except possibly the last, use the signed lines of Figure~\ref{fig-ch3-feynman-rules} and divide by $|\operatorname{Aut}\Gamma|$. No further sign is needed. Appendix~\ref{sec-not-wick} gives the proof and the extension to odd insertions.
+
+\Needspace{9\baselineskip}
+\noindent\textbf{One minus sign per loop for $Q_n$.}
 \begin{enumerate}[itemsep=1pt,topsep=3pt]
-\item Draw the connected $n$-loop graphs with $n+1$ interaction vertices $\mathcal I(z_{(v)})$, one root $\mathcal O(0)$ and $2n+1$ edges. Divide by the symmetry factor that fixes the root.
-\item Replace the product of propagators by the cut sum~\eqref{eq-C-heat-edge-cut}, in which one edge at a time carries $K_\varepsilon$.
-\item Integrate the positions with $\bigwedge_v\Omega_v$, take $\varepsilon\downarrow0$, and reduce the remaining letters to $H(\bar\partial)$.
+\item Draw the connected $n$-loop graphs with $n+1$ interactions, one root $\mathcal O(0)$ and $2n+1$ edges. Divide by the symmetry order fixing the root.
+\item Use $+\Delta_{vw}$ as in~\eqref{eq-W-fibre-explicit}, hence $+$ on solid lines and $-$ on dashed lines. Omit the powers of $\hbar$ and multiply by $(-1)^n$.
+\item Cut each edge in turn. Put its heat kernel first and read the remaining propagators cyclically from the next edge. Add the cuts with a plus sign, keeping the vertex tensors fixed. Integrate with $\bigwedge_{v<k}\Omega_v$, take $\varepsilon\downarrow0$ and project to $H(\bar\partial)$.
 \end{enumerate}
-The $2n+1$ lines and $n+1$ vertices give $\hbar^{2n+1-(n+1)}=\hbar^n$.
+Equivalently, use the kernel $\mathcal I_\Gamma$ of~\eqref{eq-1-7} in this edge order with multiplier $(8\pi^2)^{-n}$. This includes the cut sum and the loop sign.
 
 \subsection{Positive Schwinger times and the operatope}\label{positive-schwinger-times-and-the-operatope}
 
