@@ -570,7 +570,50 @@ As $\varepsilon\downarrow0$ the heat edge forces the connected subgraph around i
 \right]\Big|_{H(\bar\partial)}.
 \end{aligned}
 \end{equation}
-Here $\Gamma$ runs over connected graphs on $\{1,\ldots,k\}$ with ordered edges, $\Omega_v$ is the holomorphic volume form at $z_{(v)}$, $e_j$ is the \emph{heat edge}, and $W_\Gamma$ is the Wick contraction defined in Appendix~\ref{sec-not-wick}, including its action on derivatives.
+Here $\Gamma$ runs over connected graphs on $\{1,\ldots,k\}$ with ordered edges, $\Omega_v$ is the holomorphic volume form at $z_{(v)}$, $e_j$ is the \emph{heat edge}, and $W_\Gamma$ is the Wick contraction defined in Appendix~\ref{sec-not-wick}, including its action on derivatives. Figure~\ref{fig-bracket-cuts} shows the three cuts for $k=3$.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[rounded corners=6pt,draw=black!25,fill=black!3,line width=.5pt]
+  (0,0) rectangle (15.4,3.39);
+\node[hfv] at (.51,2.94) {};
+\node[anchor=west,font=\small] at (.69,2.94) {$\mathcal O_v(z_{(v)})$, $v<k$};
+\node[hfo] at (4.64,2.94) {};
+\node[anchor=west,font=\small] at (4.87,2.94) {$\mathcal O_k(0)$};
+\draw[cutp] (7.37,2.94)--(8.20,2.94);
+\node[anchor=west,font=\small] at (8.31,2.94) {$[P_{\varepsilon,L;e_a}]_\Omega$, $a\ne j$};
+\draw[cutI] (11.80,2.94)--(12.36,2.94);
+\draw[cutO] (12.52,2.94)--(13.08,2.94);
+\node[anchor=west,font=\small] at (13.19,2.94) {$[K_{\varepsilon;e_j}]_\Omega$};
+\draw[black!18] (.28,2.52)--(15.12,2.52);
+\node[font=\small] at (3.05,1.27)
+  {$\displaystyle (-1)^{|\mathcal O_2|}\lim_{\varepsilon\downarrow0}
+     \int_{(\mathbb C^2)^2}\!\Omega_1\wedge\Omega_2$};
+\draw[thin] (5.94,2.24)--(5.75,2.24)--(5.75,.28)--(5.94,.28);
+\foreach \x/\j in {7.04/1,9.82/2,12.60/3}{
+  \begin{scope}[shift={(\x,.73)}]
+  \coordinate (a) at (-.66,1.05);
+  \coordinate (b) at (.66,1.05);
+  \coordinate (o) at (0,0);
+  \foreach \u/\v/\i in {a/b/1,a/o/2,b/o/3}{
+    \ifnum\i=\j\relax
+      \ifnum\j=1\relax \draw[cutI] (\u)--(\v);
+      \else \draw[cutO] (\u)--(\v);\fi
+    \else \draw[cutp] (\u)--(\v);\fi}
+  \node[hfv] at (a) {}; \node[hfv] at (b) {}; \node[hfo] at (o) {};
+  \node[font=\scriptsize,above=1pt] at (a) {$\mathcal O_1$};
+  \node[font=\scriptsize,above=1pt] at (b) {$\mathcal O_2$};
+  \node[font=\scriptsize,below=3pt] at (o) {$\mathcal O_3(0)$};
+  \end{scope}}
+\node at (8.43,1.27) {$-$}; \node at (11.21,1.27) {$+$};
+\draw[thin] (13.70,2.24)--(13.89,2.24)--(13.89,.28)--(13.70,.28);
+\draw[thin] (14.08,2.30)--(14.08,.23);
+\node[anchor=west,inner sep=1pt] at (14.09,.29) {$\scriptstyle H(\bar\partial)$};
+\end{tikzpicture}
+\caption{The higher bracket~\eqref{eq-A-28}. For each connected labelled graph $\Gamma$, cut one edge $e_j$ at a time with sign $(-1)^{j-1}$ and apply $W_\Gamma$ in the given edge order. Violet marks a cut at the fixed vertex, orange a cut between integrated vertices. For the triangle in $\{\mathcal O_1,\mathcal O_2,\mathcal O_3\}$ the order is $(12,13,23)$ and the common sign is $(-1)^{2|\mathcal O_1|+|\mathcal O_2|}=(-1)^{|\mathcal O_2|}$.}
+\label{fig-bracket-cuts}
+\end{figure}
 
 For an interaction that satisfies the QME, an $n$-loop term has $n+1$ interaction vertices, and the average over their labels gives $\lim_{\varepsilon\downarrow0}Q_{\mathrm{BV}}\langle\mathcal O\rangle_\varepsilon=\lim_{\varepsilon\downarrow0}\langle\mathbf Q\mathcal O\rangle_\varepsilon$ with (Figure~\ref{fig-higher-bracket-series})
 \begin{equation}\label{eq-1-1}
