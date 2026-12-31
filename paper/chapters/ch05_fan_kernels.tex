@@ -20,35 +20,35 @@ When every interaction vertex is at most cubic, as in all renormalizable $\mathc
 ={}&\int_{\eqref{eq-1-37}}d^{2n}r\,
 \prod_{i=1}^{n-1}\underbrace{r_{2i}
 \left[\sum_{j=1}^{i}\left(\prod_{k=j}^{i-1}r_{2k-1}\right)
-\lambda_{j,+\dot a_i}\right]
-(\lambda_{i+1,+}{}^{\dot a_i}-y_{i+1,i+2,+}{}^{\dot a_i}(r))}_{\text{kernel factor from eliminating vertex }i}\\
+\lambda_{j,\alpha_i}\right]
+(\lambda_{i+1}{}^{\alpha_i}-y_{i+1,i+2}{}^{\alpha_i}(r))}_{\text{kernel factor from eliminating vertex }i}\\
 &\times\underbrace{\left[\sum_{j=1}^{n}
-\left(\prod_{k=j}^{n-1}r_{2k-1}\right)\lambda_{j,+\dot b}\right]
-\lambda_{n+1,+}{}^{\dot b}}_{\text{final triangle factor}}
-\,e^{-\sum_e y_{e,+\dot a}(r)z_e^{+\dot a}}.
+\left(\prod_{k=j}^{n-1}r_{2k-1}\right)\lambda_{j,\beta}\right]
+\lambda_{n+1}{}^{\beta}}_{\text{final triangle factor}}
+\,e^{-\sum_e y_{e,\alpha}(r)z_e^{\alpha}}.
 \end{aligned}
 \end{equation}
 \emph{Every edge current $y_e(r)$ is a polynomial in $r$: along the interaction path,}
 \begin{equation}\label{eq-1-38}
 \begin{aligned}
-y_{n,n+1,+\dot a}
+y_{n,n+1,\alpha}
 &=r_{2n-1}\sum_{j=1}^{n}
-\left(\prod_{k=j}^{n-1}r_{2k-1}\right)\lambda_{j,+\dot a}
--r_{2n}\lambda_{n+1,+\dot a},\\
-y_{i,i+1,+\dot a}
+\left(\prod_{k=j}^{n-1}r_{2k-1}\right)\lambda_{j,\alpha}
+-r_{2n}\lambda_{n+1,\alpha},\\
+y_{i,i+1,\alpha}
 &=r_{2i-1}r_{2i}\sum_{j=1}^{i}
-\left(\prod_{k=j}^{i-1}r_{2k-1}\right)\lambda_{j,+\dot a}\\
-&\quad-(1-r_{2i})\lambda_{i+1,+\dot a}
-+(1-r_{2i})y_{i+1,i+2,+\dot a},\qquad1\le i<n,
+\left(\prod_{k=j}^{i-1}r_{2k-1}\right)\lambda_{j,\alpha}\\
+&\quad-(1-r_{2i})\lambda_{i+1,\alpha}
++(1-r_{2i})y_{i+1,i+2,\alpha},\qquad1\le i<n,
 \end{aligned}
 \end{equation}
 \emph{and on the spokes, by current conservation,}
 \begin{equation}\label{eq-1-39}
 \begin{aligned}
-y_{1,n+2,+\dot a}&=\lambda_{1,+\dot a}-y_{12,+\dot a},\\
-y_{i,n+2,+\dot a}&=\lambda_{i,+\dot a}+y_{i-1,i,+\dot a}-y_{i,i+1,+\dot a},
+y_{1,n+2,\alpha}&=\lambda_{1,\alpha}-y_{12,\alpha},\\
+y_{i,n+2,\alpha}&=\lambda_{i,\alpha}+y_{i-1,i,\alpha}-y_{i,i+1,\alpha},
 \qquad2\le i\le n,\\
-y_{n+1,n+2,+\dot a}&=\lambda_{n+1,+\dot a}+y_{n,n+1,+\dot a}.
+y_{n+1,n+2,\alpha}&=\lambda_{n+1,\alpha}+y_{n,n+1,\alpha}.
 \end{aligned}
 \end{equation}
 \emph{For the source and displacement pattern of $Q_n$ in a renormalizable theory ($\lambda_2=\cdots=\lambda_n=0$, $z_{i,i+1}=0$, and $z_{i,n+2}=-z_i$), the measure factorizes into a single monomial:}
@@ -61,12 +61,12 @@ y_{n+1,n+2,+\dot a}&=\lambda_{n+1,+\dot a}+y_{n,n+1,+\dot a}.
 \int_{\eqref{eq-1-37}}d^{2n}r\,
 \left[\prod_{j=1}^{n-1}r_{2j-1}^{n-j}r_{2j}(1-r_{2j})^{j-1}\right]
 r_{2n}^{n-1}
-e^{\sum_j y_{j,n+2,+\dot a}z_j^{+\dot a}}.
+e^{\sum_j y_{j,n+2,\alpha}z_j^{\alpha}}.
 \end{aligned}
 \end{equation}
 \emph{At zero displacement ($z=0$), this integral evaluates in closed form to}\footnote{For $n=1,2,3$, \eqref{eq-1-42} agrees with the operatope values \cite[Equations (4.20), (4.44), (4.67)]{operatope} (publicly implemented in \cite{LamanLoopstrap}) and with the fan weights of Gui, Wang, and Williams \cite[Sections 4.4--4.6]{GWW}; at $n=1$ it reproduces \cite[Equation (2.48)]{BK}.}
 \begin{equation}\label{eq-1-42}
-\left.\mathcal I_\Gamma(\lambda;0)\right|_{\lambda_{2,+\dot a}=\cdots=\lambda_{n,+\dot a}=0}
+\left.\mathcal I_\Gamma(\lambda;0)\right|_{\lambda_{2,\alpha}=\cdots=\lambda_{n,\alpha}=0}
 =\frac{\langle \lambda_{1},\lambda_{n+1}\rangle^n}{(n!)^3(n+1)},
 \end{equation}
 \emph{and for arbitrary edge displacements at $\lambda_2=\cdots=\lambda_n=0$, every Taylor coefficient is given explicitly by the finite factorial sum~\eqref{eq-fan-full-taylor}.}
@@ -79,14 +79,14 @@ For $n=1$ the graph is a triangle on the vertices $\{1,2,3\}$, with the insertio
 Normalizing the projective resistances by $t_{12}+t_{13}+t_{23}=1$, current conservation at vertices $1,2$ and Kirchhoff's loop law $t_{12}y_{12}+t_{23}y_{23}-t_{13}y_{13}=0$ determine all three edge currents:\footnote{When $\lambda_2=0$, $\lambda_1$ enters at $1$ and exits at $3$ across two parallel branches of resistances $t_{13}$ and $t_{12}+t_{23}$, so branch $1\to2\to3$ carries fraction $t_{13}/(t_{12}+t_{13}+t_{23})=t_{13}$; superposing the symmetric $\lambda_2$ flow gives $y_{12}$.}
 \begin{equation}\label{eq-triangle-current}
 \begin{aligned}
-y_{12,+\dot a}&=t_{13}\lambda_{1,+\dot a}-t_{23}\lambda_{2,+\dot a},\\
-y_{13,+\dot a}&=\lambda_{1,+\dot a}-y_{12,+\dot a},\\
-y_{23,+\dot a}&=\lambda_{2,+\dot a}+y_{12,+\dot a}.
+y_{12,\alpha}&=t_{13}\lambda_{1,\alpha}-t_{23}\lambda_{2,\alpha},\\
+y_{13,\alpha}&=\lambda_{1,\alpha}-y_{12,\alpha},\\
+y_{23,\alpha}&=\lambda_{2,\alpha}+y_{12,\alpha}.
 \end{aligned}
 \end{equation}
 Passing to simplex coordinates $(t_{12},t_{13},t_{23})=(1-r_1-r_2,r_1,r_2)$ on $\Delta^2=\{r_1,r_2>0,\,r_1+r_2<1\}$, taking $T=\{13,23\}$ as the spanning tree in~\eqref{eq-operatope} gives the chord Jacobian
 \begin{equation}\label{b-00267}
--dy_{12,+\dot+}\wedge dy_{12,+\dot-}
+-dy_{12,1}\wedge dy_{12,2}
 =\langle \lambda_{1},\lambda_{2}\rangle\,dr_1\wedge dr_2,
 \end{equation}
 and hence the one-loop triangle kernel
@@ -94,17 +94,17 @@ and hence the one-loop triangle kernel
 \mathcal I_\triangle(\lambda;z)
 =\langle \lambda_{1},\lambda_{2}\rangle
 \int_0^1dr_1\int_0^{1-r_1}dr_2\,
-e^{-\sum_e y_{e,+\dot b}z_e^{+\dot b}}.
+e^{-\sum_e y_{e,\beta}z_e^{\beta}}.
 \end{equation}
-Substituting $y_{13}=\lambda_1-y_{12}$ and $y_{23}=\lambda_2+y_{12}$ regroups the exponent into $-\lambda_{1,+\dot b}z_{13}^{+\dot b}-\lambda_{2,+\dot b}z_{23}^{+\dot b}-(r_1\lambda_1-r_2\lambda_2)_{+\dot b}(z_{12}+z_{23}-z_{13})^{+\dot b}$. Expanding in powers of $r_1,r_2$ and integrating term by term via $\int_{\Delta^2}r_1^ir_2^j\,dr_1\,dr_2=\frac{i!\,j!}{(i+j+2)!}$ cancels $i!\,j!$ and yields the complete displacement expansion~\cite[Eq.~(2.47)]{BK}:
+Substituting $y_{13}=\lambda_1-y_{12}$ and $y_{23}=\lambda_2+y_{12}$ regroups the exponent into $-\lambda_{1,\beta}z_{13}^{\beta}-\lambda_{2,\beta}z_{23}^{\beta}-(r_1\lambda_1-r_2\lambda_2)_{\beta}(z_{12}+z_{23}-z_{13})^{\beta}$. Expanding in powers of $r_1,r_2$ and integrating term by term via $\int_{\Delta^2}r_1^ir_2^j\,dr_1\,dr_2=\frac{i!\,j!}{(i+j+2)!}$ cancels $i!\,j!$ and yields the complete displacement expansion~\cite[Eq.~(2.47)]{BK}:
 \begin{equation}\label{eq-1-46}
 \begin{aligned}
 \mathcal I_\triangle(\lambda;z)
 ={}&\langle \lambda_{1},\lambda_{2}\rangle\,
- e^{-\lambda_{1,+\dot a}z_{13}^{+\dot a}-\lambda_{2,+\dot a}z_{23}^{+\dot a}}\\
+ e^{-\lambda_{1,\alpha}z_{13}^{\alpha}-\lambda_{2,\alpha}z_{23}^{\alpha}}\\
 &\times\sum_{i,j\ge0}
-\frac{[-\lambda_{1,+\dot b}(z_{12}+z_{23}-z_{13})^{+\dot b}]^i
-[\lambda_{2,+\dot c}(z_{12}+z_{23}-z_{13})^{+\dot c}]^j}{(i+j+2)!}.
+\frac{[-\lambda_{1,\beta}(z_{12}+z_{23}-z_{13})^{\beta}]^i
+[\lambda_{2,\rho}(z_{12}+z_{23}-z_{13})^{\rho}]^j}{(i+j+2)!}.
 \end{aligned}
 \end{equation}
 
@@ -118,10 +118,10 @@ Suppose a vertex $v$ has degree two in $\Gamma$, incident only to $vu$ and $vw$.
 Current conservation at $v$ and the total potential drop from $u$ to $w$ give
 \begin{equation}\label{eq-B-series-derivation}
 \begin{aligned}
-y_{vu,+\dot a}+y_{vw,+\dot a}&=\lambda_{v,+\dot a},\\
-\frac{(\bar z_{(u)}-\bar z_{(w)})_{\dot a}}2
-&=-t_{vu}y_{vu,+\dot a}+t_{vw}y_{vw,+\dot a}
-=t_{vw}\lambda_{v,+\dot a}-(t_{vu}+t_{vw})y_{vu,+\dot a}.
+y_{vu,\alpha}+y_{vw,\alpha}&=\lambda_{v,\alpha},\\
+\frac{(\bar z_{(u)}-\bar z_{(w)})_{\alpha}}2
+&=-t_{vu}y_{vu,\alpha}+t_{vw}y_{vw,\alpha}
+=t_{vw}\lambda_{v,\alpha}-(t_{vu}+t_{vw})y_{vu,\alpha}.
 \end{aligned}
 \end{equation}
 Setting $r_j=t_{vw}/(t_{vu}+t_{vw})\in(0,1)$ replaces $(vu,vw)$ by a single directed series edge $u\to w$ with resistance, transferred sources, and reconstructed currents
@@ -129,12 +129,12 @@ Setting $r_j=t_{vw}/(t_{vu}+t_{vw})\in(0,1)$ replaces $(vu,vw)$ by a single dire
 \begin{gathered}
 r_j=\frac{t_{vw}}{t_{vu}+t_{vw}},\qquad
 t_{uw}^{\mathrm{red}}=t_{vu}+t_{vw},\\
-\lambda_{u,+\dot a}^{\mathrm{red}}
-=\lambda_{u,+\dot a}+r_j\lambda_{v,+\dot a},\qquad
-\lambda_{w,+\dot a}^{\mathrm{red}}
-=\lambda_{w,+\dot a}+(1-r_j)\lambda_{v,+\dot a},\\
-y_{vu,+\dot a}=r_j\lambda_{v,+\dot a}-y_{uw,+\dot a}^{\mathrm{red}},\qquad
-y_{vw,+\dot a}=(1-r_j)\lambda_{v,+\dot a}+y_{uw,+\dot a}^{\mathrm{red}}.
+\lambda_{u,\alpha}^{\mathrm{red}}
+=\lambda_{u,\alpha}+r_j\lambda_{v,\alpha},\qquad
+\lambda_{w,\alpha}^{\mathrm{red}}
+=\lambda_{w,\alpha}+(1-r_j)\lambda_{v,\alpha},\\
+y_{vu,\alpha}=r_j\lambda_{v,\alpha}-y_{uw,\alpha}^{\mathrm{red}},\qquad
+y_{vw,\alpha}=(1-r_j)\lambda_{v,\alpha}+y_{uw,\alpha}^{\mathrm{red}}.
 \end{gathered}
 \end{equation}
 
@@ -142,19 +142,19 @@ y_{vw,+\dot a}=(1-r_j)\lambda_{v,+\dot a}+y_{uw,+\dot a}^{\mathrm{red}}.
 
 When series elimination (or star--triangle reduction in Section~\ref{sec-forests}) produces $q>1$ parallel edges between $u$ and $w$, orient all $q$ branches $u\to w$ ($j=1,\ldots,q$). Sharing the same potential drop, their conductances add:
 \begin{equation}\label{eq-B-parallel-derivation}
-t_{uw}^{(j)}y_{uw,+\dot a}^{(j)}
-=\frac{(\bar z_{(u)}-\bar z_{(w)})_{\dot a}}2,\qquad
-y_{uw,+\dot a}^{\mathrm{red}}
-=\sum_{j=1}^q y_{uw,+\dot a}^{(j)}
+t_{uw}^{(j)}y_{uw,\alpha}^{(j)}
+=\frac{(\bar z_{(u)}-\bar z_{(w)})_{\alpha}}2,\qquad
+y_{uw,\alpha}^{\mathrm{red}}
+=\sum_{j=1}^q y_{uw,\alpha}^{(j)}
 =\left(\sum_{j=1}^q\frac1{t_{uw}^{(j)}}\right)
-\frac{(\bar z_{(u)}-\bar z_{(w)})_{\dot a}}2,
+\frac{(\bar z_{(u)}-\bar z_{(w)})_{\alpha}}2,
 \end{equation}
 giving the merged resistance and current-division fractions
 \begin{equation}\label{eq-1-63}
 \begin{gathered}
 \frac1{t_{uw}^{\mathrm{red}}}=\sum_{j=1}^q\frac1{t_{uw}^{(j)}},\qquad
 r_j=\frac{t_{uw}^{\mathrm{red}}}{t_{uw}^{(j)}},\qquad\sum_{j=1}^q r_j=1,\qquad
-y_{uw,+\dot a}^{(j)}=r_jy_{uw,+\dot a}^{\mathrm{red}}.
+y_{uw,\alpha}^{(j)}=r_jy_{uw,\alpha}^{\mathrm{red}}.
 \end{gathered}
 \end{equation}
 
@@ -175,16 +175,16 @@ z_e^{\mathrm{red}}=z_e\quad(e\ne uw),
 \begin{aligned}
 \mathcal I_\Gamma(\lambda;z)
 ={}&\int_0^1dr_1\int_0^1dr_2\,
-e^{-\lambda_{v,+\dot a}(r_1z_{vu}+(1-r_1)z_{vw})^{+\dot a}}
-\underbrace{r_2\lambda_{v,+\dot a}\left(-\epsilon^{\dot a\dot b}
-\frac{\partial}{\partial z_{uw}^{\mathrm{red},+\dot b}}\right)}_{\text{local current Jacobian}}
+e^{-\lambda_{v,\alpha}(r_1z_{vu}+(1-r_1)z_{vw})^{\alpha}}
+\underbrace{r_2\lambda_{v,\alpha}\left(-\epsilon^{\alpha\beta}
+\frac{\partial}{\partial z_{uw}^{\mathrm{red},\beta}}\right)}_{\text{local current Jacobian}}
 \mathcal I_{\Gamma^{\mathrm{red}}}
 (\lambda^{\mathrm{red}};z^{\mathrm{red}})\\[4pt]
 ={}&\int_0^1dr_1\int_0^1dr_2
 \int_{\substack{y^{\mathrm{red}}\in\Delta_{\Gamma^{\mathrm{red}}}\\
 \sum_{e:e(0)=v'}y_e^{\mathrm{red}}-\sum_{e:e(1)=v'}y_e^{\mathrm{red}}=\lambda_{v'}^{\mathrm{red}}}}
 r_2\langle \lambda_{v},y_{uw}^{\mathrm{red}}\rangle\\
-&\qquad\times e^{-\sum_{e\in I}y_{e,+\dot b}z_e^{+\dot b}}
+&\qquad\times e^{-\sum_{e\in I}y_{e,\beta}z_e^{\beta}}
 \bigwedge_{e\in I^{\mathrm{red}}\setminus T^{\mathrm{red}}}(-d^2y_e^{\mathrm{red}}),
 \end{aligned}
 \end{equation}
@@ -199,30 +199,30 @@ y_{vw}=\lambda_v-y_{vu},
 \end{equation}
 so the displacement pairing splits into
 \begin{equation*}
-\sum_{e\in I}y_{e,+\dot a}z_e^{+\dot a}
-=\lambda_{v,+\dot a}(r_1z_{vu}+(1-r_1)z_{vw})^{+\dot a}
+\sum_{e\in I}y_{e,\alpha}z_e^{\alpha}
+=\lambda_{v,\alpha}(r_1z_{vu}+(1-r_1)z_{vw})^{\alpha}
 +\sum_{e\in I^{\mathrm{red}}}
-y_{e,+\dot a}^{\mathrm{red}}z_e^{\mathrm{red},+\dot a}.
+y_{e,\alpha}^{\mathrm{red}}z_e^{\mathrm{red},\alpha}.
 \end{equation*}
-Lift the spanning tree $T^{\mathrm{red}}\ni uw$ of $\Gamma^{\mathrm{red}}$ to $T=T^{\mathrm{red}}\cup\{vw\}$ of $\Gamma$, so $vu\notin T$ is the eliminated chord. At fixed external sources $\lambda$, Kirchhoff conservation makes $d(y_{uw,+\dot a}^{\mathrm{red}}-r_1\lambda_{v,+\dot a})$ a linear combination of the retained chord differentials $\{dy_e^{\mathrm{red}}:e\in I^{\mathrm{red}}\setminus T^{\mathrm{red}}\}$; writing $\equiv$ for equality modulo those differentials,
+Lift the spanning tree $T^{\mathrm{red}}\ni uw$ of $\Gamma^{\mathrm{red}}$ to $T=T^{\mathrm{red}}\cup\{vw\}$ of $\Gamma$, so $vu\notin T$ is the eliminated chord. At fixed external sources $\lambda$, Kirchhoff conservation makes $d(y_{uw,\alpha}^{\mathrm{red}}-r_1\lambda_{v,\alpha})$ a linear combination of the retained chord differentials $\{dy_e^{\mathrm{red}}:e\in I^{\mathrm{red}}\setminus T^{\mathrm{red}}\}$; writing $\equiv$ for equality modulo those differentials,
 \begin{equation*}
 \begin{aligned}
-dy_{vu,+\dot a}
-&=r_2\lambda_{v,+\dot a}dr_1+y_{uw,+\dot a}^{\mathrm{red}}dr_2
--(1-r_2)d\!\left(y_{uw,+\dot a}^{\mathrm{red}}-r_1\lambda_{v,+\dot a}\right)\\
-&\equiv r_2\lambda_{v,+\dot a}dr_1+y_{uw,+\dot a}^{\mathrm{red}}dr_2,\\
--dy_{vu,+\dot+}\wedge dy_{vu,+\dot-}
+dy_{vu,\alpha}
+&=r_2\lambda_{v,\alpha}dr_1+y_{uw,\alpha}^{\mathrm{red}}dr_2
+-(1-r_2)d\!\left(y_{uw,\alpha}^{\mathrm{red}}-r_1\lambda_{v,\alpha}\right)\\
+&\equiv r_2\lambda_{v,\alpha}dr_1+y_{uw,\alpha}^{\mathrm{red}}dr_2,\\
+-dy_{vu,1}\wedge dy_{vu,2}
 &\equiv -r_2\langle \lambda_{v},y_{uw}^{\mathrm{red}}\rangle
  dr_1\wedge dr_2.
 \end{aligned}
 \end{equation*}
-Since the inverse resistance map $t_{vu}=(1-r_1)t_{uw}^{\mathrm{red}}/(1-r_2)$, $t_{vw}=r_1t_{uw}^{\mathrm{red}}/(1-r_2)$, $t_{uw}=t_{uw}^{\mathrm{red}}/r_2$ reverses orientation,\footnote{Explicitly, $d(t_{vu}/t_{uw})\wedge d(t_{vw}/t_{uw})=-\frac{r_2}{(1-r_2)^3}\,dr_1\wedge dr_2$, cancelling the minus sign in $-dy_{vu,+\dot+}\wedge dy_{vu,+\dot-}$ on $(0,1)^2$.} the oriented integral over $0<r_1,r_2<1$ acquires $+r_2\langle \lambda_{v},y_{uw}^{\mathrm{red}}\rangle\,dr_1\wedge dr_2$. Finally,
+Since the inverse resistance map $t_{vu}=(1-r_1)t_{uw}^{\mathrm{red}}/(1-r_2)$, $t_{vw}=r_1t_{uw}^{\mathrm{red}}/(1-r_2)$, $t_{uw}=t_{uw}^{\mathrm{red}}/r_2$ reverses orientation,\footnote{Explicitly, $d(t_{vu}/t_{uw})\wedge d(t_{vw}/t_{uw})=-\frac{r_2}{(1-r_2)^3}\,dr_1\wedge dr_2$, cancelling the minus sign in $-dy_{vu,1}\wedge dy_{vu,2}$ on $(0,1)^2$.} the oriented integral over $0<r_1,r_2<1$ acquires $+r_2\langle \lambda_{v},y_{uw}^{\mathrm{red}}\rangle\,dr_1\wedge dr_2$. Finally,
 \begin{equation*}
-\lambda_{v,+\dot a}\left(-\epsilon^{\dot a\dot b}
-\frac{\partial}{\partial z_{uw}^{\mathrm{red},+\dot b}}\right)
-e^{-\sum_{e\in I^{\mathrm{red}}}y_{e,+\dot c}^{\mathrm{red}}z_e^{\mathrm{red},+\dot c}}
+\lambda_{v,\alpha}\left(-\epsilon^{\alpha\beta}
+\frac{\partial}{\partial z_{uw}^{\mathrm{red},\beta}}\right)
+e^{-\sum_{e\in I^{\mathrm{red}}}y_{e,\rho}^{\mathrm{red}}z_e^{\mathrm{red},\rho}}
 =\langle \lambda_{v},y_{uw}^{\mathrm{red}}\rangle
-e^{-\sum_{e\in I^{\mathrm{red}}}y_{e,+\dot c}^{\mathrm{red}}z_e^{\mathrm{red},+\dot c}},
+e^{-\sum_{e\in I^{\mathrm{red}}}y_{e,\rho}^{\mathrm{red}}z_e^{\mathrm{red},\rho}},
 \end{equation*}
 proving both lines of~\eqref{eq-kernel-series-parallel}.~\hfill\qedsymbol
 \end{proofbox}
@@ -244,32 +244,32 @@ t_{i+1,n+2}^{\mathrm{red}}
 \emph{eliminating vertex $i$ via Theorem~\ref{b-01142} transfers its source to $i+1$ and $n+2$,}
 \begin{equation}\label{eq-fan-source-transfer}
 \begin{aligned}
-\lambda_{i+1,+\dot a}^{\mathrm{red}}
-&=\lambda_{i+1,+\dot a}+r_{2i-1}\lambda_{i,+\dot a}^{\mathrm{red}},\\
-\left.\lambda_{n+2,+\dot a}^{\mathrm{red}}\right|_{\text{after }i}
-&=\lambda_{n+2,+\dot a}
+\lambda_{i+1,\alpha}^{\mathrm{red}}
+&=\lambda_{i+1,\alpha}+r_{2i-1}\lambda_{i,\alpha}^{\mathrm{red}},\\
+\left.\lambda_{n+2,\alpha}^{\mathrm{red}}\right|_{\text{after }i}
+&=\lambda_{n+2,\alpha}
 +\sum_{{1\le j\le i}}
-(1-r_{2j-1})\lambda_{j,+\dot a}^{\mathrm{red}},
+(1-r_{2j-1})\lambda_{j,\alpha}^{\mathrm{red}},
 \end{aligned}
 \end{equation}
 \emph{reconstructs the stage-$i$ currents backward from $y_{i+1,i+2}$ by}
 \begin{equation}\label{eq-fan-step-currents}
 \begin{aligned}
-y_{i+1,n+2,+\dot a}^{\mathrm{red}}
-&=\lambda_{i+1,+\dot a}^{\mathrm{red}}-y_{i+1,i+2,+\dot a},\\
-y_{i,i+1,+\dot a}
-&=r_{2i-1}\lambda_{i,+\dot a}^{\mathrm{red}}
--(1-r_{2i})y_{i+1,n+2,+\dot a}^{\mathrm{red}},\\
-y_{i,n+2,+\dot a}^{\mathrm{red}}
-&=\lambda_{i,+\dot a}^{\mathrm{red}}-y_{i,i+1,+\dot a},\qquad
-y_{i+1,n+2,+\dot a}=r_{2i}y_{i+1,n+2,+\dot a}^{\mathrm{red}},
+y_{i+1,n+2,\alpha}^{\mathrm{red}}
+&=\lambda_{i+1,\alpha}^{\mathrm{red}}-y_{i+1,i+2,\alpha},\\
+y_{i,i+1,\alpha}
+&=r_{2i-1}\lambda_{i,\alpha}^{\mathrm{red}}
+-(1-r_{2i})y_{i+1,n+2,\alpha}^{\mathrm{red}},\\
+y_{i,n+2,\alpha}^{\mathrm{red}}
+&=\lambda_{i,\alpha}^{\mathrm{red}}-y_{i,i+1,\alpha},\qquad
+y_{i+1,n+2,\alpha}=r_{2i}y_{i+1,n+2,\alpha}^{\mathrm{red}},
 \end{aligned}
 \end{equation}
 \emph{and multiplies the current integrand by the local Jacobian factor}
 \begin{equation}\label{b-00282}
 r_{2i}\langle \lambda_{i}^{\mathrm{red}},y_{i+1,n+2}^{\mathrm{red}}\rangle
-=r_{2i}\lambda_{i,+\dot a}^{\mathrm{red}}
-\bigl(\lambda_{i+1,+}{}^{\dot a}-y_{i+1,i+2,+}{}^{\dot a}\bigr).
+=r_{2i}\lambda_{i,\alpha}^{\mathrm{red}}
+\bigl(\lambda_{i+1}{}^{\alpha}-y_{i+1,i+2}{}^{\alpha}\bigr).
 \end{equation}
 
 \begin{proofbox}
@@ -297,21 +297,21 @@ Iterating Proposition~\ref{prop-fan-step} for $i=1,\ldots,n-1$ reduces the $n$-l
 \begin{proofbox}
 \textbf{Proof of Theorem~\ref{thm-fan-kernel} (equations~\eqref{eq-1-40}--\eqref{eq-1-39}).} Solving the forward source recurrence~\eqref{eq-fan-source-transfer} (with empty products equal to $1$) gives
 \begin{equation}\label{eq-B-fan-first-cycle}
-\lambda_{i,+\dot a}^{\mathrm{red}}
+\lambda_{i,\alpha}^{\mathrm{red}}
 =\sum_{{1\le j\le i}}
-\left(\prod_{k=j}^{i-1}r_{2k-1}\right)\lambda_{j,+\dot a},
+\left(\prod_{k=j}^{i-1}r_{2k-1}\right)\lambda_{j,\alpha},
 \qquad 1\le i\le n.
 \end{equation}
 On the final triangle $\{n,n+1,n+2\}$ in simplex coordinates $(r_{2n-1},r_{2n})\in\Delta^2$, equation~\eqref{eq-triangle-current} determines $y_{n,n+1}$ and initiates the backward recurrence from~\eqref{eq-fan-step-currents}:
 \begin{equation}\label{eq-B-fan-general-fractions}
 \begin{aligned}
-y_{n,n+1,+\dot a}
-&=r_{2n-1}\lambda_{n,+\dot a}^{\mathrm{red}}
--r_{2n}\lambda_{n+1,+\dot a},\\
-y_{i,i+1,+\dot a}
-&=r_{2i-1}r_{2i}\lambda_{i,+\dot a}^{\mathrm{red}}
--(1-r_{2i})\lambda_{i+1,+\dot a}
-+(1-r_{2i})y_{i+1,i+2,+\dot a},
+y_{n,n+1,\alpha}
+&=r_{2n-1}\lambda_{n,\alpha}^{\mathrm{red}}
+-r_{2n}\lambda_{n+1,\alpha},\\
+y_{i,i+1,\alpha}
+&=r_{2i-1}r_{2i}\lambda_{i,\alpha}^{\mathrm{red}}
+-(1-r_{2i})\lambda_{i+1,\alpha}
++(1-r_{2i})y_{i+1,i+2,\alpha},
 \qquad i=n-1,\ldots,1,
 \end{aligned}
 \end{equation}
@@ -323,9 +323,9 @@ which establishes~\eqref{eq-1-38} (and~\eqref{eq-1-39} by vertex conservation). 
 \int_{\substack{y^{\mathrm{red}}\in\Delta_\triangle\\
 \text{current conservation at }\lambda^{\mathrm{red}}}}
 \prod_{i=1}^{n-1}
-\left(r_{2i}\lambda_{i,+\dot a_i}^{\mathrm{red}}
-y_{i+1,n+2,+}^{\mathrm{red}}{}^{\dot a_i}\right)\\
-&\qquad\times e^{-\sum_{e\in I}y_{e,+\dot b}(r)z_e^{+\dot b}}
+\left(r_{2i}\lambda_{i,\alpha_i}^{\mathrm{red}}
+y_{i+1,n+2,+}^{\mathrm{red}}{}^{\alpha_i}\right)\\
+&\qquad\times e^{-\sum_{e\in I}y_{e,\beta}(r)z_e^{\beta}}
 \,(-d^2y_{n,n+1}),
 \end{aligned}
 \end{equation}
@@ -344,9 +344,9 @@ We now specialize Theorem~\ref{thm-fan-kernel} to $\lambda_2=\cdots=\lambda_n=0$
 
 In~\eqref{eq-1-41}, the spoke-displacement exponent translates the two endpoint output fields: substituting~\eqref{eq-1-38}--\eqref{eq-1-39} gives
 \begin{equation}\label{eq-fan-output-translation}
-\sum_{j=1}^{n+1}y_{j,n+2,+\dot a}(r)z_j^{+\dot a}
-=\lambda_{1,+\dot a}z_{(1)}^{+\dot a}(r,\{z_j\})
-+\lambda_{n+1,+\dot a}z_{(n+1)}^{+\dot a}(r,\{z_j\}),
+\sum_{j=1}^{n+1}y_{j,n+2,\alpha}(r)z_j^{\alpha}
+=\lambda_{1,\alpha}z_{(1)}^{\alpha}(r,\{z_j\})
++\lambda_{n+1,\alpha}z_{(n+1)}^{\alpha}(r,\{z_j\}),
 \end{equation}
 where $z_{(1)}(r,\{z_j\})$ and $z_{(n+1)}(r,\{z_j\})$ are the polynomials in~\eqref{eq-sum-N4-points}.
 
@@ -369,12 +369,12 @@ In particular, at zero displacement ($z=0$), integrating~\eqref{eq-1-41} via~\eq
 \end{aligned}
 \end{equation*}
 
-More generally, keeping arbitrary displacements $(z_{i,i+1},z_{j,n+2})$ on all $2n+1$ edges at $\lambda_2=\cdots=\lambda_n=0$, spoke conservation~\eqref{eq-1-39} rewrites the exponent $-\sum_{e\in I}y_{e,+\dot b}z_e^{+\dot b}$ in terms of the path currents $y_{i,i+1}$ and cycle combinations $(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})$:
+More generally, keeping arbitrary displacements $(z_{i,i+1},z_{j,n+2})$ on all $2n+1$ edges at $\lambda_2=\cdots=\lambda_n=0$, spoke conservation~\eqref{eq-1-39} rewrites the exponent $-\sum_{e\in I}y_{e,\beta}z_e^{\beta}$ in terms of the path currents $y_{i,i+1}$ and cycle combinations $(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})$:
 \begin{equation*}
--\sum_{e\in I}y_{e,+\dot b}z_e^{+\dot b}
-=-\lambda_{1,+\dot b}z_{1,n+2}^{+\dot b}
--\lambda_{n+1,+\dot b}z_{n+1,n+2}^{+\dot b}
--\sum_{i=1}^n y_{i,i+1,+\dot b}(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{+\dot b}.
+-\sum_{e\in I}y_{e,\beta}z_e^{\beta}
+=-\lambda_{1,\beta}z_{1,n+2}^{\beta}
+-\lambda_{n+1,\beta}z_{n+1,n+2}^{\beta}
+-\sum_{i=1}^n y_{i,i+1,\beta}(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{\beta}.
 \end{equation*}
 By~\eqref{eq-1-38}, each $y_{i,i+1}$ is a sum of $n-i+1$ positive $\lambda_1$ monomials (indexed by $k=i,\ldots,n$) and one negative $\lambda_{n+1}$ monomial. Expanding the exponential with multinomial exponents $r_0,s_0\ge0$, $r_{ik}\ge0$ ($1\le i\le k\le n$), and $s_i\ge0$ ($1\le i\le n$) at total derivative degree $m$, and integrating each factored $(r_1,\ldots,r_{2n})$ Beta/simplex integrand via~\eqref{eq-1-44}, gives the Taylor expansion to all orders:
 \begin{equation}\label{eq-fan-full-taylor}
@@ -386,16 +386,16 @@ By~\eqref{eq-1-38}, each $y_{i,i+1}$ is a sum of $n-i+1$ positive $\lambda_1$ mo
 \sum_{\substack{r_0,s_0,r_{ik},s_i\ge0\\
 r_0+s_0+\sum_{i=1}^ns_i+\sum_{k=1}^n\sum_{i=1}^kr_{ik}=m}}\\
 &\quad\times
-\frac{[-\lambda_{1,+\dot b}z_{1,n+2}^{+\dot b}]^{r_0}
-[-\lambda_{n+1,+\dot c}z_{n+1,n+2}^{+\dot c}]^{s_0}}
+\frac{[-\lambda_{1,\beta}z_{1,n+2}^{\beta}]^{r_0}
+[-\lambda_{n+1,\rho}z_{n+1,n+2}^{\rho}]^{s_0}}
 {r_0!s_0!}\\
 &\quad\times\prod_{1\le i\le k\le n}
-\frac{\left[-\lambda_{1,+\dot d}
-(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{+\dot d}\right]^{r_{ik}}}
+\frac{\left[-\lambda_{1,\sigma}
+(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{\sigma}\right]^{r_{ik}}}
 {r_{ik}!}\\
 &\quad\times\prod_{i=1}^n
-\frac{\left[\lambda_{n+1,+\dot e}
-(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{+\dot e}\right]^{s_i}}
+\frac{\left[\lambda_{n+1,\tau}
+(z_{i,i+1}+z_{i+1,n+2}-z_{i,n+2})^{\tau}\right]^{s_i}}
 {s_i!}\\
 &\quad\times
 \frac{\left(\sum_{i=1}^nr_{in}\right)!
@@ -425,14 +425,14 @@ whose $m=0$ term ($r_0=s_0=r_{ik}=s_i=0$) reproduces~\eqref{eq-1-42}.
 \chg{\left.\mathcal I_\Gamma(\lambda;z)\right|_{\substack{\lambda_2=\cdots=\lambda_n=0\\z_{i,i+1}=0,\ z_{j,n+2}=-z_j}}
 =\langle \lambda_{1},\lambda_{n+1}\rangle^n
 \int_{\mathcal C_n}d^na\,d^nb\,
-\exp\!\Bigl[\sum_{j=1}^{n+1}\bigl(a_j\lambda_{1,+\dot b}+b_j\lambda_{n+1,+\dot b}\bigr)z_j^{+\dot b}\Bigr].}
+\exp\!\Bigl[\sum_{j=1}^{n+1}\bigl(a_j\lambda_{1,\beta}+b_j\lambda_{n+1,\beta}\bigr)z_j^{\beta}\Bigr].}
 \end{equation}
 \chg{\emph{At $z=0$ the $(n+1)!$ orderings of the ratios $a_j/b_j$ partition $\Delta^n\times\Delta^n$ into equal volumes, giving $\operatorname{vol}\mathcal C_n=1/[(n!)^2(n+1)!]=1/[(n!)^3(n+1)]$ in agreement with~\eqref{eq-1-42}, while the first spoke-displacement derivative for every $1\le j\le n+1$ is}}
 \begin{equation}\label{eq-fan-first-moment}
-\chg{\left.\frac{\partial}{\partial z_j^{+\dot b}}
+\chg{\left.\frac{\partial}{\partial z_j^{\beta}}
 \Bigl(\left.\mathcal I_\Gamma(\lambda;z)\right|_{\substack{\lambda_2=\cdots=\lambda_n=0\\z_{i,i+1}=0,\ z_{k,n+2}=-z_k}}\Bigr)\right|_{z=0}
 =\frac{2\langle \lambda_{1},\lambda_{n+1}\rangle^n}{(n!)^3(n+1)^2(n+2)}
-\bigl[(n+2-j)\lambda_{1,+\dot b}+j\lambda_{n+1,+\dot b}\bigr].}
+\bigl[(n+2-j)\lambda_{1,\beta}+j\lambda_{n+1,\beta}\bigr].}
 \end{equation}
 
 \begin{figure}[ht!]
@@ -463,6 +463,6 @@ d^na\,d^nb=\prod_{j=2}^{n}\frac{b_j}{B_j}\,\prod_{j=1}^{n}L_j\,\prod_{j=2}^{n}B_
 =\Bigl[\prod_{j=1}^{n-1}r_{2j-1}^{n-j}r_{2j}(1-r_{2j})^{j-1}\Bigr]r_{2n}^{n-1}\,d^{2n}r,
 \end{gathered}
 \end{equation*}
-where the three factors are the triangular Jacobians of $(a_2,\ldots,a_{n+1})$ in $(L_2,\ldots,L_{n+1})$ at fixed $b$ (diagonal $\partial a_j/\partial L_j=b_j/B_j$, with $d^na=da_2\cdots da_{n+1}$), of $(L_2,\ldots,L_{n+1})$ in $(r_1,r_3,\ldots,r_{2n-1})$, and of $(B_1,\ldots,B_n)$ in $(r_2,r_4,\ldots,r_{2n})$, on which alone $B$ depends. This matches the density of~\eqref{eq-1-41}, whose exponent is $\lambda_{1,+\dot b}z_{(1)}^{+\dot b}+\lambda_{n+1,+\dot b}z_{(n+1)}^{+\dot b}$ by~\eqref{eq-fan-output-translation}, proving~\eqref{rev-s57-eq2}. Simultaneous permutations of $(a_j,b_j)$ preserve $d^na\,d^nb$ and permute the $(n+1)!$ ratio orderings, so $\operatorname{vol}\mathcal C_n=(n!)^{-2}/(n+1)!$. Finally, realizing $(a,b)\in\Delta^n\times\Delta^n$ uniformly by $a_k=X_k/\sum_m X_m$ and $b_k=Y_k/\sum_m Y_m$ for independent unit exponential variables $X_k,Y_k$, the sums $S_k=X_k+Y_k\sim\operatorname{Gamma}(2,1)$ are independent of the uniform ratios $U_k=X_k/(X_k+Y_k)\sim\operatorname{Unif}(0,1)$, and $a_1/b_1>\cdots>a_{n+1}/b_{n+1}$ is $U_1>\cdots>U_{n+1}$; since $\sum_m X_m\sim\operatorname{Gamma}(n+1,1)$ is independent of $a$, conditioning on $U_1>\cdots>U_{n+1}$ gives $(n+1)\mathbb E[a_j\mid\mathcal C_n]=\mathbb E[S_jU_j\mid U_1>\cdots>U_{n+1}]=2(n+2-j)/(n+2)$ and similarly $(n+1)\mathbb E[b_j\mid\mathcal C_n]=2j/(n+2)$, which multiplied by $\operatorname{vol}\mathcal C_n$ yields~\eqref{eq-fan-first-moment}.\hfill\qedsymbol
+where the three factors are the triangular Jacobians of $(a_2,\ldots,a_{n+1})$ in $(L_2,\ldots,L_{n+1})$ at fixed $b$ (diagonal $\partial a_j/\partial L_j=b_j/B_j$, with $d^na=da_2\cdots da_{n+1}$), of $(L_2,\ldots,L_{n+1})$ in $(r_1,r_3,\ldots,r_{2n-1})$, and of $(B_1,\ldots,B_n)$ in $(r_2,r_4,\ldots,r_{2n})$, on which alone $B$ depends. This matches the density of~\eqref{eq-1-41}, whose exponent is $\lambda_{1,\beta}z_{(1)}^{\beta}+\lambda_{n+1,\beta}z_{(n+1)}^{\beta}$ by~\eqref{eq-fan-output-translation}, proving~\eqref{rev-s57-eq2}. Simultaneous permutations of $(a_j,b_j)$ preserve $d^na\,d^nb$ and permute the $(n+1)!$ ratio orderings, so $\operatorname{vol}\mathcal C_n=(n!)^{-2}/(n+1)!$. Finally, realizing $(a,b)\in\Delta^n\times\Delta^n$ uniformly by $a_k=X_k/\sum_m X_m$ and $b_k=Y_k/\sum_m Y_m$ for independent unit exponential variables $X_k,Y_k$, the sums $S_k=X_k+Y_k\sim\operatorname{Gamma}(2,1)$ are independent of the uniform ratios $U_k=X_k/(X_k+Y_k)\sim\operatorname{Unif}(0,1)$, and $a_1/b_1>\cdots>a_{n+1}/b_{n+1}$ is $U_1>\cdots>U_{n+1}$; since $\sum_m X_m\sim\operatorname{Gamma}(n+1,1)$ is independent of $a$, conditioning on $U_1>\cdots>U_{n+1}$ gives $(n+1)\mathbb E[a_j\mid\mathcal C_n]=\mathbb E[S_jU_j\mid U_1>\cdots>U_{n+1}]=2(n+2-j)/(n+2)$ and similarly $(n+1)\mathbb E[b_j\mid\mathcal C_n]=2j/(n+2)$, which multiplied by $\operatorname{vol}\mathcal C_n$ yields~\eqref{eq-fan-first-moment}.\hfill\qedsymbol
 \end{v3proofbox}
 

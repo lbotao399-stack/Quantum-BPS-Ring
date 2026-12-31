@@ -22,7 +22,7 @@
   cutI/.style={line width=1.6pt,draw=orange!85!black,cutmark},cutO/.style={line width=1.6pt,draw=violet!80!black,cutmark},
   hfprop/.style={line width=.7pt,draw=black!85,postaction={decorate},decoration={markings,mark=at position .58 with {\arrow{Stealth[length=2mm,width=1.5mm]}}}},
   hfheat/.style={line width=1.6pt,draw=black,cutmark},
-  hfout/.style={line width=.7pt,draw=teal!55!black,-{Stealth[length=2mm,width=1.5mm]}},
+  hfout/.style={line width=.7pt,draw=blue!55!black,-{Stealth[length=2mm,width=1.5mm]}},
   hfv/.style={circle,fill=black,inner sep=1.6pt},hfo/.style={rectangle,draw,fill=white,inner sep=2.6pt,line width=.6pt},
   cutv/.style={circle,fill=black,inner sep=1.4pt},cuto/.style={rectangle,draw,fill=white,inner sep=2.3pt}}
 \newcommand{\bbtri}[4]{\begin{scope}[xshift=#1]
@@ -30,7 +30,7 @@
   \draw[#2] (a)--(b); \draw[#3] (a)--(o); \draw[#4] (b)--(o);
   \draw[hfout] (a)--++(-.42,.6); \draw[hfout] (b)--++(.42,.6);
   \node[hfv] at (a) {}; \node[hfv] at (b) {}; \node[hfo] at (o) {};
-  \node[font=\scriptsize,teal!45!black] at (-1.55,2.33) {$b$}; \node[font=\scriptsize,teal!45!black] at (1.55,2.33) {$c$};
+  \node[font=\scriptsize,blue!45!black] at (-1.55,2.33) {$b$}; \node[font=\scriptsize,blue!45!black] at (1.55,2.33) {$c$};
   \node[font=\scriptsize,anchor=east] at (-1.1,1.4) {$z_{(1)}$}; \node[font=\scriptsize,anchor=west] at (1.1,1.4) {$z_{(2)}$};
   \node[font=\scriptsize] at (0,-.38) {$bb\,(0)$};
   \node[font=\tiny,black!60] at (-.62,1.68) {$c$}; \node[font=\tiny,black!60] at (.62,1.68) {$b$};
@@ -69,7 +69,7 @@
   \draw[parr] (.79,.1) arc (0:290:.13);}}
 \newcommand{\pictConductance}{\tikz[pict]{\node[pdot] (u) at (0,0) {}; \node[pdot] (w) at (1.1,0) {}; \draw (u)--node[pR]{}(w); \node at (.55,.24) {$1/t_e$};}}
 \newcommand{\pictInsert}{\tikz[pict]{\draw (0,0)--(1.3,0); \node[pR] at (.42,0) {};
-  \draw[blue!65!black,line width=.9pt,-{Stealth[length=1.5mm,width=1.2mm]}] (.78,.12)--(1.24,.12); \node[blue!65!black] at (1.0,.31) {$y_{e,+\dot a}$};}}
+  \draw[blue!65!black,line width=.9pt,-{Stealth[length=1.5mm,width=1.2mm]}] (.78,.12)--(1.24,.12); \node[blue!65!black] at (1.0,.31) {$y_{e,\alpha}$};}}
 \newcommand{\pictLaman}{\tikz[pict]{\draw[dashed,fill=black!6] (.65,.08) ellipse (.95 and .5);
   \node[pdot] (a) at (0,-.18) {}; \node[pdot] (b) at (1.3,-.18) {}; \node[pdot] (c) at (.65,.42) {};
   \draw (a)--node[pR,minimum width=3.4mm,minimum height=1.3mm]{}(b)--node[pR,minimum width=3.4mm,minimum height=1.3mm]{}(c)--node[pR,minimum width=3.4mm,minimum height=1.3mm]{}(a);

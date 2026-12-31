@@ -20,53 +20,53 @@ For the superfield action~\eqref{eq-A-15}, at two loops ($|V|=4$ with interactio
 \label{fig-two-loop-product}
 \end{figure}
 
-All three two-loop topologies reduce via series--parallel moves to fan-type integrals with independent external momenta at both interactions and $A$: in~\eqref{eq-product2A} below, the first integral (carrying $1/2!=1/2$ from exchanging $1\leftrightarrow2$) is $\Gamma_{\mathrm{fan}}$ with two surviving output superfields $C^X(z_{(1)},\theta^{(1)})$ and $C^U(z_{(2)},\theta^{(2)})$, while the second and third integrals (where the two labellings $1\leftrightarrow2$ double $1/2!$ to $1$) are the asymmetric graphs $\Gamma_A$ and $\Gamma_B$ leaving a single twice-differentiated superfield $C^X(z_{(1)},\theta)$. Writing $\partial_1,\partial_2,\partial_3$ for holomorphic derivatives acting on $C^X(z_{(1)})$, $C^U(z_{(2)})$, and the uncontracted letters of $A(z_{(3)})$ respectively before setting $z_{(1)}=z_{(2)}=z_{(3)}=z$, the complete two-loop product is
+All three two-loop topologies reduce via series--parallel moves to fan-type integrals with independent external momenta at both interactions and $A$: in~\eqref{eq-product2A} below, the first integral (carrying $1/2!=1/2$ from exchanging $1\leftrightarrow2$) is $\Gamma_{\mathrm{fan}}$ with two surviving output superfields $C^X(z_{(1)},\theta^{(1)})$ and $C^U(z_{(2)},\theta^{(2)})$, while the second and third integrals (where the two labellings $1\leftrightarrow2$ double $1/2!$ to $1$) are the asymmetric graphs $\Gamma_A$ and $\Gamma_B$ leaving a single twice-differentiated superfield $C^X(z_{(1)},\theta)$. Writing $\partial_{(1)},\partial_{(2)},\partial_{(3)}$ for holomorphic derivatives acting on $C^X(z_{(1)})$, $C^U(z_{(2)})$, and the uncontracted letters of $A(z_{(3)})$ respectively before setting $z_{(1)}=z_{(2)}=z_{(3)}=z$, the complete two-loop product is
 \begin{align}
 &(A\star B)_{\mathrm{2\text{-}loop}}(z)=\frac{\hbar^2}{2}\{\mathcal I,\mathcal I,A,B\}^{\gamma,0}(z)\notag\\*
-&=\frac{\hbar^2}{2(32\pi^2)^2}C_X{}^{YZ}C_U{}^{VW}
+&=\frac{\hbar^2}{2(8\pi^2)^2}C_X{}^{YZ}C_U{}^{VW}
 \int_0^1dr_1\int_0^1dr_3
 \int_{\substack{r_2,r_4>0\\r_2+r_4<1}}dr_2\,dr_4\,(1-r_2-r_4)\notag\\*
 &\quad\times\int d^3\theta^{(1)}d^3\theta^{(2)}
 \int\prod_{e\in\{13,14,23,24\}}d^4z_e\notag\\*
-&\quad\times\exp\!\Big\{-\tfrac12[r_1z_{13}+(1-r_1)z_{14}]^{+\dot c}\partial_{1,+\dot c}
--\tfrac12[r_3z_{23}+(1-r_3)z_{24}]^{+\dot d}\partial_{2,+\dot d}\notag\\*
-&\hspace{60pt}-\tfrac12[r_2(z_{14}-z_{13})+r_4(z_{24}-z_{23})]^{+\dot e}
-(r_1\partial_1+r_3\partial_2+\partial_3)_{+\dot e}\Big\}\notag\\*
-&\quad\times\partial_{1,+\dot a}(\partial_3+r_3\partial_2)_+{}^{\dot a}
-\partial_{2,+\dot b}(\partial_3+r_1\partial_1)_+{}^{\dot b}\notag\\*
+&\quad\times\exp\!\Big\{[r_1z_{13}+(1-r_1)z_{14}]^{\rho}\partial_{(1),\rho}
++[r_3z_{23}+(1-r_3)z_{24}]^{\sigma}\partial_{(2),\sigma}\notag\\*
+&\hspace{60pt}+[r_2(z_{14}-z_{13})+r_4(z_{24}-z_{23})]^{\tau}
+(r_1\partial_{(1)}+r_3\partial_{(2)}+\partial_{(3)})_{\tau}\Big\}\notag\\*
+&\quad\times\partial_{(1),\alpha}(\partial_{(3)}+r_3\partial_{(2)})^{\alpha}
+\partial_{(2),\beta}(\partial_{(3)}+r_1\partial_{(1)})^{\beta}\notag\\*
 &\quad\times\Bigg[C^X(z_{(1)},\theta^{(1)})C^U(z_{(2)},\theta^{(2)})
 \frac{\delta^2 A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{13},\theta^{(1)})\,
 \delta C^V(z_{(3)}+z_{23},\theta^{(2)})}\notag\\*
 &\hspace{60pt}\times
 \frac{\delta^2 B(z)}{\delta C^Z(z+z_{14},\theta^{(1)})\,
 \delta C^W(z+z_{24},\theta^{(2)})}\Bigg]_{z_{(1)}=z_{(2)}=z_{(3)}=z}\notag\\[4pt]
-&+\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{YR}C_R{}^{ZW}
+&+\frac{\hbar^2}{(8\pi^2)^2}C_X{}^{YR}C_R{}^{ZW}
 \int_0^1dr_1\int_0^1dr_2
 \int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,
  r_2(1-r_1)(1-r_3-r_4)\notag\\*
 &\quad\times\int d^3\theta\int\prod_{e\in\{13,23,24\}}d^4z_e\notag\\*
-&\quad\times\exp\!\Big\{-\tfrac12\Big[
+&\quad\times\exp\!\Big\{\Big[
 \big[r_1r_2+(1-r_2)(r_1r_3+r_4)\big]z_{13}
 -r_2\big[r_1(1-r_3)-r_4\big]z_{23}\notag\\*
-&\hspace{60pt}+(1-r_1r_3-r_4)z_{24}\Big]^{+\dot c}\partial_{1,+\dot c}
--\tfrac12(1-r_3-r_4)
-[z_{24}-(1-r_2)z_{13}-r_2z_{23}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
-&\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
-\partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
+&\hspace{60pt}+(1-r_1r_3-r_4)z_{24}\Big]^{\rho}\partial_{(1),\rho}
++(1-r_3-r_4)
+[z_{24}-(1-r_2)z_{13}-r_2z_{23}]^{\sigma}\partial_{(3),\sigma}\Big\}\notag\\*
+&\quad\times\partial_{(1),\alpha}\partial_{(1),\beta}
+\partial_{(3)}{}^{\alpha}\partial_{(3)}{}^{\beta}
 \Bigg[C^X(z_{(1)},\theta)
 \frac{\delta^2 A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{13},\theta)\,\delta C^Z(z_{(3)}+z_{23},\theta)}\notag\\*
 &\hspace{60pt}\times\frac{\delta B(z)}{\delta C^W(z+z_{24},\theta)}
 \Bigg]_{z_{(1)}=z_{(3)}=z}\notag\\[4pt]
-&-\frac{\hbar^2}{(32\pi^2)^2}C_X{}^{ZR}C_R{}^{YW}
+&-\frac{\hbar^2}{(8\pi^2)^2}C_X{}^{ZR}C_R{}^{YW}
 \int_0^1dr_1\int_0^1dr_2
 \int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4\,r_1r_2r_4\notag\\*
 &\quad\times\int d^3\theta\int\prod_{e\in\{14,23,24\}}d^4z_e\notag\\*
-&\quad\times\exp\!\Big\{-\tfrac12\Big[
+&\quad\times\exp\!\Big\{\Big[
 \big[1-r_1r_2-r_1(1-r_2)r_3\big]z_{14}
-+r_1r_3z_{23}+r_1r_2(1-r_3)z_{24}\Big]^{+\dot c}\partial_{1,+\dot c}\notag\\*
-&\hspace{60pt}-\tfrac12r_4[(1-r_2)z_{14}-z_{23}+r_2z_{24}]^{+\dot d}\partial_{3,+\dot d}\Big\}\notag\\*
-&\quad\times\partial_{1,+\dot a}\partial_{1,+\dot b}
-\partial_{3,+}{}^{\dot a}\partial_{3,+}{}^{\dot b}
++r_1r_3z_{23}+r_1r_2(1-r_3)z_{24}\Big]^{\rho}\partial_{(1),\rho}\notag\\*
+&\hspace{60pt}+r_4[(1-r_2)z_{14}-z_{23}+r_2z_{24}]^{\sigma}\partial_{(3),\sigma}\Big\}\notag\\*
+&\quad\times\partial_{(1),\alpha}\partial_{(1),\beta}
+\partial_{(3)}{}^{\alpha}\partial_{(3)}{}^{\beta}
 \Bigg[C^X(z_{(1)},\theta)
 \frac{\delta A(z_{(3)})}{\delta C^Y(z_{(3)}+z_{23},\theta)}\notag\\*
 &\hspace{60pt}\times\frac{\delta^2 B(z)}{\delta C^Z(z+z_{14},\theta)\,\delta C^W(z+z_{24},\theta)}
@@ -84,7 +84,7 @@ Write a tree by its nested structure, so that $(A,(B,(A,B)))$ is a chain of thre
 \int_{(0,1)^4}dr_1\,dr_2\,dr_3\,dr_4
 \int_{\substack{r_5,r_6>0\\r_5+r_6<1}}dr_5\,dr_6\\
 &\quad\times r_1r_2r_3r_4^2\,r_5(1-r_5-r_6)\,
-e^{-\sum_{e\in I}y_{e,+\dot d}(r)z_e^{+\dot d}},
+e^{-\sum_{e\in I}y_{e,\sigma}(r)z_e^{\sigma}},
 \end{aligned}
 \end{equation}
 The fork $((A,B),(A,B))$ has two leaves attached to the root. One application of Theorem~\ref{b-01173} gives
@@ -96,7 +96,7 @@ The fork $((A,B),(A,B))$ has two leaves attached to the root. One application of
 \int_{\substack{r_3,r_4>0\\r_3+r_4<1}}dr_3\,dr_4
 \int_{\substack{r_5,r_6>0\\r_5+r_6<1}}dr_5\,dr_6\\
 &\quad\times (r_1-r_2)(1-r_3-r_4)\,r_5(1-r_5-r_6)\,
-e^{-\sum_{e\in I}y_{e,+\dot d}(r)z_e^{+\dot d}},
+e^{-\sum_{e\in I}y_{e,\sigma}(r)z_e^{\sigma}},
 \end{aligned}
 \end{equation}
 At zero displacement
@@ -107,10 +107,10 @@ At zero displacement
 \end{equation}
 The first value lies outside the fan sequence $1/[(n!)^3(n+1)]$. The fork vanishes because its integrand is odd under $r_1\leftrightarrow r_2$, and it first contributes when an input letter carries a derivative:
 \begin{equation}\label{eq-ch7-fork-first-jet}
-\left.-\frac{\partial}{\partial z_{2A}^{+\dot c}}
+\left.-\frac{\partial}{\partial z_{2A}^{\rho}}
 \mathcal I_{((A,B),(A,B))}(\lambda;z)\right|_{z=0}
 =\frac{1}{8640}\langle \lambda_{1},\lambda_{A}\rangle^3\,
-\bigl(2\lambda_{1,+\dot c}-\lambda_{A,+\dot c}\bigr).
+\bigl(2\lambda_{1,\rho}-\lambda_{A,\rho}\bigr).
 \end{equation}
 
 \subsection{A nonzero associator}\label{an-explicit-associator}
@@ -120,11 +120,11 @@ The first value lies outside the fan sequence $1/[(n!)^3(n+1)]$. The fork vanish
 \begin{aligned}
 &(A\star B)\star D-A\star(B\star D)\\
 &\quad=\mathbf Q\left\{
-\frac{\hbar}{64\pi^2}
+\frac{\hbar}{16\pi^2}
 \left[
-(\partial_{+\dot a}B)\partial_+{}^{\dot a}
+(\partial_{\alpha}B)\partial^{\alpha}
 \frac{\partial A}{\partial(\gamma^2)_X}
-+(\partial_{+\dot a}A)\partial_+{}^{\dot a}
++(\partial_{\alpha}A)\partial^{\alpha}
 \frac{\partial B}{\partial(\gamma^2)_X}
 \right](\gamma^3)_X\right\}.
 \end{aligned}
@@ -136,22 +136,22 @@ The first value lies outside the fan sequence $1/[(n!)^3(n+1)]$. The fork vanish
 By Corollary~\ref{local-ch8-finite-product-corollary}, $A\star B=AB$ receives no loop corrections ($\#(b,\beta)=0$), whereas any product involving $D$ ($\#(b,\beta)=1$) is one-loop exact. Evaluating~\eqref{eq-2-34} on $(A,D)$ at $z_1=z_2=0$ gives
 \begin{equation*}
 \{\mathcal I,A,D\}^{\gamma,0}
-=\chg{-\frac{1}{64\pi^2}}C_{EX}{}^Y
-(\partial_{+\dot a}c^E)
-\partial_+{}^{\dot a}
+=\chg{-\frac{1}{16\pi^2}}C_{EX}{}^Y
+(\partial_{\alpha}c^E)
+\partial^{\alpha}
 \left(\frac{\partial A}{\partial(\gamma^2)_X}\right)
 (\gamma^3)_Y.
 \end{equation*}
-Subtracting $A\star(B\star D)=A(BD+\hbar\{\mathcal I,B,D\}^{\gamma,0})+\hbar\{\mathcal I,A,BD\}^{\gamma,0}$ from $(A\star B)\star D=(AB)\star D=ABD+\hbar\{\mathcal I,AB,D\}^{\gamma,0}$ leaves the cross-derivative terms of $\partial_{+\dot a}\partial/\partial(\gamma^2)_X$:
+Subtracting $A\star(B\star D)=A(BD+\hbar\{\mathcal I,B,D\}^{\gamma,0})+\hbar\{\mathcal I,A,BD\}^{\gamma,0}$ from $(A\star B)\star D=(AB)\star D=ABD+\hbar\{\mathcal I,AB,D\}^{\gamma,0}$ leaves the cross-derivative terms of $\partial_{\alpha}\partial/\partial(\gamma^2)_X$:
 \begin{equation*}
 \begin{aligned}
 &(A\star B)\star D-A\star(B\star D)\\
-&\quad=\chg{-\frac{\hbar}{64\pi^2}}C_{EX}{}^Y
-(\partial_{+\dot a}c^E)
+&\quad=\chg{-\frac{\hbar}{16\pi^2}}C_{EX}{}^Y
+(\partial_{\alpha}c^E)
 \left[
 \frac{\partial A}{\partial(\gamma^2)_X}
-\partial_+{}^{\dot a}B
-+(\partial_+{}^{\dot a}A)
+\partial^{\alpha}B
++(\partial^{\alpha}A)
 \frac{\partial B}{\partial(\gamma^2)_X}
 \right](\gamma^3)_Y.
 \end{aligned}
@@ -159,13 +159,13 @@ Subtracting $A\star(B\star D)=A(BD+\hbar\{\mathcal I,B,D\}^{\gamma,0})+\hbar\{\m
 On the other hand, since $A$ is gauge invariant ($c^EC_{EY}{}^X(\gamma^I)_X\partial A/\partial(\gamma^I)_Y=0$), differentiating with respect to $(\gamma^2)_X$ and contracting with $(\gamma^3)_X$ gives
 \begin{equation*}
 Q_0\left[
-\partial_+{}^{\dot a}\left(
+\partial^{\alpha}\left(
 \frac{\partial A}{\partial(\gamma^2)_X}\right)(\gamma^3)_X
 \right]
-=\chg{C_{EX}{}^Y}(\partial_+{}^{\dot a}c^E)
+=\chg{C_{EX}{}^Y}(\partial^{\alpha}c^E)
 \frac{\partial A}{\partial(\gamma^2)_X}(\gamma^3)_Y,
 \end{equation*}
-and analogously for $B$. Because the primitive inside braces in~\eqref{eq-ring-scalar-associator} is built purely from $\gamma$ and its holomorphic derivatives, $Q_{n\ge1}$ annihilates it identically, so $\mathbf Q$ reduces on it to $Q_0$; using $(\partial_{+\dot a}B)(\partial_+{}^{\dot a}c^E)=-(\partial_{+\dot a}c^E)(\partial_+{}^{\dot a}B)$ yields~\eqref{eq-ring-scalar-associator}.~\hfill\qedsymbol
+and analogously for $B$. Because the primitive inside braces in~\eqref{eq-ring-scalar-associator} is built purely from $\gamma$ and its holomorphic derivatives, $Q_{n\ge1}$ annihilates it identically, so $\mathbf Q$ reduces on it to $Q_0$; using $(\partial_{\alpha}B)(\partial^{\alpha}c^E)=-(\partial_{\alpha}c^E)(\partial^{\alpha}B)$ yields~\eqref{eq-ring-scalar-associator}.~\hfill\qedsymbol
 \end{proofbox}
 
 \subsection{Spiders in chamber coordinates}
@@ -174,9 +174,9 @@ and analogously for $B$. Because the primitive inside braces in~\eqref{eq-ring-s
 \chg{\emph{In~\eqref{eq-1-54}, set $\lambda_i=\lambda_{v_{i,1}}$, $p_i=r_{i,2\ell_i}$, $p_0=1-\sum_{i=1}^a p_i$ and $\tau_i=\prod_{j=1}^{\ell_i}r_{i,2j-1}$, so that $J:=y_{AB}^{\mathrm{red}}=\lambda_A+\sum_{k=1}^a\tau_k\lambda_k$ by~\eqref{eq-spider-qn-sources}, and define $\alpha_i,\beta_i\in\Delta^{\ell_i-1}$ by the spoke and arm currents~\eqref{eq-1-51}:}}
 \begin{equation}\label{rev-s57-sp-eq1}
 \chg{\begin{gathered}
-y_{v_{i,j}B,+\dot a}=(1-\tau_i)\alpha_{ij}\lambda_{i,+\dot a}+p_i\beta_{ij}J_{+\dot a},\qquad
-y_{AB,+\dot a}=p_0J_{+\dot a},\\
-y_{v_{i,j}v_{i,j+1},+\dot a}=\lambda_{i,+\dot a}-\sum_{m\le j}y_{v_{i,m}B,+\dot a}.
+y_{v_{i,j}B,\alpha}=(1-\tau_i)\alpha_{ij}\lambda_{i,\alpha}+p_i\beta_{ij}J_{\alpha},\qquad
+y_{AB,\alpha}=p_0J_{\alpha},\\
+y_{v_{i,j}v_{i,j+1},\alpha}=\lambda_{i,\alpha}-\sum_{m\le j}y_{v_{i,m}B,\alpha}.
 \end{gathered}}
 \end{equation}
 \chg{\emph{Then $r\mapsto(p,\tau,\alpha,\beta)$ maps~\eqref{eq-spiderdomain} bijectively onto $\Delta^a\times(0,1)^a\times\prod_{i=1}^a\mathcal C_{\ell_i-1}$, where $\mathcal C_m$ is the fan chamber~\eqref{rev-s57-eq1} ($\mathcal C_0=\{(1,1)\}$), and}}
@@ -186,8 +186,8 @@ y_{v_{i,j}v_{i,j+1},+\dot a}=\lambda_{i,+\dot a}-\sum_{m\le j}y_{v_{i,m}B,+\dot 
 ={}&\int_{\Delta^a\times(0,1)^a\times\prod_{i=1}^a\mathcal C_{\ell_i-1}}
 d^ap\,d^a\tau\prod_{i=1}^a d^{\ell_i-1}\alpha_i\,d^{\ell_i-1}\beta_i\\
 &\times p_0\prod_{i=1}^a\bigl[p_i(1-\tau_i)\bigr]^{\ell_i-1}
-\bigl(\lambda_{i,+\dot a}J_+{}^{\dot a}\bigr)^{\ell_i}\;
-e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}z_e^{+\dot c}}.
+\bigl(\lambda_{i,\alpha}J^{\alpha}\bigr)^{\ell_i}\;
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\rho}z_e^{\rho}}.
 \end{aligned}}
 \end{equation}
 
@@ -205,7 +205,7 @@ e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}z_e^{+\dot c}}.
 \end{aligned}
 \end{gathered}
 \end{equation*}
-whose Jacobian is the product of the three triangular Jacobians in the proof of Proposition~\ref{rev-s57-prop} with $R$ in place of $B$. Conversely, $L_j-L_{j+1}=(1-\tau_i)R_j(\alpha_{ij}/\beta_{ij}-\alpha_{i,j+1}/\beta_{i,j+1})$ ($\alpha_{i,\ell_i+1}=0$) sums by parts to $(1-\tau_i)\sum_{j=1}^{\ell_i}\alpha_{ij}=1-\tau_i$, so each point of $(0,1)\times\mathcal C_{\ell_i-1}$ has a unique preimage with all $r_{i,k}\in(0,1)$. With $r_{i,2\ell_i}^{\ell_i-1}=p_i^{\ell_i-1}$, $d^ap=\prod_{i=1}^a dr_{i,2\ell_i}$ and $\langle \lambda_{v_{i,1}},y_{AB}^{\mathrm{red}}\rangle=\lambda_{i,+\dot a}J_+{}^{\dot a}$, equation~\eqref{eq-1-54} becomes~\eqref{rev-s57-sp-eq2}.\hfill\qedsymbol
+whose Jacobian is the product of the three triangular Jacobians in the proof of Proposition~\ref{rev-s57-prop} with $R$ in place of $B$. Conversely, $L_j-L_{j+1}=(1-\tau_i)R_j(\alpha_{ij}/\beta_{ij}-\alpha_{i,j+1}/\beta_{i,j+1})$ ($\alpha_{i,\ell_i+1}=0$) sums by parts to $(1-\tau_i)\sum_{j=1}^{\ell_i}\alpha_{ij}=1-\tau_i$, so each point of $(0,1)\times\mathcal C_{\ell_i-1}$ has a unique preimage with all $r_{i,k}\in(0,1)$. With $r_{i,2\ell_i}^{\ell_i-1}=p_i^{\ell_i-1}$, $d^ap=\prod_{i=1}^a dr_{i,2\ell_i}$ and $\langle \lambda_{v_{i,1}},y_{AB}^{\mathrm{red}}\rangle=\lambda_{i,\alpha}J^{\alpha}$, equation~\eqref{eq-1-54} becomes~\eqref{rev-s57-sp-eq2}.\hfill\qedsymbol
 \end{v3proofbox}
 
 \chg{Integrating~\eqref{rev-s57-sp-eq2} at $z=0$ instead over $p\in\Delta^a$ by~\eqref{eq-Dirichlet} and over $(\alpha_i,\beta_i)\in\mathcal C_{\ell_i-1}$ by $\operatorname{vol}\mathcal C_{\ell_i-1}=((\ell_i-1)!)^{-2}/\ell_i!$ (Proposition~\ref{rev-s57-prop}) collapses the $n$-cube directly to the $a$-cube of arm products $\tau_i$; expanding with $\langle \lambda_{i},\lambda_{i}\rangle=0$ and $\int_0^1(1-\tau)^{\ell-1}\tau^M\,d\tau=M!\,(\ell-1)!/(M+\ell)!$ over multinomial exponents $m_{is}\ge0$ ($s\in\{A,1,\ldots,a\}\setminus\{i\}$, $\sum_{s\ne i}m_{is}=\ell_i$) with $M_k=\sum_{i\ne k}m_{ik}$ yields the closed finite factorial sum}
@@ -214,7 +214,7 @@ whose Jacobian is the product of the three triangular Jacobians in the proof of 
 \left.\mathcal I_\Gamma(\lambda;0)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
 &=\frac{1}{(n+1)!\prod_{i=1}^a(\ell_i-1)!\,\ell_i!}
 \int_{(0,1)^a}\prod_{i=1}^a d\tau_i\,(1-\tau_i)^{\ell_i-1}\\
-&\qquad\times\prod_{i=1}^a\Bigl(\lambda_{i,+\dot a}\bigl(\lambda_A+\textstyle\sum_{k\ne i}\tau_k\lambda_k\bigr)_+{}^{\dot a}\Bigr)^{\ell_i}\\
+&\qquad\times\prod_{i=1}^a\Bigl(\lambda_{i,\alpha}\bigl(\lambda_A+\textstyle\sum_{k\ne i}\tau_k\lambda_k\bigr)^{\alpha}\Bigr)^{\ell_i}\\
 &=\frac{1}{(n+1)!}\sum_{(m_{is})}\prod_{i=1}^a\prod_{s\ne i}
 \frac{\langle \lambda_{i},\lambda_{s}\rangle^{m_{is}}}{m_{is}!}
 \prod_{k=1}^a\frac{M_k!}{(M_k+\ell_k)!}.
@@ -224,8 +224,8 @@ At $a=1$ and $\ell_1=n$, the pairing $\langle \lambda_{v_{1,1}},y_{AB}^{\mathrm{
 \begin{equation}\label{eq-spider-two-arm-value}
 \left.\mathcal I_\Gamma(\lambda;0)\right|_{a=2,\,\ell_1=\ell_2=1}
 =\frac{1}{24}
-\bigl(\lambda_{v_{1,1},+\dot a}(\lambda_{v_{2,1}}+2\lambda_A)_+{}^{\dot a}\bigr)
-\bigl(\lambda_{v_{2,1},+\dot b}(\lambda_{v_{1,1}}+2\lambda_A)_+{}^{\dot b}\bigr),
+\bigl(\lambda_{v_{1,1},\alpha}(\lambda_{v_{2,1}}+2\lambda_A)^{\alpha}\bigr)
+\bigl(\lambda_{v_{2,1},\beta}(\lambda_{v_{1,1}}+2\lambda_A)^{\beta}\bigr),
 \end{equation}
 which simplifies to $-\frac{1}{24}\langle \lambda_{v_{1,1}},\lambda_{v_{2,1}}\rangle^2$ when all four legs of a quartic superpotential vertex at $A$ are contracted ($\lambda_A=0$).
 

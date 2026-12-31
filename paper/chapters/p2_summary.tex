@@ -17,13 +17,13 @@ Graph kernel & Electrical network & \\
 Graph kernel & Electrical network & \\
 \midrule\endhead
 Schwinger time $t_e>0$ & resistance of resistor $e$ & \pictResistor\\
-edge current $y_{e,+\dot a}$, $\dot a=\dot+,\dot-$ & two-component current through $e$ & \pictCurrent\\
-antiholomorphic coordinate $\frac12\bar z_{(v),\dot a}$ & node potential at $v$ ($t_ey_e=\Delta(\tfrac12\bar z)$: Ohm's law) & \\
-output momentum $\lambda_{v,+\dot a}$ & external current injected at node $v$ & \pictSource\\
+edge current $y_{e,\alpha}$, $\alpha=1,2$ & two-component current through $e$ & \pictCurrent\\
+antiholomorphic coordinate $\frac12\bar z_{(v),\alpha}$ & node potential at $v$ ($t_ey_e=\Delta(\tfrac12\bar z)$: Ohm's law) & \\
+output momentum $\lambda_{v,\alpha}$ & external current injected at node $v$ & \pictSource\\
 vertex delta functions & Kirchhoff's current conservation law & \pictKirchhoff\\
 cycle constraint $\sum_{e\in C}\pm t_ey_e=0$ & Kirchhoff's loop voltage law & \pictLoop\\
 weighted Laplacian \cite[Remark 6]{Wang} & network conductance matrix & \pictConductance\\
-$-\partial/\partial z_e^{+\dot a}$ acting on $\mathcal I_\Gamma$ & moment insertion of the current $y_{e,+\dot a}$ & \pictInsert\\
+$-\partial/\partial z_e^{\alpha}$ acting on $\mathcal I_\Gamma$ & moment insertion of the current $y_{e,\alpha}$ & \pictInsert\\
 Laman bound $|I_S|\le2|V_S|-3$ ($|V_S|\ge2$) \cite{operatope} & local Ohm/Kirchhoff bound on independent loop currents & \pictLaman\\
 kernel $\mathcal I_\Gamma(\lambda;0)$ at zero displacement & oriented volume swept by $n$ independent chord currents & \pictVolume\\
 \bottomrule
@@ -66,14 +66,14 @@ In $\mathcal N=4$ Yang--Mills theory the fields combine into one odd superfield 
 \rthm{Theorem}{b-00088}{All-loop supercharge of $\mathcal N=4$ Yang--Mills theory} \emph{For the cubic superfield action \eqref{eq-A-15} and a holomorphic local operator inserted at $z$, the $n$-loop supercharge $Q_n$ ($n\ge1$) is}
 \begin{equation}\label{eq-sum-N4}
 \begin{aligned}
-Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
+Q_n={}&\frac{(-1)^ni^{n+1}}{2(8\pi^2)^n}
 \int dr_1\cdots dr_{2n}\,
 \left[\prod_{j=1}^{n-1}r_{2j-1}^{n-j}r_{2j}(1-r_{2j})^{j-1}\right]r_{2n}^{n-1}
 \int d^3\theta\int\prod_{j=1}^{n+1}d^{\chg{2}}z_j\\
 &\times C_{A_1DR_1}
 \left(\prod_{j=2}^{n}C_{A_jR_{j-1}R_j}\right)C_{A_{n+1}R_nE}\\
-&\times\big(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D\big)(z+z_{(1)}(r,\{z_j\}),\theta)
-\big(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E\big)(z+z_{(n+1)}(r,\{z_j\}),\theta)\\
+&\times\big(\partial_{\alpha_1}\cdots\partial_{\alpha_n}C^D\big)(z+z_{(1)}(r,\{z_j\}),\theta)
+\big(\partial^{\alpha_1}\cdots\partial^{\alpha_n}C^E\big)(z+z_{(n+1)}(r,\{z_j\}),\theta)\\
 &\times\frac{\delta}{\delta C^{A_1}(z+z_1,\theta)}\cdots
 \frac{\delta}{\delta C^{A_{n+1}}(z+z_{n+1},\theta)},
 \end{aligned}
@@ -86,22 +86,22 @@ Q_n={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n}
 {\footnotesize
 \begin{equation}\label{eq-sum-N4-points}
 \begin{aligned}
-z_{(1)}^{+\dot a}(r,\{z_j\})
+z_{(1)}^{\alpha}(r,\{z_j\})
 ={}&\sum_{{j=1}}^{n}(1-r_{2j-1})
 \left(\prod_{k=1}^{j-1}r_{2k-1}\right)\\
 &\times\left[
-\left(\prod_{k=1}^{j-1}(1-r_{2k})\right)z_1^{+\dot a}
+\left(\prod_{k=1}^{j-1}(1-r_{2k})\right)z_1^{\alpha}
 +\sum_{{i=2}}^{j}r_{2i-2}
-\left(\prod_{k=i}^{j-1}(1-r_{2k})\right)z_i^{+\dot a}
+\left(\prod_{k=i}^{j-1}(1-r_{2k})\right)z_i^{\alpha}
 \right]\\
-&+\left(\prod_{k=1}^{n}r_{2k-1}\right)z_{n+1}^{+\dot a},\\
-z_{(n+1)}^{+\dot a}(r,\{z_j\})
+&+\left(\prod_{k=1}^{n}r_{2k-1}\right)z_{n+1}^{\alpha},\\
+z_{(n+1)}^{\alpha}(r,\{z_j\})
 ={}&r_{2n}\left[
-\left(\prod_{k=1}^{n-1}(1-r_{2k})\right)z_1^{+\dot a}
+\left(\prod_{k=1}^{n-1}(1-r_{2k})\right)z_1^{\alpha}
 +\sum_{{i=2}}^{n}r_{2i-2}
-\left(\prod_{k=i}^{n-1}(1-r_{2k})\right)z_i^{+\dot a}
+\left(\prod_{k=i}^{n-1}(1-r_{2k})\right)z_i^{\alpha}
 \right]\\
-&+(1-r_{2n})z_{n+1}^{+\dot a}.
+&+(1-r_{2n})z_{n+1}^{\alpha}.
 \end{aligned}
 \end{equation}
 }
@@ -109,20 +109,20 @@ z_{(n+1)}^{+\dot a}(r,\{z_j\})
 The ratios $r_j$ describe how the currents divide when the fan is reduced vertex by vertex (Section~\ref{sec-fans}). At one loop, $Q_1$ agrees with the operator of Budzik and Kulp~\cite[Equations (3.64)--(3.70)]{BK} up to normalization, and contains the Konishi anomaly~\eqref{eq-2-26}. To act on letters with derivatives one expands in $z_j$ and uses
 \begin{equation}\label{eq-sum-N4-letters}
 \int d^{\chg{2}}z_j\,
-\frac{\bigl(-\tfrac12 z_j^{+\dot+}\bigr)^{p_j}\bigl(-\tfrac12 z_j^{+\dot-}\bigr)^{q_j}}{p_j!\,q_j!}
+\frac{\bigl(z_j^{1}\bigr)^{p_j}\bigl(z_j^{2}\bigr)^{q_j}}{p_j!\,q_j!}
 \frac{\delta}{\delta C^{A_j}(z+z_j,\theta)}
-=\frac{\delta}{\delta\bigl(\partial_{+\dot+}^{p_j}\partial_{+\dot-}^{q_j}C^{A_j}\bigr)(z,\theta)},
+=\frac{\delta}{\delta\bigl(\partial_{1}^{p_j}\partial_{2}^{q_j}C^{A_j}\bigr)(z,\theta)},
 \end{equation}
 so only finitely many terms contribute on a given operator. The coefficients of the expansion are the factorial ratios in~\eqref{eq-fan-full-taylor}. On letters without derivatives the integral over $r$ equals $1/[(n!)^3(n+1)]$, and
 \begin{equation}\label{eq-sum-Qnzero}
 \begin{aligned}
 Q_n\big|_{\text{no input derivatives}}
-={}&\frac{(-1)^ni^{n+1}}{2(32\pi^2)^n(n!)^3(n+1)}
+={}&\frac{(-1)^ni^{n+1}}{2(8\pi^2)^n(n!)^3(n+1)}
 \int d^3\theta\,
 C_{A_1DR_1}\left(\prod_{j=2}^nC_{A_jR_{j-1}R_j}\right)
 C_{A_{n+1}R_nE}\\
-&\times(\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}C^D)
-(\partial_+{}^{\dot a_1}\cdots\partial_+{}^{\dot a_n}C^E)
+&\times(\partial_{\alpha_1}\cdots\partial_{\alpha_n}C^D)
+(\partial^{\alpha_1}\cdots\partial^{\alpha_n}C^E)
 \prod_{j=1}^{n+1}\frac{\delta}{\delta C^{A_j}(\theta)}.
 \end{aligned}
 \end{equation}
@@ -140,10 +140,10 @@ Q_n\mathcal O=0\qquad\text{for }n>\#(b,\beta\text{ in }\mathcal O).
 The identity $\mathbf Q^2=0$ holds when the interaction obeys the quantum master equation (Lemma~\ref{b-00452}). By Theorem~\ref{b-00465},
 \begin{equation}\label{eq-sum-QI}
 Q_0\mathcal I=0,\qquad
-Q_1\mathcal I=\chg{-\frac{i}{128\pi^2}}
+Q_1\mathcal I=\chg{-\frac{i}{32\pi^2}}
 \operatorname{Tr}_R\!\left(t_A\{t_B,t_C\}\right)
-c^A(\partial_{+\dot a}c^B)
-(\partial_+{}^{\dot a}c^C),\qquad
+c^A(\partial_{\alpha}c^B)
+(\partial^{\alpha}c^C),\qquad
 Q_{n\ge2}\mathcal I=0.
 \end{equation}
 so the master equation holds to all orders if and only if the cubic gauge anomaly $\operatorname{Tr}_R(t_A\{t_B,t_C\})$ vanishes.

@@ -21,7 +21,7 @@ This section derives the holomorphic twist of a four-dimensional $\mathcal N=1$ 
   \scriptsize$K_\varepsilon$ cut $\wedge\;P_{\varepsilon,L}^{\wedge 2n}$\\[0pt]
   \tiny$Q_n=\tfrac1{(n+1)!}\{\mathcal I^{\otimes n+1},\cdot\}$ (\S\ref{sec-brackets}--\S\ref{sec-brackets-origin})};
 \node[stg] (s4) at (13.52,1.31) {\scriptsize\textbf{Circuit operatope}\\[-1pt]
-  \scriptsize$y_e=\tfrac{\Delta x^-}{2t_e}$ on $\Delta_\Gamma$\\[0pt]
+  \scriptsize$y_e=\tfrac{\Delta\bar z}{2t_e}$ on $\Delta_\Gamma$\\[0pt]
   \tiny Kirchhoff laws (\S\ref{positive-schwinger-times-and-the-operatope} $\to$ \S\ref{sec-restrictions}--\S\ref{sec-supercharge})};
 \draw[starr] (s1.east)--(s2.west);
 \draw[starr] (s2.east)--(s3.west);
@@ -224,8 +224,7 @@ and only $S_{\mathrm{BV}}|_{\mathcal S}$ matters for cohomology. On representati
 \begin{equation}\label{eq-T-projection}
 \nabla_{+\dot a}\longmapsto\partial_{+\dot a},\qquad
 \bar\lambda_{\dot a}^A\longmapsto
--\frac12\partial_{+\dot a}c_{\mathrm{gh}}^A
-=\frac{\partial c_{\mathrm{gh}}^A}{\partial x^{+\dot a}}.
+\frac{\partial c_{\mathrm{gh}}^A}{\partial x^{+\dot a}}.
 \end{equation}
 On local operators that are invariant under constant gauge transformations and independent of the undifferentiated ghost, in each finite-dimensional $2(E+J_L)$ eigenspace,
 \begin{equation}\label{eq-twist-cohomology}
@@ -256,6 +255,46 @@ b_A&=\frac i2\lambda_A^{\ddagger-}
 \end{equation}
 The coefficients are fixed by two requirements: the free differential is $\bar\partial$ on all four forms, and $b_A$, $\beta^i$ are conjugate to $c^A$, $\gamma_i$.
 
+\Needspace{25\baselineskip}
+\subsubsection*{From spinors to holomorphic coordinates}\label{twist-chart}
+\noindent\textbf{1. Choose the coordinate frame.}
+The twisting charge fixes the undotted row. In the order $\dot+,\dot-$ of its columns we use
+\[
+ (z^1,z^2)=(x^{+\dot+},x^{+\dot-}),\qquad
+ (\bar z^{\bar1},\bar z^{\bar2})=(-x^{-\dot-},x^{-\dot+}).
+\]
+Thus $\bar z^{\bar i}=\overline{z^i}$ on the Euclidean slice. The two rows are independent after complexification. We use $i,j=1,2$ for coordinate components, or $\alpha,\beta,\ldots$ when other indices are in use. The flat Hermitian metric gives $\bar z_i=\delta_{i\bar j}\bar z^{\bar j}$. Thus $(dx^{-\dot+},dx^{-\dot-})=(d\bar z_2,-d\bar z_1)$ and $d\bar z_i=4\bar\theta_{\dot a}$ for corresponding columns. The frame change has determinant one.
+
+\noindent\textbf{2. Differentiate in this frame.}
+Since $\partial_{b\dot b}x^{a\dot a}=-2\delta_b{}^a\delta_{\dot b}{}^{\dot a}$, the change of basis for the holomorphic derivatives and their gauge connections is
+\[
+ \partial_i=\frac{\partial}{\partial z^i},\qquad
+ \partial_{+\dot a}=-2\partial_i,\qquad
+ \nabla_{+\dot a}=-2\nabla_i,\qquad
+ \nabla_i=\partial_i-\mathrm i A_i^A\rho(t_A),\quad A_{+\dot a}^A=-2A_i^A .
+\]
+In the coordinate frame
+\[
+ \partial_i z^j=\delta_i{}^j,\qquad
+ \partial_{\bar i}=\frac{\partial}{\partial\bar z^{\bar i}},\qquad
+ \bar\partial=d\bar z^{\bar i}\partial_{\bar i},\qquad
+ \Omega=2\,dz^1\wedge dz^2 .
+\]
+The alternating tensor with $\epsilon^{12}=1$ gives $v^i=\epsilon^{ij}v_j$ for holomorphic covectors. Thus $\langle u,v\rangle=u_iv^i=u_1v_2-u_2v_1$. This operation uses the holomorphic volume, independently of the Hermitian metric.
+
+\noindent\textbf{3. Translate jets.}
+A holomorphic covector $\lambda$ pairs with $z$ as $\lambda_i z^i$. For a displacement $z_e$ the translation of a holomorphic letter $X$ is
+\[
+ X(z+z_e)=e^{z_e^i\partial_i}X(z)
+ =\sum_{p,q\ge0}\frac{(z_e^1)^p(z_e^2)^q}{p!\,q!}\,
+ \partial_1^p\partial_2^q X(z).
+\]
+Every pair of spinor derivatives contributes a factor of four when written in this frame. For example,
+\[
+ \frac{(\partial_{+\dot a}X)(\partial_+{}^{\dot a}Y)}{32\pi^2}
+ =\frac{(\partial_i X)(\partial^iY)}{8\pi^2}.
+\]
+
 \rthm{Proposition}{b-00164}{Holomorphic--Dolbeault BV action~\cite{semichiral,BK}} \emph{The reduced BV action of the holomorphic twist is}
 \begin{equation}\label{eq-B-8}
 \begin{aligned}
@@ -268,14 +307,13 @@ S_{\mathrm{BV}}=-\int_{\mathbb C^2}\Omega\wedge\Big[
 \end{equation}
 \emph{where $[\cdot]_{(0,2)}$ selects antiholomorphic form degree two and $\bar W(\gamma,\bar w)$ is the antichiral superpotential, including gauge kinetic terms, evaluated on}
 \begin{equation}\label{footnote-16--eq3.4}
-\bar w_{\dot a}^A=-\frac12\partial_{+\dot a}c^A=\frac{\partial c^A}{\partial x^{+\dot a}}.
+\bar w_i^A=\partial_i c^A.
 \end{equation}
 The proof is a comparison of components (Appendix~\ref{app-twist-details}). A gauge kinetic term with constant coupling is a total derivative,
 \begin{equation}\label{b-00931}
--\frac1{4g^2}\delta_{AB}\bar w_{\dot a}^A\bar w^{B\dot a}
-=-\frac1{16g^2}\delta_{AB}(\partial_{+\dot a}c^A)(\partial_+{}^{\dot a}c^B)
-=-\frac1{16g^2}\delta_{AB}\partial_{+\dot a}
-  (c^A\partial_+{}^{\dot a}c^B),
+-\frac1{4g^2}\delta_{AB}\bar w_i^A\bar w^{Bi}
+=-\frac1{4g^2}\delta_{AB}(\partial_i c^A)(\partial^i c^B)
+=-\frac1{4g^2}\delta_{AB}\partial_i(c^A\partial^i c^B),
 \end{equation}
 and drops out. The same integration by parts differentiates any field-dependent coefficient. We take $\bar W$ to be a polynomial, or a formal power series read coefficient by coefficient. Superpotentials with covariant derivatives reduce to the same action (Appendix~\ref{app-covariant-derivatives}).
 
@@ -298,30 +336,30 @@ The density $\mathcal I$ is a polynomial in the full forms $(c,b,\gamma,\beta)$.
 
 \subsection{The BPS letters and the classical differential}\label{bv-completion-of-the-changyin-letters}
 
-The physical BPS letters of Chang and Yin~\cite[Section 2]{ChangYin} are $\bar\phi_i$, $\psi_+^i$, $f_{++}^A$ and $\bar\lambda_{\dot a}^A$. For $K=\bar\Phi_i\Phi^i$ with the field-strength dependence of $W,\bar W$ confined to constant quadratic gauge terms, they correspond to the zero-form parts of $(\gamma,\beta,b,\partial_{+\dot a}c)$. The fermion and the curvature are completed by antifields, which implement the equations of motion of $\bar{\mathcal F}$ and $\lambda_-$:
+The physical BPS letters of Chang and Yin~\cite[Section 2]{ChangYin} are $\bar\phi_i$, $\psi_+^i$, $f_{++}^A$ and $\bar\lambda_{\dot a}^A$. For $K=\bar\Phi_i\Phi^i$ with the field-strength dependence of $W,\bar W$ confined to constant quadratic gauge terms, they correspond to the zero-form parts of $(\gamma,\beta,b,\partial_\alpha c)$. The fermion and the curvature are completed by antifields, which implement the equations of motion of $\bar{\mathcal F}$ and $\lambda_-$:
 \begin{equation}\label{eq-CY-completed-letters}
 \psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
 =i\sqrt2\beta^{(0)i},\qquad
 f_{++}^A-2ig^2\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}
 =-4g^2\delta^{AB}b_B^{(0)}.
 \end{equation}
-Physical operators are gauge-invariant polynomials without the undifferentiated ghost at the insertion point. For $n\ge0$ holomorphic derivatives the dictionary is
+Physical operators are gauge-invariant polynomials without the undifferentiated ghost at the insertion point. Write $\bar\lambda_\alpha$ for the corresponding component of $\bar\lambda_{\dot a}$. For $n\ge0$ holomorphic derivatives the dictionary is
 \begin{equation}\label{eq-B-14}
 \begin{aligned}
-\nabla_{+(\dot a_1}\cdots\nabla_{+\dot a_n)}\bar\phi_i
+\nabla_{(\alpha_1}\cdots\nabla_{\alpha_n)}\bar\phi_i
 &\longleftrightarrow
-\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}\gamma_i^{(0)},\\
-\nabla_{+(\dot a_1}\cdots\nabla_{+\dot a_n)}
+\partial_{\alpha_1}\cdots\partial_{\alpha_n}\gamma_i^{(0)},\\
+\nabla_{(\alpha_1}\cdots\nabla_{\alpha_n)}
 \left(\psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}\right)
 &\longleftrightarrow
- i\sqrt2\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}\beta^{(0)i},\\
-\nabla_{+(\dot a_1}\cdots\nabla_{+\dot a_n)}
+ i\sqrt2\partial_{\alpha_1}\cdots\partial_{\alpha_n}\beta^{(0)i},\\
+\nabla_{(\alpha_1}\cdots\nabla_{\alpha_n)}
 \left(f_{++}^A-2ig^2\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}\right)
 &\longleftrightarrow
- -4g^2\delta^{AB}\partial_{+\dot a_1}\cdots\partial_{+\dot a_n}b_B^{(0)},\\
--2\nabla_{+(\dot a_1}\cdots\nabla_{+\dot a_n}\bar\lambda_{\dot a_0)}^A
+ -4g^2\delta^{AB}\partial_{\alpha_1}\cdots\partial_{\alpha_n}b_B^{(0)},\\
+\nabla_{(\alpha_1}\cdots\nabla_{\alpha_n}\bar\lambda_{\alpha_0)}^A
 &\longleftrightarrow
-\partial_{+\dot a_0}\cdots\partial_{+\dot a_n}c^{A(0)}.
+\partial_{\alpha_0}\cdots\partial_{\alpha_n}c^{A(0)}.
 \end{aligned}
 \end{equation}
 where round brackets denote symmetrization with weight one. Appendix~\ref{app-twist-details} derives this dictionary and extends it to derivatives in any order. From now on we drop the superscript $(0)$. For the general interaction~\eqref{eq-B-10}, the classical differential on the reduced fields is
@@ -332,38 +370,38 @@ Q_0\gamma_i=i\gamma_j(t_A)^j{}_ic^A,\\
 Q_0\beta^i&=-ic^A(t_A)^i{}_j\beta^j
 -\frac{\partial\bar W(\gamma,\bar w)}{\partial\gamma_i},\\
 Q_0b_A&=b_BC^B{}_{AC}c^C+i\gamma_j(t_A)^j{}_i\beta^i
-+\frac12\partial_{+\dot a}\left(\frac{\partial_L\bar W(\gamma,\bar w)}
-{\partial\bar w_{\dot a}^A}\right).
+-\partial_\alpha\left(\frac{\partial_L\bar W(\gamma,\bar w)}
+{\partial\bar w_{\alpha}^A}\right).
 \end{aligned}
 \end{equation}
-Indeed, by~\eqref{eq-A-8} the $\bar W$ contributions to $Q_0\beta^i$ and $Q_0b_A$ are the negative $\gamma_i$ derivative and the left variational derivative in $c^A$, respectively. The latter follows by integrating $-\tfrac12(\partial_{+\dot a}\delta c^A)\partial_L\bar W/\partial\bar w_{\dot a}^A$ by parts. For~\eqref{b-00931}, $\partial_{+\dot a}\bar w^{A\dot a}=0$, so the last term vanishes and one may use $\bar W(\gamma,0)$ in $Q_0\beta^i$. The differential commutes with $\partial_{+\dot a}$. On gauge invariants one may set the undifferentiated ghost to zero after differentiation.
+Indeed, by~\eqref{eq-A-8} the $\bar W$ contributions to $Q_0\beta^i$ and $Q_0b_A$ are the negative $\gamma_i$ derivative and the left variational derivative in $c^A$, respectively. The latter follows by integrating $(\partial_\alpha\delta c^A)\partial_L\bar W/\partial\bar w_{\alpha}^A$ by parts. For~\eqref{b-00931}, $\partial_{\alpha}\bar w^{A\alpha}=0$, so the last term vanishes and one may use $\bar W(\gamma,0)$ in $Q_0\beta^i$. The differential commutes with $\partial_{\alpha}$. On gauge invariants one may set the undifferentiated ghost to zero after differentiation.
 
 \subsection{Holomorphic local operators}\label{dolbeault-contraction-and-wick-derivatives}
 
-The free differential is $\bar\partial$. Its cohomology on local operators gives the space on which all $Q_n$ act. View jets at the origin as polynomial forms in $(x^{+\dot a},x^{-\dot a},dx^{-\dot a})$. Let $\iota$ include the holomorphic zero-forms, let $\pi$ set $x^{-\dot a}=dx^{-\dot a}=0$, and let $\iota_{-\dot a}$ contract with $\partial/\partial x^{-\dot a}$. Then
+The free differential is $\bar\partial$. Its cohomology on local operators gives the space on which all $Q_n$ act. View jets at the origin as polynomial forms in $(z^i,\bar z^{\bar i},d\bar z^{\bar i})$. Let $\iota$ include the holomorphic zero-forms, let $\pi$ set $\bar z^{\bar i}=d\bar z^{\bar i}=0$, and let $\iota_{\bar i}$ contract with $\partial/\partial \bar z^{\bar i}$. Then
 \begin{equation}\label{eq-B-20}
 \begin{gathered}
-\{\bar\partial,\iota_{-\dot a}\}=\frac{\partial}{\partial x^{-\dot a}},
+\{\bar\partial,\iota_{\bar i}\}=\partial_{\bar i},
 \qquad
-N=\{\bar\partial,\iota_{x^{-\dot a}\partial/\partial x^{-\dot a}}\}
-=x^{-\dot a}\frac{\partial}{\partial x^{-\dot a}}
-+dx^{-\dot a}\iota_{-\dot a},\\
-\pi X=X\big|_{x^{-\dot a}=dx^{-\dot a}=0},
+N=\{\bar\partial,\iota_{\bar z^{\bar i}\partial/\partial \bar z^{\bar i}}\}
+=\bar z^{\bar i}\partial_{\bar i}
++d\bar z^{\bar i}\iota_{\bar i},\\
+\pi X=X\big|_{\bar z^{\bar i}=d\bar z^{\bar i}=0},
 \qquad
 h_{\bar\partial}=\begin{cases}
-\iota_{x^{-\dot a}\partial/\partial x^{-\dot a}}N^{-1},&N>0,\\
+\iota_{\bar z^{\bar i}\partial/\partial \bar z^{\bar i}}N^{-1},&N>0,\\
 0,&N=0,
 \end{cases}\\
 \bar\partial h_{\bar\partial}+h_{\bar\partial}\bar\partial=1-\iota\pi,
 \qquad h_{\bar\partial}^2=h_{\bar\partial}\iota=\pi h_{\bar\partial}=0.
 \end{gathered}
 \end{equation}
-so $H(\bar\partial)$ consists of polynomials in the zero-form letters and their derivatives $\partial_{+\dot a}$. Translation of a surviving field becomes a holomorphic Taylor shift,
+so $H(\bar\partial)$ consists of polynomials in the zero-form letters and their derivatives $\partial_i$. Applying $\pi$ to both the field and the displacement gives a holomorphic Taylor shift,
 \begin{equation}\label{eq-B-21}
-\pi X(x_v+x)
-=\pi\exp\!\left(x_v^{+\dot a}\frac{\partial}{\partial x^{+\dot a}}
-+x_v^{-\dot a}\frac{\partial}{\partial x^{-\dot a}}\right)X(x)
-=\exp\!\left(x_v^{+\dot a}\frac{\partial}{\partial x^{+\dot a}}\right)\pi X(x).
+\pi X(z+z_{(v)},\bar z+\bar z_{(v)})
+=\pi\exp\!\left(z_{(v)}^i\partial_i
++\bar z_{(v)}^{\bar i}\partial_{\bar i}\right)X(z,\bar z)
+=\exp\!\left(z_{(v)}^i\partial_i\right)(\pi X)(z).
 \end{equation}
 
 \subsection{Perturbative quantization and scale transport}\label{sec-brackets}\label{sec-setup}
@@ -371,26 +409,19 @@ so $H(\bar\partial)$ consists of polynomials in the zero-form letters and their 
 We quantize $S_{\mathrm{BV}}=S_{\mathrm{free}}+I$ on $\mathbb C^2$ with a heat-kernel regulator, following~\cite{Costello,CostelloBV,Wang,semichiral,operatope,higher,BK}.
 
 \subsubsection{Gauge fixing and propagator}\label{sec-ch3-bv-pairing-propagator}
-The free action defines an odd pairing $\omega_E$ of $b_A$ with $c^A$ and of $\beta^i$ with $\gamma_i$. In each kernel, $[\,\cdot\,]_\Omega$ denotes the differential form multiplying $-\Delta_{vw}$, where $\Delta_{vw}$ contracts conjugate fields as in~\eqref{eq-A-20}. Thus $\omega_E^{-1}=-[K_0]_\Omega\Delta_{vw}$ with $[K_0]_\Omega$ the $(0,2)$-form delta function. Write $z^{+\dot a}=x^{+\dot a}$ and $\bar z^{\dot a}=x^{-\dot a}$, so $\bar z_{\dot a}=\overline{z^{+\dot a}}$ on the Euclidean slice. The gauge-fixing operator is
+The free action defines an odd pairing $\omega_E$ of $b_A$ with $c^A$ and of $\beta^i$ with $\gamma_i$. In each kernel, $[\,\cdot\,]_\Omega$ denotes the differential form multiplying $-\Delta_{vw}$, where $\Delta_{vw}$ contracts conjugate fields as in~\eqref{eq-A-20}. Thus $\omega_E^{-1}=-[K_0]_\Omega\Delta_{vw}$ with $[K_0]_\Omega$ the $(0,2)$-form delta function. Write $\iota_{\bar j}$ for contraction with $\partial_{\bar j}$. The gauge-fixing operator is
 \begin{equation}\label{eq-dbar-star}
 \begin{aligned}
-Q^{\mathrm{GF}}=\bar\partial^*
-&=-2\,\epsilon^{\dot a\dot b}\,\iota_{-\dot a}
-\frac{\partial}{\partial z^{+\dot b}},\\
-H=\{\bar\partial,\bar\partial^*\}
-&=-2\,\epsilon^{\dot a\dot b}
-\frac{\partial}{\partial \bar z^{\dot a}}
-\frac{\partial}{\partial z^{+\dot b}}
-=-\frac12\delta^{\mu\nu}
-\frac{\partial}{\partial x_E^\mu}
-\frac{\partial}{\partial x_E^\nu}.
+ Q^{\mathrm{GF}}=\bar\partial^*&=-2\delta^{i\bar j}\iota_{\bar j}\partial_i,\\
+ H=\{\bar\partial,\bar\partial^*\}&=-2\delta^{i\bar j}\partial_i\partial_{\bar j}
+ =-\tfrac12\delta^{\mu\nu}\frac{\partial}{\partial x_E^\mu}\frac{\partial}{\partial x_E^\nu}.
 \end{aligned}
 \end{equation}
 Write $z$ for a point of $\mathbb C^2$, $z_{(v)}$ for the point at vertex $v$, and $z_e$ for an edge displacement. The heat kernel $K_t=(e^{-tH}\otimes1)\omega_E^{-1}$ has the kernel
 \begin{equation}\label{eq-C-heat-spatial}
 [K_t(z_{(1)},z_{(2)})]_\Omega
 =-\frac{e^{-|z_{(1)}-z_{(2)}|_E^2/(2t)}}{32\pi^2t^2}
- d(\bar z_{(1)}-\bar z_{(2)})^{\dot+}\wedge d(\bar z_{(1)}-\bar z_{(2)})^{\dot-},
+ d(\bar z_{(1)}-\bar z_{(2)})^{\bar1}\wedge d(\bar z_{(1)}-\bar z_{(2)})^{\bar2},
 \qquad\int_{\mathbb C^2}\Omega\wedge[K_t]_\Omega=1,
 \end{equation}
 With an ultraviolet cutoff $\varepsilon$ and an infrared cutoff $L$ in proper time, the propagator is
@@ -805,11 +836,11 @@ Figure~\ref{fig-ch3-feynman-rules} gives the propagators and vertex factors of~\
   {$r$ matter legs and $s$ outgoing ghost jets $\longmapsto$};
 \node[anchor=west,font=\small] at (5.35,1.28)
   {$\displaystyle
-    \left.\frac{\partial_L}{\partial\bar w_{\dot a_s}^{A_s}}\cdots
-    \frac{\partial_L}{\partial\bar w_{\dot a_1}^{A_1}}
+    \left.\frac{\partial_L}{\partial\bar w_{\alpha_s}^{A_s}}\cdots
+    \frac{\partial_L}{\partial\bar w_{\alpha_1}^{A_1}}
     \frac{\partial^r\bar W}{\partial\gamma_{j_r}\cdots\partial\gamma_{j_1}}
     \right|_{\gamma=\bar w=0}
-    \prod_{\ell=1}^{s}(-y_{e_\ell,+\dot a_\ell})$};
+    \prod_{\ell=1}^{s}(-y_{e_\ell,\alpha_\ell})$};
 \begin{scope}[yshift=-.46cm]
 % Row 7: Local operator root O(0)
 \coordinate (vo) at (2.35,0.62);
@@ -822,7 +853,7 @@ Figure~\ref{fig-ch3-feynman-rules} gives the propagators and vertex factors of~\
 \node[anchor=west,font=\small,text=\vthreecol] at (5.35,0.62) {$\mathcal O(0)$, fixed insertion without a vertex measure};
 \end{scope}
 \end{tikzpicture}
-\caption{\chg{Feynman rules for~\eqref{eq-B-10}. Take one left derivative per leg in the displayed order, then set the fields to zero. Interchanging two odd legs reverses the sign. For $\bar W$, the $\ell$th contracted ghost leg carries $\partial/\partial z_{e_\ell}^{+\dot a_\ell}$ on its own outgoing propagator or heat kernel, equivalently $-y_{e_\ell,+\dot a_\ell}$ in~\eqref{eq-C-current-delta-integral}. For an open jet, differentiate the external field instead. Either $r$ or $s$ may vanish.}}
+\caption{\chg{Feynman rules for~\eqref{eq-B-10}. Take one left derivative per leg in the displayed order, then set the fields to zero. Interchanging two odd legs reverses the sign. For $\bar W$, the $\ell$th contracted ghost leg carries $\partial/\partial z_{e_\ell}^{\alpha_\ell}$ on its own outgoing propagator or heat kernel, equivalently $-y_{e_\ell,\alpha_\ell}$ in~\eqref{eq-C-current-delta-integral}. For an open jet, differentiate the external field instead. Either $r$ or $s$ may vanish.}}
 \label{fig-ch3-feynman-rules}
 \end{figure}
 \FloatBarrier
@@ -843,43 +874,43 @@ Equivalently, use the kernel $\mathcal I_\Gamma$ of~\eqref{eq-1-7} in this edge 
 
 \subsection{Positive Schwinger times and the operatope}\label{positive-schwinger-times-and-the-operatope}
 
-In the graph kernel $\mathcal I_\Gamma(\lambda;z)$, $z$ collects the edge displacements $z_e$. By~\eqref{eq-B-21}, surviving fields at $v<k$ are translated by $\exp(z_{(v)}^{+\dot a}\partial/\partial z^{+\dot a})$. We represent the derivative by a momentum $\lambda_{v,+\dot a}$,
+In the graph kernel $\mathcal I_\Gamma(\lambda;z)$, $z$ collects the edge displacements $z_e$. By~\eqref{eq-B-21}, surviving fields at $v<k$ are translated by $\exp(z_{(v)}^{i}\partial/\partial z^{i})$. We write $\partial_{(v),i}$ for the derivative at vertex $v$ and represent it by a momentum $\lambda_{v,i}$,
 \begin{equation}\label{eq-D-lambda}
-\lambda_{k,+\dot a}=-\sum_{{v=1,\ldots,k-1}}\lambda_{v,+\dot a},\qquad
-\lambda_{v,+\dot a}\longmapsto\frac{\partial}{\partial z_{(v)}^{+\dot a}}=-\frac12\partial_{v,+\dot a}\qquad(v<k),
+\lambda_{k,i}=-\sum_{{v=1,\ldots,k-1}}\lambda_{v,i},\qquad
+\lambda_{v,i}\longmapsto\frac{\partial}{\partial z_{(v)}^{i}}=\partial_{(v),i}\qquad(v<k).
 \end{equation}
 It acts by the Leibniz rule when several letters survive, and $\lambda_v=0$ when none does.
 
-\rthm{Proposition}{b-00169}{Current representation~\cite[Section 2.7, Equations (2.32)--(2.33)]{operatope}, \cite[Lemma 2, Proposition 9]{Wang}} \emph{Let $\Gamma$ be an $n$-loop graph on $V=\{1,\ldots,k\}$ ($k=n+2$, fixed insertion $z_{(k)}=0$) with $2n+1$ ordered oriented edges $I=(e_1,\ldots,e_{2n+1})$ and Schwinger times $t_e>0$. With vertex sources $\lambda_v$~\eqref{eq-D-lambda}, edge displacements $z_e$~\eqref{eq-W-jet-edge}, and edge currents $y_{e,+\dot a}$~\eqref{eq-1-8}, the graph kernel~\eqref{eq-1-7} equals}
+\rthm{Proposition}{b-00169}{Current representation~\cite[Section 2.7, Equations (2.32)--(2.33)]{operatope}, \cite[Lemma 2, Proposition 9]{Wang}} \emph{Let $\Gamma$ be an $n$-loop graph on $V=\{1,\ldots,k\}$ ($k=n+2$, fixed insertion $z_{(k)}=0$) with $2n+1$ ordered oriented edges $I=(e_1,\ldots,e_{2n+1})$ and Schwinger times $t_e>0$. With vertex sources $\lambda_v$~\eqref{eq-D-lambda}, edge displacements $z_e$~\eqref{eq-W-jet-edge}, and edge currents $y_{e,i}$~\eqref{eq-1-8}, the graph kernel~\eqref{eq-1-7} equals}
 \begin{equation}\label{eq-C-current-delta-integral}
 \begin{aligned}
 \mathcal I_\Gamma(\lambda;z)
 ={}&(-1)^n\int_{\Delta_\Gamma}
- e^{-\sum_{{e\in I}}z_e^{+\dot a}y_{e,+\dot a}}
+ e^{-\sum_{{e\in I}}z_e^{i}y_{e,i}}
  \bigwedge_{e\in I}d^2y_e\\
-&\times\prod_{v<k}\prod_{\dot a=\dot+,\dot-}
-\delta\!\left(\lambda_{v,+\dot a}
--\sum_{{e\in I:\,e(0)=v}}y_{e,+\dot a}
-+\sum_{{e\in I:\,e(1)=v}}y_{e,+\dot a}\right),
+&\times\prod_{v<k}\prod_{i=1}^2
+\delta\!\left(\lambda_{v,i}
+-\sum_{{e\in I:\,e(0)=v}}y_{e,i}
++\sum_{{e\in I:\,e(1)=v}}y_{e,i}\right),
 \end{aligned}
 \end{equation}
 \emph{where the currents satisfy the cycle voltage law around every oriented loop $C$,}
 \begin{equation}\label{eq-C-oriented-cycle}
-\sum_{\substack{e\in C\\\mathrm{along}\ C}}t_ey_{e,+\dot a}
--\sum_{\substack{e\in C\\\mathrm{against}\ C}}t_ey_{e,+\dot a}=0,
+\sum_{\substack{e\in C\\\mathrm{along}\ C}}t_ey_{e,i}
+-\sum_{\substack{e\in C\\\mathrm{against}\ C}}t_ey_{e,i}=0,
 \end{equation}
-\emph{for a common projective tuple of positive Schwinger times $(t_e)\in\mathbb{RP}^{|I|-1}_{>0}$ shared by both dotted components, sweeping out the operatope domain $\Delta_\Gamma$ oriented by the UV boundary~\eqref{eq-UV-boundary}:}
+\emph{for a common projective tuple of positive Schwinger times $(t_e)\in\mathbb{RP}^{|I|-1}_{>0}$ shared by both coordinate components, sweeping out the operatope domain $\Delta_\Gamma$ oriented by the UV boundary~\eqref{eq-UV-boundary}:}
 \begin{equation}\label{eq-C-projective-times}
 \Delta_\Gamma=\bigcup_{(t_e)\in\mathbb{RP}^{|I|-1}_{>0}}
-\Bigl\{(y_{e,+\dot a})_{e\in I}:\ %
-\sum_{\substack{e\in C\\\mathrm{along}\ C}}t_ey_{e,+\dot a}
--\sum_{\substack{e\in C\\\mathrm{against}\ C}}t_ey_{e,+\dot a}=0
+\Bigl\{(y_{e,i})_{e\in I}:\ %
+\sum_{\substack{e\in C\\\mathrm{along}\ C}}t_ey_{e,i}
+-\sum_{\substack{e\in C\\\mathrm{against}\ C}}t_ey_{e,i}=0
 \ \text{ for every cycle }C\Bigr\}.
 \end{equation}
 
 \subsubsection{Derivation}\label{sec-B-kernel}
 
-Let $V=\{1,\ldots,n+2\}$ and $I=(e_1,\ldots,e_{2n+1})$ (the unique edge count for which the integral can be nonzero, Lemma~\ref{b-00180}), with $z_{(n+2)}=0$ and $\lambda_{n+2}=-\sum_{{v<n+2}}\lambda_v$. Replacing surviving output letters in~\eqref{eq-A-28} by plane waves $e^{\lambda_{v,+\dot a}z_{(v)}^{+\dot a}}$ and writing each propagator as a Schwinger integral~\eqref{eq-C-heat-homotopy} converts the heat-edge sum into an integral over the ultraviolet boundary of the Schwinger-time cube~\cite{Wang,operatope}:
+Let $V=\{1,\ldots,n+2\}$ and $I=(e_1,\ldots,e_{2n+1})$ (the unique edge count for which the integral can be nonzero, Lemma~\ref{b-00180}), with $z_{(n+2)}=0$ and $\lambda_{n+2}=-\sum_{{v<n+2}}\lambda_v$. Replacing surviving output letters in~\eqref{eq-A-28} by plane waves $e^{\lambda_{v,i}z_{(v)}^{i}}$ and writing each propagator as a Schwinger integral~\eqref{eq-C-heat-homotopy} converts the heat-edge sum into an integral over the ultraviolet boundary of the Schwinger-time cube~\cite{Wang,operatope}:
 \begin{equation}\label{eq-1-7}
 \begin{aligned}
 \mathcal I_\Gamma(\lambda;z)
@@ -887,14 +918,14 @@ Let $V=\{1,\ldots,n+2\}$ and $I=(e_1,\ldots,e_{2n+1})$ (the unique edge count fo
 \sum_{{j=1}}^{2n+1}(-1)^{j-1}
 \int_{(\mathbb C^2)^{n+1}}
 \left(\bigwedge_{v<n+2}\Omega_v\right)
-e^{\sum_{{v<n+2}}\lambda_{v,+\dot a}z_{(v)}^{+\dot a}}\\
+e^{\sum_{{v<n+2}}\lambda_{v,i}z_{(v)}^{i}}\\
 &\times\left(\bigwedge_{i<j}[P_{\varepsilon,L;e_i}]_\Omega\right)
 \wedge[K_{\varepsilon;e_j}]_\Omega
 \wedge\left(\bigwedge_{i>j}[P_{\varepsilon,L;e_i}]_\Omega\right)\\
 ={}&(-1)^n(-8\pi^2)^n\lim_{\varepsilon\downarrow0}
 \int_{(\mathbb C^2)^{n+1}}
 \left(\bigwedge_{v<n+2}\Omega_v\right)
-e^{\sum_{{v<n+2}}\lambda_{v,+\dot a}z_{(v)}^{+\dot a}}\\
+e^{\sum_{{v<n+2}}\lambda_{v,i}z_{(v)}^{i}}\\
 &\times\int_{\partial_{\mathrm{UV}}[\varepsilon,L]^{2n+1}}
 \bigwedge_{i=1}^{2n+1}\Bigl([K_{t_{e_i};e_i}]_\Omega
 -dt_{e_i}\wedge[\bar\partial^*K_{t_{e_i};e_i}]_\Omega\Bigr),
@@ -906,22 +937,22 @@ e^{\sum_{{v<n+2}}\lambda_{v,+\dot a}z_{(v)}^{+\dot a}}\\
 \end{equation}
 where facet $j$ carries orientation $(-1)^{j-1}\bigwedge_{i\ne j}dt_{e_i}$, and reordering the $2n$ differentials $dt_{e_i}$ past the propagator one-forms produces $(-1)^{n(2n-1)}=(-1)^n$ (while the $t_{e_j}=L$ facets vanish for local operators and are absent at $L=\infty$).
 
-On each oriented edge $e=(v,w)$, applying $\bar\partial^*$~\eqref{eq-dbar-star} to $[K_{t_e}]_\Omega$~\eqref{eq-C-heat-spatial} via $|z_{(v)}-z_{(w)}|_E^2=(\bar z_{(v)}-\bar z_{(w)})_{\dot a}(z_{(v)}-z_{(w)})^{+\dot a}$ and shifting $(z_{(v)}-z_{(w)})^{+\dot a}\mapsto(z_{(v)}-z_{(w)}+z_e)^{+\dot a}$ under~\eqref{eq-W-jet-edge} yields~\eqref{eq-C-explicit-propagator}; introducing the two-component current $y_{e,+\dot a}$ with $d^2y_e=\tfrac1{4t_e^2}d(\bar z_{(v)}-\bar z_{(w)})^{\dot+}\wedge d(\bar z_{(v)}-\bar z_{(w)})^{\dot-}-\tfrac1{4t_e^3}dt_e\wedge(\bar z_{(v)}-\bar z_{(w)})_{\dot a}d(\bar z_{(v)}-\bar z_{(w)})^{\dot a}$ combines the two terms in the last line of~\eqref{eq-1-7} into a single Gaussian two-form:
+On each oriented edge $e=(v,w)$, applying $\bar\partial^*$~\eqref{eq-dbar-star} to $[K_{t_e}]_\Omega$~\eqref{eq-C-heat-spatial} via $|z_{(v)}-z_{(w)}|_E^2=(\bar z_{(v)}-\bar z_{(w)})_{i}(z_{(v)}-z_{(w)})^{i}$ and shifting $(z_{(v)}-z_{(w)})^{i}\mapsto(z_{(v)}-z_{(w)}+z_e)^{i}$ under~\eqref{eq-W-jet-edge} yields~\eqref{eq-C-explicit-propagator}; introducing the two-component current $y_{e,i}$ with $d^2y_e=\tfrac1{4t_e^2}d(\bar z_{(v)}-\bar z_{(w)})^{\bar1}\wedge d(\bar z_{(v)}-\bar z_{(w)})^{\bar2}-\tfrac1{4t_e^3}dt_e\wedge\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j$ combines the two terms in the last line of~\eqref{eq-1-7} into a single Gaussian two-form:
 \begin{equation}\label{eq-C-explicit-propagator}
 [P_{\varepsilon,L;e}]_\Omega
-=-\frac{(\bar z_{(v)}-\bar z_{(w)})_{\dot a}\,d(\bar z_{(v)}-\bar z_{(w)})^{\dot a}}{32\pi^2}
+=-\frac{\epsilon^{ij}(\bar z_{(v)}-\bar z_{(w)})_i\,d(\bar z_{(v)}-\bar z_{(w)})_j}{32\pi^2}
  \int_\varepsilon^L\frac{dt_e}{t_e^3}\,
- \exp\!\left[-\frac{(\bar z_{(v)}-\bar z_{(w)})_{\dot a}(z_{(v)}-z_{(w)}+z_e)^{+\dot a}}{2t_e}\right],
+ \exp\!\left[-\frac{(\bar z_{(v)}-\bar z_{(w)})_{i}(z_{(v)}-z_{(w)}+z_e)^{i}}{2t_e}\right],
 \end{equation}
 \begin{equation}\label{eq-1-8}
-y_{e,+\dot a}
-=\frac{(\bar z_{(e(0))}-\bar z_{(e(1))})_{\dot a}}{2t_e},\qquad
- d^2y_e=dy_{e,+\dot+}\wedge dy_{e,+\dot-},
+y_{e,i}
+=\frac{(\bar z_{(e(0))}-\bar z_{(e(1))})_{i}}{2t_e},\qquad
+ d^2y_e=dy_{e,1}\wedge dy_{e,2},
 \end{equation}
 \begin{equation}\label{eq-C-current-Jacobian}
 [K_{t_e;e}]_\Omega
 -dt_e\wedge[\bar\partial^*K_{t_e;e}]_\Omega
-=-\frac{e^{-y_{e,+\dot a}(z_{(e(0))}-z_{(e(1))}+z_e)^{+\dot a}}}{8\pi^2}\,d^2y_e.
+=-\frac{e^{-y_{e,i}(z_{(e(0))}-z_{(e(1))}+z_e)^{i}}}{8\pi^2}\,d^2y_e.
 \end{equation}
 Substituting~\eqref{eq-C-current-Jacobian} into~\eqref{eq-1-7} (using $(-1)^n(-8\pi^2)^n(-1/(8\pi^2))^{2n+1}=-1/(8\pi^2)^{n+1}$) gives
 \begin{equation}\label{eq-kernel-current-form}
@@ -930,30 +961,30 @@ Substituting~\eqref{eq-C-current-Jacobian} into~\eqref{eq-1-7} (using $(-1)^n(-8
 ={}&-\frac{1}{(8\pi^2)^{n+1}}\lim_{\varepsilon\downarrow0}
 \int_{(\mathbb C^2)^{n+1}}
 \left(\bigwedge_{v<n+2}\Omega_v\right)
-e^{\sum_{{v<n+2}}\lambda_{v,+\dot a}z_{(v)}^{+\dot a}}\\
+e^{\sum_{{v<n+2}}\lambda_{v,i}z_{(v)}^{i}}\\
 &\times\int_{\partial_{\mathrm{UV}}[\varepsilon,L]^{2n+1}}
-e^{-\sum_{{e\in I}}y_{e,+\dot a}(z_{(e(0))}-z_{(e(1))}+z_e)^{+\dot a}}
+e^{-\sum_{{e\in I}}y_{e,i}(z_{(e(0))}-z_{(e(1))}+z_e)^{i}}
 \bigwedge_{e\in I}d^2y_e.
 \end{aligned}
 \end{equation}
-Deforming the integration contour to purely imaginary $z_{(v)}^{+\dot a}\in i\mathbb R$ and real $\bar z_{(v)}^{\dot a}$ (for real $\lambda_v$ and imaginary $z_e$) regroups the exponent by vertex,
+Deforming the integration contour to purely imaginary $z_{(v)}^{i}\in i\mathbb R$ and real $\bar z_{(v)}^{\bar i}$ (for real $\lambda_v$ and imaginary $z_e$) regroups the exponent by vertex,
 \begin{equation}\label{eq-C-fourier-exponent}
 \begin{aligned}
-&\sum_{{v<n+2}}\lambda_{v,+\dot a}z_{(v)}^{+\dot a}
--\sum_{{e\in I}}y_{e,+\dot a}(z_{(e(0))}-z_{(e(1))}+z_e)^{+\dot a}\\
-&\qquad=-\sum_{{e\in I}}y_{e,+\dot a}z_e^{+\dot a}
-+\sum_{{v<n+2}}\left(\lambda_{v,+\dot a}
--\sum_{{e\in I:\,e(0)=v}}y_{e,+\dot a}
-+\sum_{{e\in I:\,e(1)=v}}y_{e,+\dot a}\right)z_{(v)}^{+\dot a},
+&\sum_{{v<n+2}}\lambda_{v,i}z_{(v)}^{i}
+-\sum_{{e\in I}}y_{e,i}(z_{(e(0))}-z_{(e(1))}+z_e)^{i}\\
+&\qquad=-\sum_{{e\in I}}y_{e,i}z_e^{i}
++\sum_{{v<n+2}}\left(\lambda_{v,i}
+-\sum_{{e\in I:\,e(0)=v}}y_{e,i}
++\sum_{{e\in I:\,e(1)=v}}y_{e,i}\right)z_{(v)}^{i},
 \end{aligned}
 \end{equation}
-so integrating $\Omega_v=2\,dz_{(v)}^{+\dot+}\wedge dz_{(v)}^{+\dot-}$ over $(i\mathbb R)^2$ yields $2(2\pi i)^2=-8\pi^2$ times the current-conservation delta function at each vertex $v<n+2$:
+so integrating $\Omega_v=2\,dz_{(v)}^{1}\wedge dz_{(v)}^{2}$ over $(i\mathbb R)^2$ yields $2(2\pi i)^2=-8\pi^2$ times the current-conservation delta function at each vertex $v<n+2$:
 \begin{equation}\label{eq-1-9}
-\sum_{{e\in I:\,e(0)=v}}y_{e,+\dot a}
--\sum_{{e\in I:\,e(1)=v}}y_{e,+\dot a}
-=\lambda_{v,+\dot a}.
+\sum_{{e\in I:\,e(0)=v}}y_{e,i}
+-\sum_{{e\in I:\,e(1)=v}}y_{e,i}
+=\lambda_{v,i}.
 \end{equation}
-Since $-\frac{1}{(8\pi^2)^{n+1}}(-8\pi^2)^{n+1}=(-1)^n$ and $t_ey_{e,+\dot a}=\tfrac12(\bar z_{(e(0))}-\bar z_{(e(1))})_{\dot a}$ sums to zero around every cycle $C$, extending coefficientwise in $(\lambda,z)$ proves~\eqref{eq-C-current-delta-integral}.
+Since $-\frac{1}{(8\pi^2)^{n+1}}(-8\pi^2)^{n+1}=(-1)^n$ and $t_ey_{e,i}=\tfrac12(\bar z_{(e(0))}-\bar z_{(e(1))})_{i}$ sums to zero around every cycle $C$, extending coefficientwise in $(\lambda,z)$ proves~\eqref{eq-C-current-delta-integral}.
 
 \subsubsection{Independent currents and the electrical network}\label{sec-B-network}
 
@@ -961,8 +992,8 @@ Let $T\subset I$ be a spanning tree. Its grounded incidence matrix has determina
 \begin{equation}\label{eq-operatope}
 \mathcal I_\Gamma(\lambda;z)
 =\int_{\Delta_\Gamma(\lambda)}
-e^{-\sum_{{e\in I}}y_{e,+\dot a}z_e^{+\dot a}}
-\bigwedge_{e\notin T}(-dy_{e,+\dot+}\wedge dy_{e,+\dot-}).
+e^{-\sum_{{e\in I}}y_{e,i}z_e^{i}}
+\bigwedge_{e\notin T}(-dy_{e,1}\wedge dy_{e,2}).
 \end{equation}
 
-\rthm{Remark}{b-00176}{Circuit dictionary} These equations describe an electrical network on $\Gamma$. The current on edge $e$ is $y_e$, the resistance is $t_e$, the potential at $v$ is $\tfrac12\bar z_{(v),\dot a}$, and $\lambda_v$ is the current injected at $v$. Equation~\eqref{eq-1-8} is Ohm's law, and \eqref{eq-1-9} and~\eqref{eq-C-oriented-cycle} are Kirchhoff's laws. Derivatives with respect to $z_e$ insert powers of the current $y_e$. Table~\ref{tab-sum-dictionary} gives the full dictionary. Part~II uses it to evaluate the integrals by series, parallel and star--triangle reductions.
+\rthm{Remark}{b-00176}{Circuit dictionary} These equations describe an electrical network on $\Gamma$. The current on edge $e$ is $y_e$, the resistance is $t_e$, the potential at $v$ is $\tfrac12\bar z_{(v),i}$, and $\lambda_v$ is the current injected at $v$. Equation~\eqref{eq-1-8} is Ohm's law, and \eqref{eq-1-9} and~\eqref{eq-C-oriented-cycle} are Kirchhoff's laws. Derivatives with respect to $z_e$ insert powers of the current $y_e$. In the \href{https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/tree/8000e3541418fb6b47fc99ec8f38f8a988207305/papers/core/improved}{diagram repository}, the point difference $z_e^i$ is our $z_{(v)}^i-z_{(w)}^i$, and the auxiliary shift $z_i^e$ is our $z_e^i$. In the fixed frame its current entries $J_e^i$ are our $y_{e,i}$ and its resistance is $2t_e$ for our heat time $t_e$. Table~\ref{tab-sum-dictionary} gives the circuit rules in the heat convention. Part~II uses it to evaluate the integrals by series, parallel and star--triangle reductions.

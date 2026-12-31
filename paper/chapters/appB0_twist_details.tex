@@ -54,7 +54,12 @@ In~\eqref{eq-B-7}, $\bar\psi^{\ddagger\dot ai}$ is dual to $\bar\psi_{i\dot a}$ 
 
 \begin{v3proofbox}
 \textbf{Proof of Proposition~\ref{b-00164}.}
-From $d\bar z^{\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\theta_{\dot a}\bar\theta_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}(\bar\theta_{\dot c}\bar\theta^{\dot c})$ and $-\Omega\wedge(\bar\theta_{\dot c}\bar\theta^{\dot c})=d^4x_E$. Projecting each term of~\eqref{eq-B-8} onto $\bar\theta_{\dot c}\bar\theta^{\dot c}=\tfrac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}$ via~\eqref{eq-B-7} gives
+For the physical component calculation we retain the spinor frame. In the chart of Section~\ref{twist-chart},
+\[
+ (dx^{-\dot+},dx^{-\dot-})=(d\bar z_2,-d\bar z_1),\qquad
+ dx^-{}_{\dot a}=\epsilon_{\dot a\dot b}dx^{-\dot b}=d\bar z_\alpha
+\]
+for corresponding columns $\dot a,\alpha$. From $dx^{-\dot a}=4\bar\theta^{\dot a}$ and~\eqref{b-00919}, we have $\bar\theta_{\dot a}\bar\theta_{\dot b}=-\tfrac12\epsilon_{\dot a\dot b}(\bar\theta_{\dot c}\bar\theta^{\dot c})$ and $-\Omega\wedge(\bar\theta_{\dot c}\bar\theta^{\dot c})=d^4x_E$. Projecting each term of~\eqref{eq-B-8} onto $\bar\theta_{\dot c}\bar\theta^{\dot c}=\tfrac18d\bar z^{\bar1}\wedge d\bar z^{\bar2}$ via~\eqref{eq-B-7} gives
 \begin{equation*}
 \begin{aligned}
 -\Omega\wedge\Bigl[b_A\Bigl(\bar\partial c^A+\frac12C^A{}_{BC}c^Bc^C\Bigr)\Bigr]_{(0,2)}
@@ -107,33 +112,33 @@ and therefore
 +\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}.
 \end{equation}
 
-\rthm{Proposition}{b-00159}{Component dictionary} \emph{For canonical matter and quadratic gauge kinetic terms, the Dolbeault fields and the physical antichiral field-strength form $\bar W_{\dot a}^A|_{\theta=0,\bar\theta=d\bar z/4}$ expand in physical components as}
+\rthm{Proposition}{b-00159}{Component dictionary} \emph{For canonical matter and quadratic gauge kinetic terms, the Dolbeault fields and the physical antichiral field-strength form $\bar W_{\dot a}^A|_{\theta=0,\bar\theta=dx^-/4}$ expand in physical components as}
 \begin{equation}\label{eq-field-form-dictionary}
 \begin{aligned}
-c^A={}&c_{\mathrm{gh}}^A+\frac12d\bar z_{\dot a}A_-^{A\dot a}
- -\frac i4d\bar z^{\dot+}\wedge d\bar z^{\dot-}\lambda_-^A,\\
-\gamma_i={}&\bar\phi_i-\frac1{2\sqrt2}d\bar z_{\dot a}\bar\psi_i^{\dot a}
- +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}\bar{\mathcal F}_i,\\
+c^A={}&c_{\mathrm{gh}}^A+\frac12dx^-{}_{\dot a}A_-^{A\dot a}
+ -\frac i4d\bar z^{\bar1}\wedge d\bar z^{\bar2}\lambda_-^A,\\
+\gamma_i={}&\bar\phi_i-\frac1{2\sqrt2}dx^-{}_{\dot a}\bar\psi_i^{\dot a}
+ +\frac18d\bar z^{\bar1}\wedge d\bar z^{\bar2}\bar{\mathcal F}_i,\\
 \beta^i={}&\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
  -\frac i{\sqrt2}\psi_+^i
- +\frac1{2\sqrt2}d\bar z_{\dot a}\bar\psi^{\ddagger\dot a i}
- +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}\bar\phi^{\ddagger i},\\
+ +\frac1{2\sqrt2}dx^-{}_{\dot a}\bar\psi^{\ddagger\dot a i}
+ +\frac18d\bar z^{\bar1}\wedge d\bar z^{\bar2}\bar\phi^{\ddagger i},\\
 b_A={}&-\frac1{4g^2}\delta_{AB}f_{++}^B
  +\frac i2\lambda_{A,\mathrm{old}}^{\ddagger-}
- -\frac14d\bar z_{\dot a}A_A^{\ddagger-\dot a}
- +\frac18d\bar z^{\dot+}\wedge d\bar z^{\dot-}c_{\mathrm{gh},A}^\ddagger,\\
+ -\frac14dx^-{}_{\dot a}A_A^{\ddagger-\dot a}
+ +\frac18d\bar z^{\bar1}\wedge d\bar z^{\bar2}c_{\mathrm{gh},A}^\ddagger,\\
 \left.\bar W_{\dot a}^A\right|_{\substack{\theta=0\\
- \bar\theta^{\dot b}=d\bar z^{\dot b}/4}}={}&\bar\lambda_{\dot a}^A+\frac i4d\bar z_{\dot a}D^A
- +\frac18d\bar z^{\dot b}\epsilon^{de}
+ \bar\theta^{\dot b}=dx^{-\dot b}/4}}={}&\bar\lambda_{\dot a}^A+\frac i4dx^-{}_{\dot a}D^A
+ +\frac18dx^{-\dot b}\epsilon^{de}
  \sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A
- -\frac i8d\bar z^{\dot+}\wedge d\bar z^{\dot-}
+ -\frac i8d\bar z^{\bar1}\wedge d\bar z^{\bar2}
  \nabla^d{}_{\dot a}\lambda_d^A.
 \end{aligned}
 \end{equation}
 
 \begin{v3proofbox}
 \textbf{Proof.}
-Inserting $\bar\theta_{\dot a}=\tfrac14d\bar z_{\dot a}$ and~\eqref{eq-B-13} into~\eqref{eq-B-7} gives the first four lines of~\eqref{eq-field-form-dictionary}, while $\bar\nabla_{\dot b}|_{\theta=0}=-i\partial_L/\partial\bar\theta^{\dot b}$ and~\eqref{eq-ch3-component-projections} expand
+Inserting $\bar\theta_{\dot a}=\tfrac14dx^-{}_{\dot a}$ and~\eqref{eq-B-13} into~\eqref{eq-B-7} gives the first four lines of~\eqref{eq-field-form-dictionary}, while $\bar\nabla_{\dot b}|_{\theta=0}=-i\partial_L/\partial\bar\theta^{\dot b}$ and~\eqref{eq-ch3-component-projections} expand
 \begin{equation*}
 \left.\bar W_{\dot a}^A\right|_{\theta=0}
 =\bar W_{\dot a}^A\big|
@@ -142,10 +147,10 @@ Inserting $\bar\theta_{\dot a}=\tfrac14d\bar z_{\dot a}$ and~\eqref{eq-B-13} int
 \qquad
 \bar f_{\dot b\dot a}^A=\frac12\epsilon^{de}\sigma^\mu_{d\dot a}\sigma^\nu_{e\dot b}f_{\mu\nu}^A,
 \end{equation*}
-yielding the fifth line upon setting $\bar\theta^{\dot b}=\tfrac14d\bar z^{\dot b}$.~\hfill\qedsymbol
+yielding the fifth line upon setting $\bar\theta^{\dot b}=\tfrac14dx^{-\dot b}$.~\hfill\qedsymbol
 \end{v3proofbox}
 
-At $\mathcal T=0$, Table~\ref{b-00904} gives $A_{+\dot a}^A=0$, $\bar\lambda_{\dot a}^A=-\tfrac12\partial_{+\dot a}c_{\mathrm{gh}}^A$, $\lambda_+^A=0$ and $D^A=if_{+-}^A=\tfrac i2\partial_{+\dot b}A_-^{A\dot b}$. All components of $\bar W_{\dot a}$ then combine into $-\tfrac12\partial_{+\dot a}c^A$, which is~\eqref{footnote-16--eq3.4}.
+At $\mathcal T=0$, Table~\ref{b-00904} gives $A_{+\dot a}^A=0$, $\bar\lambda_{\dot a}^A=\partial_\alpha c_{\mathrm{gh}}^A$, $\lambda_+^A=0$ and $D^A=if_{+-}^A=\tfrac i2\partial_{+\dot b}A_-^{A\dot b}$. All components of $\bar W_{\dot a}$ then combine into $\partial_\alpha c^A$, which is~\eqref{footnote-16--eq3.4}.
 
 \subsection{BV completion of the BPS letters}
 
@@ -184,7 +189,7 @@ Together with $Q_-\psi_+^i=i\sqrt2\mathcal F^i$ and $Q_-f_{++}^A=-2\nabla_{+\dot
 Applying the contraction~\eqref{eq-T-representative} and projecting to zero-forms gives the dictionary~\eqref{eq-B-14}.
 
 \begin{proofbox}
-\textbf{Derivation of unsymmetrized covariant-derivative transfers.} Ordered covariant derivatives decompose into symmetrized derivatives plus $f_{++}^A$ curvature commutators, which require BV completion by $\lambda_{B,\mathrm{old}}^{\ddagger-}$ to lie in $\mathcal S$. Using $\nabla_{+\dot a}\bar\phi_i=\partial_{+\dot a}\bar\phi_i+iA_{+\dot a}^A(t_A)^j{}_i\bar\phi_j$, we compute
+\textbf{Derivation of unsymmetrized covariant-derivative transfers.} On the transferred side we use the coordinate columns $\alpha,\beta$ for $\dot a,\dot b$, respectively. Ordered covariant derivatives decompose into symmetrized derivatives plus $f_{++}^A$ curvature commutators, which require BV completion by $\lambda_{B,\mathrm{old}}^{\ddagger-}$ to lie in $\mathcal S$. Using $\nabla_{+\dot a}\bar\phi_i=\partial_{+\dot a}\bar\phi_i+iA_{+\dot a}^A(t_A)^j{}_i\bar\phi_j$, we compute
 \begin{equation}\label{eq-ordered-scalar-variation}
 \begin{aligned}
 (S_{\mathrm{BV}},\nabla_{+\dot a}\nabla_+{}^{\dot b}\bar\phi_i)
@@ -228,8 +233,8 @@ Adding the two gives the transferred representative
  \left(f_{++}^A-2ig^2\delta^{AB}\lambda_{B,\mathrm{old}}^{\ddagger-}\right)
  (t_A)^j{}_i\bar\phi_j\\
 &\quad\longleftrightarrow
-\partial_{+\dot a}\partial_+{}^{\dot b}\gamma_i^{(0)}
--2ig^2\delta_{\dot a}{}^{\dot b}\delta^{AB}b_B^{(0)}
+4\partial_\alpha\partial^\beta\gamma_i^{(0)}
+-2ig^2\delta_\alpha{}^\beta\delta^{AB}b_B^{(0)}
  (t_A)^j{}_i\gamma_j^{(0)}.
 \end{aligned}
 \end{equation}
@@ -257,8 +262,8 @@ so the bracketed representative transfers to
 \bar\phi_j(t_B)^j{}_i
 \left(\psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}\right)\\
 &\qquad\longleftrightarrow
--\frac12\partial_{+\dot a}\partial_+{}^{\dot b}c^{A(0)}
-+ig^2\delta_{\dot a}{}^{\dot b}\delta^{AB}(t_B)^j{}_i
+-2\partial_\alpha\partial^\beta c^{A(0)}
++ig^2\delta_\alpha{}^\beta\delta^{AB}(t_B)^j{}_i
 \gamma_j^{(0)}\beta^{(0)i}.\quad\qedsymbol
 \end{aligned}
 \end{equation}

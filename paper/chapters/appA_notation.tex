@@ -22,7 +22,7 @@ $\mathcal I_\Gamma(\lambda;z)$ & scalar kernel of the graph $\Gamma=(V,I)$ & \eq
 $t_e$, $y_e$, $z_e$ & resistance, current and displacement of the edge $e$ & Table~\ref{tab-sum-dictionary}\\
 $\lambda_v$ & current injected at the vertex $v$ & \eqref{eq-D-lambda}\\
 $r_j$ & current-division ratios & \eqref{eq-1-37}\\
-$\langle u,v\rangle$ & spinor contraction $u_{+\dot a}v_+{}^{\dot a}$ & \eqref{eq-not-bracket}\\
+$\langle u,v\rangle$ & determinant $u_1v_2-u_2v_1$ & \eqref{eq-not-bracket}\\
 $d_r$, $\mathrm{BPS}_{\hbar^r}$ & $r$-loop differential, classes that survive through order $\hbar^r$ & \eqref{eq-sum3-dr}\\
 $(\theta_1,\theta_2,\theta_3;n_+,n_-)_Y$ & charge sector with $Y$ letters & \eqref{eq-E-sector}\\
 $j=2(E+J_L)$ & level & \eqref{eq-E-charges}\\
@@ -41,21 +41,24 @@ x^{a\dot a}=x_E^\mu\bar\sigma_\mu^{\dot aa},\qquad
 \partial_{a\dot a}=\sigma^\mu_{a\dot a}\frac{\partial}{\partial x_E^\mu}.
 \end{gathered}
 \end{equation*}
-The coordinates $z^{+\dot a}=x^{+\dot a}$ are holomorphic and $\bar z^{\dot a}=x^{-\dot a}$ antiholomorphic, with
+We use $\epsilon^{+-}=\epsilon^{\dot+\dot-}=1$ and $\epsilon_{+-}=\epsilon_{\dot+\dot-}=-1$, with $v^a=\epsilon^{ab}v_b$, $v_a=\epsilon_{ab}v^b$ and the same rules for dotted indices. In the coordinate frame of Section~\ref{twist-chart},
 \begin{equation}\label{eq-sum-spinor-conventions}
-\frac{\partial}{\partial x^{a\dot a}}=-\frac12\partial_{a\dot a},\qquad
-\epsilon^{\dot+\dot-}=1=-\epsilon_{\dot+\dot-},\qquad
-\bar\partial=d\bar z^{\dot a}\frac{\partial}{\partial \bar z^{\dot a}},\qquad
-\Omega=2\,dz^{+\dot+}\wedge dz^{+\dot-},
+\begin{gathered}
+ (z^1,z^2)=(x^{+\dot+},x^{+\dot-})=(-ix_E^0-x_E^3,-x_E^1-ix_E^2),\\
+ (\bar z^{\bar1},\bar z^{\bar2})=(-x^{-\dot-},x^{-\dot+}),\qquad
+ (\partial_{+\dot+},\partial_{+\dot-})=-2(\partial_1,\partial_2),\\
+ \partial_i z^j=\delta_i{}^j,\qquad
+ \bar\partial=d\bar z^{\bar i}\partial_{\bar i},\qquad \Omega=2\,dz^1\wedge dz^2 .
+\end{gathered}
 \end{equation}
-and $\epsilon^{+-}=1=-\epsilon_{+-}$. Indices are raised and lowered by $v^a=\epsilon^{ab}v_b$, $v_a=\epsilon_{ab}v^b$, and in the same way for dotted indices. For example, $\partial_+{}^{\dot a}=\epsilon^{\dot a\dot b}\partial_{+\dot b}$ and $z^+{}_{\dot b}=\epsilon_{\dot b\dot c}z^{+\dot c}$. The contraction of two holomorphic momenta is
+For two holomorphic momenta, with $\epsilon^{12}=1$,
 \begin{equation}\label{eq-not-bracket}
-\langle u,v\rangle=u_{+\dot a}v_+{}^{\dot a}=-\langle v,u\rangle .
+\langle u,v\rangle=u_i\epsilon^{ij}v_j=u_1v_2-u_2v_1=-\langle v,u\rangle .
 \end{equation}
-The volume forms are related by
+The change of antiholomorphic frame has determinant one. Thus
 \begin{equation}\label{b-00919}
-\Omega\wedge d\bar z^{\dot+}\wedge d\bar z^{\dot-}=-8\,d^4x_E,
-\qquad d^4x_E=dx_E^0\wedge dx_E^1\wedge dx_E^2\wedge dx_E^3,
+\Omega\wedge d\bar z^{\bar1}\wedge d\bar z^{\bar2}=-8\,d^4x_E,
+\qquad d^4x_E=dx_E^0\wedge dx_E^1\wedge dx_E^2\wedge dx_E^3.
 \end{equation}
 
 \subsection{Gauge algebra and BRST transformations}\label{sec-not-gauge}
@@ -152,7 +155,7 @@ When a contracted letter carries derivatives, the contraction acts at displaced 
 \frac{\delta_L}{\delta X(z_{(v)}+z_v)}\,
 \frac{\delta_L}{\delta Y(z_{(w)}+z_w)},
 \end{equation}
-and the edge argument is $z_{(v)}-z_{(w)}+z_e$ with $z_e=z_v-z_w$. Letter derivatives become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z^+)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
+and the edge argument is $z_{(v)}-z_{(w)}+z_e$ with $z_e=z_v-z_w$. Letter derivatives become derivatives with respect to $z_e$. On holomorphic Taylor series the delta function is the evaluation $\int d^4z\,\delta^{(4)}(z)f(z)=f(0)$. In formulas that depend only on the two holomorphic displacements we write it as $\int d^2z\,\delta^{(2)}(z)f(z)=f(0)$.
 
 \Needspace{8\baselineskip}
 \noindent\textbf{Proof of the loop sign.}
@@ -234,13 +237,13 @@ Here $(t_A^{\mathrm{adj}})^B{}_C=iC^B{}_{AC}$, and the three linear $\theta$-ter
 
 \subsection{Charge sectors and the grading of the loop corrections}\label{sec-E-sectors}
 
-For $\mathcal N=4$ Yang--Mills theory, we organize cochains by their letter weights and derivative counts; counting vertices and contractions determines the target sector of each loop correction and bounds the admissible obstruction orders. For the $\mathcal N=4$ letters, $\theta_I$ counts the $I$th odd-coordinate weight in $C$, and $n_\pm$ counts $\partial_{+\dot\pm}$ derivatives. For a monomial with $Y$ letters, let $e_I$ be the $I$th unit vector and write
+For $\mathcal N=4$ Yang--Mills theory, we organize cochains by their letter weights and derivative counts; counting vertices and contractions determines the target sector of each loop correction and bounds the admissible obstruction orders. For the $\mathcal N=4$ letters, $\theta_I$ counts the $I$th odd-coordinate weight in $C$, and $n_+,n_-$ count $\partial_1,\partial_2$ derivatives, respectively. For a monomial with $Y$ letters, let $e_I$ be the $I$th unit vector and write
 \begin{equation}\label{eq-E-sector}
 \begin{gathered}\lambda=(\theta_1,\theta_2,\theta_3;n_+,n_-),\qquad \Theta=\theta_1+\theta_2+\theta_3,\qquad \mathbf d=(1,1,1;-1,-1),\\ \theta(\gamma^I)=e_I,\qquad \theta(\beta_I)=(1,1,1)-e_I,\qquad \theta(b)=(1,1,1),\qquad \theta(c)=0.\end{gathered}
 \end{equation}
 Here $C^Y(\lambda)$, also written $(\lambda)_Y$, denotes the cochain sector of weight $\lambda$ and $Y$ letters, with total component degree $\Theta=\deg_\theta$:
 \begin{equation}\label{eq-2-62}
-\deg_\theta c=0,\quad\deg_\theta\gamma=1,\quad\deg_\theta\beta=2,\quad\deg_\theta b=3,\qquad\deg_\theta(\partial_{+\dot a}X)=\deg_\theta X.
+\deg_\theta c=0,\quad\deg_\theta\gamma=1,\quad\deg_\theta\beta=2,\quad\deg_\theta b=3,\qquad\deg_\theta(\partial_{\alpha}X)=\deg_\theta X.
 \end{equation}
 At loop order $n$, a marked product graph has $n$ cubic vertices and $2n$ physical edges, each pairing component degrees that sum to three, so degree losses add under iterated products:
 \begin{equation}\label{eq-2-63}
@@ -271,16 +274,16 @@ letter & physical field & $\theta$ & $(n_+,n_-)$ & $E$ & $(R_1,R_2,R_3)$ & $J_L$
 $\gamma^I$ & scalar $\bar\phi_I$ & $e_I$ & $(0,0)$ & $1$ & $e_I$ & $0$ & $0$\\
 $\beta_I$ & fermion $\psi^I_+$ & $(1,1,1)-e_I$ & $(0,0)$ & $\tfrac32$ & $(\tfrac12,\tfrac12,\tfrac12)-e_I$ & $\tfrac12$ & $0$\\
 $b$ & field strength $f_{++}$ & $(1,1,1)$ & $(0,0)$ & $2$ & $(0,0,0)$ & $1$ & $0$\\
-$\partial_{+\dot\pm}c$ & gaugino $\bar\lambda_{\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $\tfrac32$ & $(\tfrac12,\tfrac12,\tfrac12)$ & $0$ & $\pm\tfrac12$\\
-$\partial_{+\dot\pm}$ & covariant derivative $\nabla_{+\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $1$ & $(0,0,0)$ & $\tfrac12$ & $\pm\tfrac12$\\
+$\partial_1 c,\partial_2 c$ & gaugino $\bar\lambda_{\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $\tfrac32$ & $(\tfrac12,\tfrac12,\tfrac12)$ & $0$ & $\pm\tfrac12$\\
+$\partial_1,\partial_2$ & covariant derivative $\nabla_{+\dot\pm}$ & $0$ & $(1,0),(0,1)$ & $1$ & $(0,0,0)$ & $\tfrac12$ & $\pm\tfrac12$\\
 \bottomrule
 \end{xltabular}}
 
-Because the current form \eqref{eq-operatope} has degree $n$ in each dotted component, independent rescaling at fixed $\dot a\in\{\dot+,\dot-\}$ gives
+Because the current form \eqref{eq-operatope} has degree $n$ in each coordinate component, independent rescaling at fixed $\alpha\in\{1,2\}$ gives
 \begin{equation}\label{eq-derivative-homogeneity}
 \mathcal I_\Gamma
-\bigl(\lambda_{v,+\dot a}\mapsto \kappa\lambda_{v,+\dot a};\,
-z_e^{+\dot a}\mapsto \kappa^{-1}z_e^{+\dot a}\bigr)
+\bigl(\lambda_{v,\alpha}\mapsto \kappa\lambda_{v,\alpha};\,
+z_e^{\alpha}\mapsto \kappa^{-1}z_e^{\alpha}\bigr)
 =\kappa^n\,\mathcal I_\Gamma(\lambda;z),
 \qquad \kappa>0.
 \end{equation}

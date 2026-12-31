@@ -36,14 +36,14 @@ $r_{i,2j}$ is the current fraction carried by the newly created parallel branch 
 The sources collected by the successive eliminations are
 \begin{equation}
 \begin{aligned}
-\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}
+\lambda_{v_{i,j},\alpha}^{\mathrm{red}}
 &=\sum_{{h\in\{1,\ldots,j\}}}
 \left(\prod_{k=h}^{j-1}r_{i,2k-1}\right)
-\lambda_{v_{i,h},+\dot a},\\
-y_{AB,+\dot a}^{\mathrm{red}}
-&=\lambda_{A,+\dot a}
+\lambda_{v_{i,h},\alpha},\\
+y_{AB,\alpha}^{\mathrm{red}}
+&=\lambda_{A,\alpha}
 +\sum_{{i\in\{1,\ldots,a\}}}
-r_{i,2\ell_i-1}\lambda_{v_{i,\ell_i},+\dot a}^{\mathrm{red}}.
+r_{i,2\ell_i-1}\lambda_{v_{i,\ell_i},\alpha}^{\mathrm{red}}.
 \end{aligned}
 \label{eq-spider-reduced}
 \end{equation}
@@ -51,18 +51,18 @@ Starting from $y_{v_{i,\ell_i+1}B}^{\mathrm{red}}=y_{AB}^{\mathrm{red}}$,
 reconstruct the edge currents backward along each arm by
 \begin{equation}
 \begin{aligned}
-y_{v_{i,j}B,+\dot a}^{\mathrm{red}}
-&=(1-r_{i,2j-1})\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}
-+r_{i,2j}y_{v_{i,j+1}B,+\dot a}^{\mathrm{red}},\\
-y_{v_{i,j}v_{i,j+1},+\dot a}
-&=\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}
--y_{v_{i,j}B,+\dot a}^{\mathrm{red}},\\
-y_{v_{i,1}B,+\dot a}&=y_{v_{i,1}B,+\dot a}^{\mathrm{red}},\\
-y_{v_{i,j}B,+\dot a}
-&=(1-r_{i,2j-2})y_{v_{i,j}B,+\dot a}^{\mathrm{red}}\quad(j\ge2),\\
-y_{AB,+\dot a}
+y_{v_{i,j}B,\alpha}^{\mathrm{red}}
+&=(1-r_{i,2j-1})\lambda_{v_{i,j},\alpha}^{\mathrm{red}}
++r_{i,2j}y_{v_{i,j+1}B,\alpha}^{\mathrm{red}},\\
+y_{v_{i,j}v_{i,j+1},\alpha}
+&=\lambda_{v_{i,j},\alpha}^{\mathrm{red}}
+-y_{v_{i,j}B,\alpha}^{\mathrm{red}},\\
+y_{v_{i,1}B,\alpha}&=y_{v_{i,1}B,\alpha}^{\mathrm{red}},\\
+y_{v_{i,j}B,\alpha}
+&=(1-r_{i,2j-2})y_{v_{i,j}B,\alpha}^{\mathrm{red}}\quad(j\ge2),\\
+y_{AB,\alpha}
 &=\left(1-\sum_{{i\in\{1,\ldots,a\}}}
-r_{i,2\ell_i}\right)y_{AB,+\dot a}^{\mathrm{red}}.
+r_{i,2\ell_i}\right)y_{AB,\alpha}^{\mathrm{red}}.
 \end{aligned}
 \label{eq-1-51}
 \end{equation}
@@ -71,7 +71,7 @@ With the spokes and $(A,B)$ chosen as spanning tree, the spider kernel is
 \begin{aligned}
 \mathcal I_\Gamma(\lambda;z)
 &=\int_{\eqref{eq-spiderdomain}}
-e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot a}z_e^{+\dot a}}
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\alpha}z_e^{\alpha}}
 \bigwedge_{i=1}^a\bigwedge_{j=1}^{\ell_i}
 (-d^2y_{v_{i,j}v_{i,j+1}})\\
 &=\int_{\eqref{eq-spiderdomain}}
@@ -82,7 +82,7 @@ e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot a}z_e^{+\dot a}}
 \prod_{j=1}^{\ell_i-1}
 \left((1-r_{i,2j})\langle \lambda_{v_{i,j}}^{\mathrm{red}},y_{v_{i,j+1}B}^{\mathrm{red}}\rangle\right)\right]\\
 &\quad\times
-e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}(r)z_e^{+\dot c}}.
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\rho}(r)z_e^{\rho}}.
 \end{aligned}
 \label{eq-1-54-general}
 \end{equation}
@@ -93,35 +93,35 @@ At a nonterminal vertex $v_{i,j}$ ($1\le j<\ell_i$), keep the earlier fractions 
 \begin{aligned}
 \lambda_{v_{i,j+1}}^{\mathrm{red}}
 &=\lambda_{v_{i,j+1}}+r_{i,2j-1}\lambda_{v_{i,j}}^{\mathrm{red}},\\
-dy_{v_{i,j+1}B,+\dot a}^{\mathrm{red}}
-&\equiv\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}\,dr_{i,2j-1},\\
-dy_{v_{i,j}v_{i,j+1},+\dot a}
-&\equiv(1-r_{i,2j})\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}\,dr_{i,2j-1}
--y_{v_{i,j+1}B,+\dot a}^{\mathrm{red}}\,dr_{i,2j},\\
+dy_{v_{i,j+1}B,\alpha}^{\mathrm{red}}
+&\equiv\lambda_{v_{i,j},\alpha}^{\mathrm{red}}\,dr_{i,2j-1},\\
+dy_{v_{i,j}v_{i,j+1},\alpha}
+&\equiv(1-r_{i,2j})\lambda_{v_{i,j},\alpha}^{\mathrm{red}}\,dr_{i,2j-1}
+-y_{v_{i,j+1}B,\alpha}^{\mathrm{red}}\,dr_{i,2j},\\
 -d^2y_{v_{i,j}v_{i,j+1}}
 &\equiv(1-r_{i,2j})
 \langle \lambda_{v_{i,j}}^{\mathrm{red}},y_{v_{i,j+1}B}^{\mathrm{red}}\rangle
 dr_{i,2j-1}\wedge dr_{i,2j}.
 \end{aligned}
 \end{equation}
-The last line is the current-area Jacobian of this elimination, with $d^2y=dy_{+\dot+}\wedge dy_{+\dot-}$.
+The last line is the current-area Jacobian of this elimination, with $d^2y=dy_{1}\wedge dy_{2}$.
 
 After these $n-a$ eliminations, a single arm edge $(v_{i,\ell_i},A)$ remains on each arm, forming $a$ series branches in parallel with $(A,B)$.
 With all earlier fractions fixed, \eqref{eq-spider-reduced} gives
 \begin{equation}\label{eq-spider-terminal-arms}
 \begin{aligned}
-y_{v_{i,\ell_i}A,+\dot a}
-&=r_{i,2\ell_i-1}\lambda_{v_{i,\ell_i},+\dot a}^{\mathrm{red}}
--r_{i,2\ell_i}y_{AB,+\dot a}^{\mathrm{red}},\\
-dy_{AB,+\dot a}^{\mathrm{red}}
+y_{v_{i,\ell_i}A,\alpha}
+&=r_{i,2\ell_i-1}\lambda_{v_{i,\ell_i},\alpha}^{\mathrm{red}}
+-r_{i,2\ell_i}y_{AB,\alpha}^{\mathrm{red}},\\
+dy_{AB,\alpha}^{\mathrm{red}}
 &=\sum_{{k\in\{1,\ldots,a\}}}
-\lambda_{v_{k,\ell_k},+\dot a}^{\mathrm{red}}\,dr_{k,2\ell_k-1},\\
-dy_{v_{i,\ell_i}A,+\dot a}
-&=\lambda_{v_{i,\ell_i},+\dot a}^{\mathrm{red}}\,dr_{i,2\ell_i-1}
--y_{AB,+\dot a}^{\mathrm{red}}\,dr_{i,2\ell_i}\\
+\lambda_{v_{k,\ell_k},\alpha}^{\mathrm{red}}\,dr_{k,2\ell_k-1},\\
+dy_{v_{i,\ell_i}A,\alpha}
+&=\lambda_{v_{i,\ell_i},\alpha}^{\mathrm{red}}\,dr_{i,2\ell_i-1}
+-y_{AB,\alpha}^{\mathrm{red}}\,dr_{i,2\ell_i}\\
 &\quad-r_{i,2\ell_i}
 \sum_{{k\in\{1,\ldots,a\}}}
-\lambda_{v_{k,\ell_k},+\dot a}^{\mathrm{red}}\,dr_{k,2\ell_k-1}.
+\lambda_{v_{k,\ell_k},\alpha}^{\mathrm{red}}\,dr_{k,2\ell_k-1}.
 \end{aligned}
 \end{equation}
 Each $dr_{i,2\ell_i}$ occurs only in its own arm's differential, so the top-degree wedge is
@@ -166,14 +166,14 @@ Substituting~\eqref{eq-spider-terminal-wedge} yields~\eqref{eq-1-54-general}; re
 In a spider diagram contributing to $Q_n\mathcal O$ (Proposition~\ref{b-00240}), every inner arm vertex $v_{i,j}$ ($j>1$) is cubic of full graph degree three and therefore has no uncontracted field, whereas each outer arm vertex $v_{i,1}$ has degree two and retains one surviving field (and $A:\bar W$ retains $\deg\bar W-a-1$ surviving fields):
 \begin{equation}\label{eq-spider-qn-sources}
 \begin{gathered}
-\lambda_{v_{i,j},+\dot a}=0\quad(j>1),\qquad
-\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}
-=\left(\prod_{k=1}^{j-1}r_{i,2k-1}\right)\lambda_{v_{i,1},+\dot a},\\
-y_{AB,+\dot a}^{\mathrm{red}}
-=\lambda_{A,+\dot a}+\sum_{i=1}^a\left(\prod_{k=1}^{\ell_i}r_{i,2k-1}\right)\lambda_{v_{i,1},+\dot a}.
+\lambda_{v_{i,j},\alpha}=0\quad(j>1),\qquad
+\lambda_{v_{i,j},\alpha}^{\mathrm{red}}
+=\left(\prod_{k=1}^{j-1}r_{i,2k-1}\right)\lambda_{v_{i,1},\alpha},\\
+y_{AB,\alpha}^{\mathrm{red}}
+=\lambda_{A,\alpha}+\sum_{i=1}^a\left(\prod_{k=1}^{\ell_i}r_{i,2k-1}\right)\lambda_{v_{i,1},\alpha}.
 \end{gathered}
 \end{equation}
-Because $\lambda_{v_{i,j},+\dot a}^{\mathrm{red}}$ is then proportional to $\lambda_{v_{i,1},+\dot a}$ along arm $i$, only the $(\prod_{m=j+1}^{\ell_i}r_{i,2m})y_{AB,+\dot a}^{\mathrm{red}}$ part of $y_{v_{i,j+1}B,+\dot a}^{\mathrm{red}}$ survives its antisymmetric spinor contraction in~\eqref{eq-1-54-general}. Consequently, the specialized spider kernel takes the factorized form
+Because $\lambda_{v_{i,j},\alpha}^{\mathrm{red}}$ is then proportional to $\lambda_{v_{i,1},\alpha}$ along arm $i$, only the $(\prod_{m=j+1}^{\ell_i}r_{i,2m})y_{AB,\alpha}^{\mathrm{red}}$ part of $y_{v_{i,j+1}B,\alpha}^{\mathrm{red}}$ survives its antisymmetric determinant pairing in~\eqref{eq-1-54-general}. Consequently, the specialized spider kernel takes the factorized form
 \begin{equation}
 \begin{aligned}
 \left.\mathcal I_\Gamma(\lambda;z)\right|_{\lambda_{v_{i,j}}=0\,(j>1)}
@@ -187,7 +187,7 @@ r_{i,2\ell_i}^{\ell_i-1}
 r_{i,2j-1}^{\ell_i-j}r_{i,2j}^{j-1}(1-r_{i,2j})
 \langle \lambda_{v_{i,1}},y_{AB}^{\mathrm{red}}\rangle^{\ell_i}
 \right]\\
-&\times e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}(r)z_e^{+\dot c}}.
+&\times e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\rho}(r)z_e^{\rho}}.
 \end{aligned}
 \label{eq-1-54}
 \end{equation}
@@ -256,9 +256,9 @@ Suppose a component $T_j$ carries no external source ($\lambda_v=0$ for all $v\i
 \begin{equation}\label{eq-sourceless-component}
 \begin{aligned}
 d^2y_e
-&=c_e^2\,dJ_{+\dot+}\wedge dJ_{+\dot-}
+&=c_e^2\,dJ_{1}\wedge dJ_{2}
 +c_e\,dc_e\wedge
-(J_{+\dot+}dJ_{+\dot-}-J_{+\dot-}dJ_{+\dot+}),\\
+(J_{1}dJ_{2}-J_{2}dJ_{1}),\\
 d^2y_e\wedge d^2y_f&=0.
 \end{aligned}
 \end{equation}
@@ -326,7 +326,7 @@ Choose $T^{\mathrm{red}}$ containing $ux,wx$. Then
 \mathrm{current\ conservation\ at}\ \lambda}}
 r_1r_2\langle y_{ux}^{\mathrm{red}},y_{wx}^{\mathrm{red}}\rangle\\
 &\quad\times
-e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot b}z_e^{+\dot b}}
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\beta}z_e^{\beta}}
 \bigwedge_{e\in I^{\mathrm{red}}\setminus T^{\mathrm{red}}}
 (-d^2y_e^{\mathrm{red}}).
 \end{aligned}
@@ -343,12 +343,12 @@ e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot b}z_e^{+\dot b}}
 The total counts decrease by one vertex and two edges.
 With $S_v=t_{vu}t_{vw}+t_{vu}t_{vx}+t_{vw}t_{vx}$, the star--triangle resistance transformation replaces the star $(t_{vu},t_{vw},t_{vx})$ by triangle resistances $(S_v/t_{vx},S_v/t_{vw},S_v/t_{vu})$ on $(uw,ux,wx)$, and the parallel merges~\eqref{eq-1-63} with the original edges $ux,wx$ yield~\eqref{b-01166}. Taking $T=(T^{\mathrm{red}}\setminus\{ux,wx\})\cup\{vu,vw,vx\}$ as spanning tree before the move, current conservation at fixed sources implies
 \begin{equation}
-dy_{ux,+\dot a}
-\equiv y_{ux,+\dot a}^{\mathrm{red}}dr_1
--r_1dy_{uw,+\dot a}^{\mathrm{red}},\qquad
-dy_{wx,+\dot a}
-\equiv y_{wx,+\dot a}^{\mathrm{red}}dr_2
-+r_2dy_{uw,+\dot a}^{\mathrm{red}},
+dy_{ux,\alpha}
+\equiv y_{ux,\alpha}^{\mathrm{red}}dr_1
+-r_1dy_{uw,\alpha}^{\mathrm{red}},\qquad
+dy_{wx,\alpha}
+\equiv y_{wx,\alpha}^{\mathrm{red}}dr_2
++r_2dy_{uw,\alpha}^{\mathrm{red}},
 \end{equation}
 modulo the other retained chord differentials. Hence
 \begin{equation}
@@ -401,7 +401,7 @@ remains in the area wedge, and
 \langle y_{uA}^{\mathrm{red}},y_{AB}^{\mathrm{red}}\rangle
 \langle y_{uB}^{\mathrm{red}},y_{AB}^{\mathrm{red}}\rangle\\
 &\quad\times
-e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,+\dot c}z_e^{+\dot c}}
+e^{-\sum_{e\in I\,\mathrm{(edges)}}y_{e,\rho}z_e^{\rho}}
 \bigwedge_{e\in I^{\mathrm{red}}\setminus T^{\mathrm{red}}}
 (-d^2y_e^{\mathrm{red}}).
 \end{aligned}

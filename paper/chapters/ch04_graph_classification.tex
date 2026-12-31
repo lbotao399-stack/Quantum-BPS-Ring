@@ -47,8 +47,8 @@ For disconnected $S$ with $c\ge2$ edge-bearing components $S_1,\ldots,S_c$, summ
 \begin{v3proofbox}
 \textbf{Proof.} A self-loop is shorted, whereas two resistors between the same nodes divide current in parallel:
 \begin{equation*}
-\text{self-loop: }t_ey_{e,+\dot a}=0\;\;(t_e>0)\implies y_{e,+\dot a}=0,\qquad
-\text{parallel pair: }t_ey_{e,+\dot a}=t_{e'}y_{e',+\dot a},
+\text{self-loop: }t_ey_{e,\alpha}=0\;\;(t_e>0)\implies y_{e,\alpha}=0,\qquad
+\text{parallel pair: }t_ey_{e,\alpha}=t_{e'}y_{e',\alpha},
 \end{equation*}
 so the parallel pair $(y_e,y_{e'})\in\mathbb R^4$ depends on $y_e\in\mathbb R^2$ and one real ratio $t_e/t_{e'}$, spanning at most three real directions.~\hfill\qedsymbol
 \end{v3proofbox}
@@ -77,9 +77,9 @@ The proposition follows from two lemmas.
 
 \begin{v3proofbox}
 \textbf{Proof.}
-In~\eqref{eq-D-lambda}, the root current $\lambda_{n+2}=-\sum_{{v=1}}^{n+1}\lambda_v$ at $\mathcal O(0)$ is fixed by conservation, while an interaction vertex $v\le n+1$ injects $\lambda_v\ne0$ precisely when at least one field at $v$ remains uncontracted (multiple uncontracted fields at the same vertex $v$ enter $\mathcal I_\Gamma(\lambda;z)$ through their single summed source $\lambda_v$). If at most one interaction vertex $v_0\le n+1$ carries a nonzero source, linearity of Kirchhoff's equations forces every chord current to take the collinear form $y_{e,+\dot a}(t)=c_e(t)\,\lambda_{v_0,+\dot a}$, so
+In~\eqref{eq-D-lambda}, the root current $\lambda_{n+2}=-\sum_{{v=1}}^{n+1}\lambda_v$ at $\mathcal O(0)$ is fixed by conservation, while an interaction vertex $v\le n+1$ injects $\lambda_v\ne0$ precisely when at least one field at $v$ remains uncontracted (multiple uncontracted fields at the same vertex $v$ enter $\mathcal I_\Gamma(\lambda;z)$ through their single summed source $\lambda_v$). If at most one interaction vertex $v_0\le n+1$ carries a nonzero source, linearity of Kirchhoff's equations forces every chord current to take the collinear form $y_{e,\alpha}(t)=c_e(t)\,\lambda_{v_0,\alpha}$, so
 \begin{equation*}
-dy_{e,+\dot+}\wedge dy_{e,+\dot-}=(dc_e\wedge dc_e)\,\lambda_{v_0,+\dot+}\lambda_{v_0,+\dot-}=0
+dy_{e,1}\wedge dy_{e,2}=(dc_e\wedge dc_e)\,\lambda_{v_0,1}\lambda_{v_0,2}=0
 \end{equation*}
 and the currents sweep out at most $n<2n$ real directions. A nonzero $n$-loop kernel ($n\ge1$) therefore requires at least two source-carrying interaction vertices; combining Corollary~\ref{b-00188} and Lemma~\ref{b-00207} gives
 \begin{equation}\label{eq-cubiccount}
@@ -125,7 +125,7 @@ We prove Proposition~\ref{b-00225} with the help of two lemmas.
 \rthm{Lemma}{lem-antifield-terminals}{Antifield terminals} \emph{Every contraction pairs a $b$ or $\beta$ factor with a $c$ or $\gamma$ factor. A gauge or matter vertex of~\eqref{eq-B-10} supplies one $b$ or $\beta$ factor, and a $\bar W$ vertex none.}
 
 \begin{v3proofbox}
-\textbf{Proof.} In~\eqref{eq-B-10}, each gauge ($bcc$) or matter ($\gamma c\beta$) monomial carries one $(b,\beta)$ antifield terminal, whereas $\bar W(\gamma,\bar w)$ depends on $\gamma_i$ and $\bar w_{\dot a}^A=-\tfrac12\partial_{+\dot a}c^A$~\eqref{footnote-16--eq3.4} and supplies zero $(b,\beta)$ terminals.~\hfill\qedsymbol
+\textbf{Proof.} In~\eqref{eq-B-10}, each gauge ($bcc$) or matter ($\gamma c\beta$) monomial carries one $(b,\beta)$ antifield terminal, whereas $\bar W(\gamma,\bar w)$ depends on $\gamma_i$ and $\bar w_{\alpha}^A=\partial_{\alpha}c^A$~\eqref{footnote-16--eq3.4} and supplies zero $(b,\beta)$ terminals.~\hfill\qedsymbol
 \end{v3proofbox}
 
 \rthm{Lemma}{b-00228}{Internal edges} \emph{A nonzero connected $n$-loop graph of $Q_n$ \chg{($n\ge0$)} has at least $n$ edges between interaction vertices.}

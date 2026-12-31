@@ -4,9 +4,9 @@ The tree-level differential $Q_0$ contracts one letter and is a derivation of th
 \begin{equation}\label{eq-2-29}
 \begin{aligned}
 &Q_1(AB)-(Q_1A)B-(-1)^{|A|}A(Q_1B)\\
-&\qquad=-\frac1{64\pi^2}\int d^3\theta\,
+&\qquad=-\frac1{16\pi^2}\int d^3\theta\,
 C_{XRD}C_{YRE}
-(\partial_{+\dot a}C^D)(\partial_+{}^{\dot a}C^E)
+(\partial_{\alpha}C^D)(\partial^{\alpha}C^E)
 \frac{\delta A}{\delta C^X(\theta)}\frac{\delta B}{\delta C^Y(\theta)}.
 \end{aligned}
 \end{equation}
@@ -77,18 +77,18 @@ Q_2\mathcal I=Q_3\mathcal I=\cdots=0.
 Q_0\mathcal I=\{\mathcal I,\mathcal I\}
 ={}&\chg{2i}c^A(t_A)^j{}_i\gamma_j
 \frac{\partial\bar W}{\partial\gamma_i}
-\chg{+2}c^AC^B{}_{AC}\bar w^C_{\dot a}
-\frac{\partial_L\bar W}{\partial \bar w^B_{\dot a}}=0.
+\chg{+2}c^AC^B{}_{AC}\bar w^C_{\alpha}
+\frac{\partial_L\bar W}{\partial \bar w^B_{\alpha}}=0.
 \end{aligned}
 \end{equation*}
 
 At one loop ($n=1$), $Q_1\mathcal I=\frac12\{\mathcal I,\mathcal I,\mathcal I\}$ is evaluated by the one-loop triangle fan ($\mathcal I_{\triangle}=\frac12$). The pure-gauge $(bcc)^3$ loop vanishes identically because the adjoint generators $(t_A^{\mathrm{adj}})^D{}_E=iC^D{}_{AE}$ are antisymmetric ($\operatorname{Tr}_{\mathrm{adj}}(t_A^{\mathrm{adj}}\{t_B^{\mathrm{adj}},t_C^{\mathrm{adj}}\})=0$), whereas the two opposite cyclic orientations of the matter $(c\gamma\beta)^3$ loop sum to the symmetrized trace~\eqref{eq-2-41}:
 \begin{equation}\label{b-00478}
 Q_1\mathcal I
-=\chg{-\frac{i}{128\pi^2}}
+=\chg{-\frac{i}{32\pi^2}}
 \operatorname{Tr}_R\!\left(t_A\{t_B,t_C\}\right)
-c^A(\partial_{+\dot a}c^B)
-(\partial_+{}^{\dot a}c^C)=0.
+c^A(\partial_{\alpha}c^B)
+(\partial^{\alpha}c^C)=0.
 \end{equation}
 Finally, every monomial of $\mathcal I$ contains at most one antifield $b$ or $\beta$, so for $n\ge2$ the antifield count~\eqref{eq-antifield-loss} would require
 \begin{equation*}
@@ -306,19 +306,19 @@ Substituting the operatope representation~\eqref{eq-operatope} into~\eqref{b-005
 |V|=n+2,\ |I|=2n+1\\(n+1,n+2)\in I}}
 \Bigg[\int_{\substack{y\in\Delta_\Gamma\\
 \sum_{e:e(0)=v}y_e-\sum_{e:e(1)=v}y_e=\lambda_v}}\\
-&\qquad\quad e^{-\sum_{e\in I}y_{e,+\dot a}z_e^{+\dot a}}
+&\qquad\quad e^{-\sum_{e\in I}y_{e,\alpha}z_e^{\alpha}}
 \bigwedge_{e\in I\setminus T}(-d^2y_e)\\
 &\qquad\times\prod_{(v,w)\in I\setminus\{(n+1,n+2)\}}^{\mathrm{edge\ order}}
 \Delta_{vw}(\mathcal I_1\cdots\mathcal I_nA_{n+1}B_{n+2})
 \Bigg]_{\mathrm{jets},\,z_{(v)}=z,\,z_e=0}.
 \end{aligned}
 \end{equation}
-Here $T\subset I$ is any spanning tree containing the marked edge $(n+1,n+2)$, the $n=|I|-|T|$ complementary chords carry $-d^2y_e=-dy_{e,+\dot+}\wedge dy_{e,+\dot-}$, and current conservation holds at every vertex. Derivatives on contracted input letters act via~\eqref{eq-sum-spinor-conventions} and edge displacements,
+Here $T\subset I$ is any spanning tree containing the marked edge $(n+1,n+2)$, the $n=|I|-|T|$ complementary chords carry $-d^2y_e=-dy_{e,1}\wedge dy_{e,2}$, and current conservation holds at every vertex. Derivatives on contracted input letters act via~\eqref{eq-sum-spinor-conventions} and edge displacements,
 \begin{equation}\label{eq-product-current-insertion}
-\frac{\partial}{\partial z_e^{+\dot a}}
-e^{-\sum_{f\in I}y_{f,+\dot b}z_f^{+\dot b}}
-=-y_{e,+\dot a}
-e^{-\sum_{f\in I}y_{f,+\dot b}z_f^{+\dot b}},
+\frac{\partial}{\partial z_e^{\alpha}}
+e^{-\sum_{f\in I}y_{f,\beta}z_f^{\beta}}
+=-y_{e,\alpha}
+e^{-\sum_{f\in I}y_{f,\beta}z_f^{\beta}},
 \end{equation}
 while $\lambda_v$ differentiates surviving output fields at $v$ before setting $z_e=0$ and $z_{(v)}=z$. Section~\ref{sec-forests} classifies the contributing graphs as product forests and reduces their current integrals polynomially.
 
@@ -353,24 +353,24 @@ In $\mathcal N=4$ Yang--Mills theory with superfield action~\eqref{eq-A-15}, the
 &(A\star B)_{\mathrm{1\text{-}loop}}(z)
 =\hbar\{\mathcal I,A,B\}^{\{(2,3)\},0}(z)
 \\
-&\quad=\frac{i\hbar}{32\pi^2}\int_0^1dr_1\int_0^{1-r_1}dr_2
+&\quad=\frac{i\hbar}{8\pi^2}\int_0^1dr_1\int_0^{1-r_1}dr_2
 \int d^3\theta\,C_X{}^{YZ}
 \int d^4z_1\,d^4z_2\\
-&\qquad\times(\partial_{+\dot a}C^X)
+&\qquad\times(\partial_{\alpha}C^X)
 \big(z+r_1z_1+(1-r_1)z_2,\theta\big)\\
 &\qquad\times\left.
-\partial_{2,+}{}^{\dot a}
+\partial_{(2)}{}^{\alpha}
 \left(\frac{\delta A(z_{(2)})}{\delta C^Y(z_{(2)}+z_1,\theta)}\right)
 \right|_{z_{(2)}=z+r_2(z_2-z_1)}
 \frac{\delta B(z)}{\delta C^Z(z+z_2,\theta)},
 \end{aligned}
 \end{equation}
-where $\partial_{2,+}{}^{\dot a}$ differentiates uncontracted fields in $A(z_{(2)})$ prior to setting $z_{(2)}=z+r_2(z_2-z_1)$. In particular, when $A$ and $B$ contain no input holomorphic derivatives ($z_1=z_2=0$), integrating $\int_{\Delta^2}dr_1\,dr_2=\tfrac12$ reduces~\eqref{eq-2-34} immediately to
+where $\partial_{(2)}{}^{\alpha}$ differentiates uncontracted fields in $A(z_{(2)})$ prior to setting $z_{(2)}=z+r_2(z_2-z_1)$. In particular, when $A$ and $B$ contain no input holomorphic derivatives ($z_1=z_2=0$), integrating $\int_{\Delta^2}dr_1\,dr_2=\tfrac12$ reduces~\eqref{eq-2-34} immediately to
 \begin{equation*}
 (A\star B)_{\mathrm{1\text{-}loop}}(z)\big|_{\text{no input derivatives}}
-=\frac{i\hbar}{64\pi^2}\int d^3\theta\,C_X{}^{YZ}
-(\partial_{+\dot a}C^X)(z,\theta)\,
-\partial_+{}^{\dot a}\!\left(\frac{\delta A}{\delta C^Y(\theta)}\right)
+=\frac{i\hbar}{16\pi^2}\int d^3\theta\,C_X{}^{YZ}
+(\partial_{\alpha}C^X)(z,\theta)\,
+\partial^{\alpha}\!\left(\frac{\delta A}{\delta C^Y(\theta)}\right)
 \frac{\delta B}{\delta C^Z(\theta)},
 \end{equation*}
 and its $Q_0$-variation cancels~\eqref{eq-2-29}. Appendix~\ref{app-explicit} contains the two-loop product.
@@ -396,29 +396,29 @@ with $I=\chg{-}\int_{\mathbb C^2}\Omega\wedge[\mathcal I]_{(0,2)}$, and local in
 \qquad
 \mathbf Q_L=\bar\partial+(I[L],\,\cdot\,)_L\chg{-}\hbar\Delta_L.
 \end{equation}
-For separated insertions, holomorphic descent~\cite[Sections 2.2--2.3]{semichiral} provides the antiholomorphic translation homotopy: writing $A(z,\bar\theta)[L]$ for the full Dolbeault multiplet of $A[L]$ in the coordinates~\eqref{eq-B-7}, its $(0,1)$-form descendant satisfies
+For separated insertions, holomorphic descent~\cite[Sections 2.2--2.3]{semichiral} provides the antiholomorphic translation homotopy: writing $A(z,d\bar z)[L]$ for the full Dolbeault multiplet of $A[L]$ in the coordinates~\eqref{eq-B-7}, its $(0,1)$-form descendant satisfies
 \begin{equation}\label{eq-ring-descendant}
 \begin{aligned}
 A^{(1)}(z)[L]
-&=\frac14d\bar z^{\dot a}
-\left.\frac{\partial_L A(z,\bar\theta)[L]}{\partial\bar\theta^{\dot a}}
-\right|_{\bar\theta=0},\\
+&=d\bar z^{\bar i}
+\left.\frac{\partial_L A(z,d\bar z)[L]}{\partial(d\bar z^{\bar i})}
+\right|_{d\bar z=0},\\
 \mathbf Q_L A^{(1)}[L]+\bar\partial_z A[L]&=(\mathbf QA)^{(1)}[L].
 \end{aligned}
 \end{equation}
-In particular, when $\mathbf QA=0$, writing $A^{(1)}[L]=d\bar z^{\dot a}A^{(1)}_{-\dot a}[L]$ expresses antiholomorphic derivatives as $\mathbf Q_L$-exact:
+In particular, when $\mathbf QA=0$, writing $A^{(1)}[L]=d\bar z^{\bar i}A^{(1)}_{\bar i}[L]$ expresses antiholomorphic derivatives as $\mathbf Q_L$-exact:
 \begin{equation}\label{eq-ring-descendant-component}
-A^{(1)}[L]=d\bar z^{\dot a}A^{(1)}_{-\dot a}[L],\qquad
-\frac{\partial A[L]}{\partial \bar z^{\dot a}}
+A^{(1)}[L]=d\bar z^{\bar i}A^{(1)}_{\bar i}[L],\qquad
+\frac{\partial A[L]}{\partial \bar z^{\bar i}}
 =\bigl(\bar\partial+(I[L],\,\cdot\,)_L\chg{-}\hbar\Delta_L\bigr)
-A^{(1)}_{-\dot a}[L].
+A^{(1)}_{\bar i}[L].
 \end{equation}
 
 Recall from~\eqref{eq-C-explicit-propagator} and~\eqref{eq-C-heat-spatial} the Bochner--Martinelli residue normalization on any positively oriented embedded three-sphere $S^3$ linking the origin once:
 \begin{equation}\label{eq-ring-propagator-residue}
 \begin{gathered}
 [P_{0,\infty}(z)]_\Omega
-=-\frac{\bar z_{\dot a}d\bar z^{\dot a}}
+=-\frac{\epsilon^{ij}\bar z_i\,d\bar z_j}
 {8\pi^2|z|_E^4},\qquad
 d\bigl(\Omega\wedge[P_{0,\infty}]_\Omega\bigr)
 =\delta_E^{(4)}(z)d^4x_E,\\

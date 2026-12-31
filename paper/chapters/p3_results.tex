@@ -96,7 +96,7 @@ $SO(9)$, $Sp(4)$, $j\le33$ & $4{,}120$ & $76{,}260$ & $118{,}848{,}816$ & $0$ & 
 
 The simplest excess of $SO(2n+1)$ over $Sp(n)$ involves the gaugino bilinear
 \begin{equation}\label{eq-orthogonal-glueball-def}
-S=\operatorname{tr}_N\bigl((\partial_{+\dot+}c)(\partial_{+\dot-}c)\bigr)\in(0,0,0;1,1)_2,\qquad j=6 .
+S=4\operatorname{tr}_N\bigl((\partial_{1}c)(\partial_{2}c)\bigr)\in(0,0,0;1,1)_2,\qquad j=6 .
 \end{equation}
 All its powers are gravitons, and $\mathbf Q(S^p)=0$. Classically $[S^p]\ne0$ for $p\le N-3$ in $SO(N)$ but only for $p\le n$ in $Sp(n)$~\cite{CDSW,WittenSpSO,EtingofII,KvLM}. In $SO(2n+1)$ there are thus $n-2$ extra powers, $S^{n+1},\ldots,S^{2n-2}$. They vanish on the Cartan subalgebra, so they may be targets of a lift. We find that all of them are.
 
@@ -221,17 +221,17 @@ For $SU(2)$ the fortuitous classes $\mathcal O_7$ and $\mathcal O_{16}$ of~\cite
 \paragraph{Massive SQED.}\phantomsection\label{sec-results-SQED}
 The simplest two-loop lift we know, and the first that we found, occurs for $U(1)$ with chiral multiplets of charges $+1,-1,0$ and $\bar W=\frac m2\gamma_0^2+y\gamma_0\gamma_+\gamma_-$. The class
 \begin{equation}\label{local-ch9-sqed-source}
-\mathcal O_0=-i\Big[\beta^+\beta^-b^2
+\mathcal O_0=2i\Big[\beta^+\beta^-b^2
 +\frac ym(\gamma_-\beta^--\gamma_+\beta^+)\beta^0b^2
-+\frac{iy^2}{3m}\gamma_+\gamma_-b^3\Big]\partial_{+\dot a}c
++\frac{iy^2}{3m}\gamma_+\gamma_-b^3\Big]\partial_{\alpha}c
 \end{equation}
 has $d_1=0$ and
 \begin{equation}\label{local-ch9-sqed-lift}
 d_2[\mathcal O_0]_{\hbar}
-=\frac{2y^4}{m^2(64\pi^2)^2}\Big[
-\partial_{+\dot a}(\gamma_+\gamma_-)
-\,\partial_{+\dot b}\partial_{+\dot c}(\gamma_+\gamma_-)
-\,\partial_+{}^{\dot b}\partial_+{}^{\dot c}(\gamma_+\gamma_-)
+=-\frac{4y^4}{m^2(16\pi^2)^2}\Big[
+\partial_{\alpha}(\gamma_+\gamma_-)
+\,\partial_{\beta}\partial_{\rho}(\gamma_+\gamma_-)
+\,\partial^{\beta}\partial^{\rho}(\gamma_+\gamma_-)
 \Big]_{\hbar}\ne0 .
 \end{equation}
 The matrices are small, so the example is a convenient first test of an implementation of $Q_1$ and $Q_2$.

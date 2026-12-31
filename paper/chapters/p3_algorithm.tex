@@ -13,12 +13,12 @@ We describe $\mathcal N=4$ Yang--Mills theory, where a large symmetry makes the 
 
 \subsection{Blocks: Taylor diagrams}\label{sec-alg-blocks}
 
-The undifferentiated ghost drops out of local operators. A letter is therefore a Taylor coefficient of the superfield $C(z^+,\theta)$ of positive order in the five variables $(z^{+\dot+},z^{+\dot-}\,|\,\theta_1,\theta_2,\theta_3)$. We call its order $k\ge1$ the \emph{size} of the letter. For example $\gamma^I$ and $\partial_{+\dot a}c$ have size one, while $\beta_I$, $\partial_{+\dot a}\gamma^I$ and $\partial_{+\dot a}\partial_{+\dot b}c$ have size two. A cochain of $Y$ letters has total size
+The undifferentiated ghost drops out of local operators. A letter is therefore a Taylor coefficient of the superfield $C(z,\theta)$ of positive order in the five variables $(z^{1},z^{2}\,|\,\theta_1,\theta_2,\theta_3)$. We call its order $k\ge1$ the \emph{size} of the letter. For example $\gamma^I$ and $\partial_{\alpha}c$ have size one, while $\beta_I$, $\partial_{\alpha}\gamma^I$ and $\partial_{\alpha}\partial_{\beta}c$ have size two. A cochain of $Y$ letters has total size
 \begin{equation}\label{eq-alg-degree}
 d=\Theta+n_++n_-,\qquad j=2d+n_++n_- .
 \end{equation}
 
-Linear substitutions of the five variables generate $\mathfrak{gl}(2|3)$ and commute with $Q_0$. Its irreducible representations in this complex are labelled by Young diagrams with $d$ boxes~\cite{Sergeev,BereleRegev}. We label them by the diagram $t=(t_1\ge t_2\ge\cdots)$ in the convention in which each $\theta_I$ fills a horizontal strip and each dotted derivative a vertical strip. Three horizontal and two vertical strips can cover $t$ only if $t_4\le2$, and the lowest level at which $t$ occurs is
+Linear substitutions of the five variables generate $\mathfrak{gl}(2|3)$ and commute with $Q_0$. Its irreducible representations in this complex are labelled by Young diagrams with $d$ boxes~\cite{Sergeev,BereleRegev}. We label them by the diagram $t=(t_1\ge t_2\ge\cdots)$ in the convention in which each $\theta_I$ fills a horizontal strip and each coordinate derivative a vertical strip. Three horizontal and two vertical strips can cover $t$ only if $t_4\le2$, and the lowest level at which $t$ occurs is
 \begin{equation}\label{eq-alg-window}
 j_{\min}(t)=2|t|+|t_{>3}|,\qquad |t_{>3}|:=t_4+t_5+\cdots .
 \end{equation}
@@ -78,7 +78,7 @@ As an example take $GFF_{12}^+$ in $SU(3)$ at level $38$. The block has $22{,}64
 \subsection{The first differential}\label{sec-alg-first}
 
 \paragraph{One target.}
-At each order $\hbar^r$ the loop corrections remove one $\theta_1\theta_2\theta_3$ and add one $\partial_{+\dot+}\partial_{+\dot-}$ per loop. The substitutions of $\mathfrak{gl}(2|3)$ acquire $\hbar$-corrections, and with these $d_1$ is equivariant up to the corresponding one-dimensional character. On diagrams this gives the simple rule
+At each order $\hbar^r$ the loop corrections remove one $\theta_1\theta_2\theta_3$ and add one $\partial_{1}\partial_{2}$ per loop. The substitutions of $\mathfrak{gl}(2|3)$ acquire $\hbar$-corrections, and with these $d_1$ is equivariant up to the corresponding one-dimensional character. On diagrams this gives the simple rule
 \begin{equation}\label{eq-alg-routing}
 d_1:\ H^Y(t)\longrightarrow H^{Y}(t^{(1)}),\qquad
 t^{(r)}=(t_1-r,\,t_2-r,\,t_3-r,\,\underbrace{2,\ldots,2}_{r},\,t_4,t_5,\ldots).
