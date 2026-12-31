@@ -708,12 +708,12 @@ At $n=0$ this is the classical differential~\eqref{eq-B-15}.
 
 \subsubsection{Summary of Feynman rules}\label{sec-ch3-feynman-rules}
 
-Figure~\ref{fig-ch3-feynman-rules} lists the propagators and vertices of the action~\eqref{eq-B-8}.
+Figure~\ref{fig-ch3-feynman-rules} gives the propagators and vertex factors of~\eqref{eq-B-8}. Since $I=-\int\Omega\wedge[\mathcal I]_{(0,2)}$, each interaction in $e^{-I/\hbar}$ carries $+\Omega_v/\hbar$. Field labels specify the legs. The vertex factor is their ordered coefficient.
 
 \begin{figure}[ht!]
 \centering
 \begin{tikzpicture}[x=1cm,y=1cm]
-\draw[rounded corners=6pt,draw=\vthreeframe,fill=black!2,line width=0.5pt] (0,0) rectangle (15.2,9.55);
+\draw[rounded corners=6pt,draw=\vthreeframe,fill=black!2,line width=0.5pt] (0,-.46) rectangle (15.2,9.55);
 \tikzset{
   frdot/.style={circle,fill=\vthreecol,inner sep=1.45pt},
   frsq/.style={rectangle,draw=\vthreecol,fill=white,line width=0.65pt,inner sep=2.5pt},
@@ -760,45 +760,57 @@ Figure~\ref{fig-ch3-feynman-rules} lists the propagators and vertices of the act
 
 \draw[draw=\vthreeframe,line width=0.4pt] (0.35,5.68)--(14.85,5.68);
 
-% Row 4: Cubic gauge vertex
-\coordinate (vg) at (2.35,4.86);
-\draw[fgline] (1.15,4.86)--(vg);
-\draw[fgline] (vg)--(3.35,5.28);
-\draw[fgline] (vg)--(3.35,4.44);
+% Vertex factors in the order of the incident legs
+\node[anchor=west,font=\scriptsize\bfseries,text=\vthreecol] at (.45,5.36) {Ordered legs};
+\node[anchor=west,font=\scriptsize\bfseries,text=\vthreecol] at (5.35,5.36) {Vertex factor};
+\node[anchor=east,font=\scriptsize,text=\vthreecol] at (14.85,5.36) {measure at $v$\enspace $\Omega_v/\hbar$};
+% Gauge
+\coordinate (vg) at (2.35,4.52);
+\draw[fgline] (1.15,4.52)--(vg);
+\draw[fgline] (vg)--(3.35,4.93);
+\draw[fgline] (vg)--(3.35,4.11);
 \node[frdot] at (vg) {};
-\node[above left=1pt,font=\tiny,text=\vthreecol] at (vg) {$z_{(v)}$};
-\node[left,font=\scriptsize,text=\vthreecol] at (1.15,4.86) {$b_A$};
-\node[right,font=\scriptsize,text=\vthreecol] at (3.35,5.28) {$c^B$};
-\node[right,font=\scriptsize,text=\vthreecol] at (3.35,4.44) {$c^C$};
-\node[anchor=west,font=\small,text=\vthreecol] at (5.35,4.86) {$+\dfrac{1}{\hbar}\displaystyle\int_{\mathbb C^2}\Omega_v\,\Bigl(\frac12\,b_A C^A{}_{BC}c^Bc^C\Bigr)$};
-
-% Row 5: Matter-gauge vertex
-\coordinate (vm) at (2.35,3.26);
-\draw[fgline] (vm)--(2.35,3.84);
-\draw[fmline] (1.25,2.86)--(vm);
-\draw[fmline] (vm)--(3.45,2.86);
+\node[left,font=\scriptsize] at (1.15,4.52) {$b_A$};
+\node[right,font=\scriptsize] at (3.35,4.93) {$c^B$};
+\node[right,font=\scriptsize] at (3.35,4.11) {$c^C$};
+\node[anchor=west,font=\small] at (5.35,4.52)
+  {$(b_A,c^B,c^C)\;\longmapsto\;\tfrac12(C^A{}_{BC}-C^A{}_{CB})=C^A{}_{BC}$};
+% Matter
+\coordinate (vm) at (2.35,3.11);
+\draw[fgline] (vm)--(2.35,3.63);
+\draw[fmline] (1.25,2.71)--(vm);
+\draw[fmline] (vm)--(3.45,2.71);
 \node[frdot] at (vm) {};
-\node[below=2pt,font=\tiny,text=\vthreecol] at (vm) {$z_{(v)}$};
-\node[above=1pt,font=\scriptsize,text=\vthreecol] at (2.35,3.84) {$c^A$};
-\node[left,font=\scriptsize,text=\vthreecol] at (1.25,2.86) {$\gamma_j$};
-\node[right,font=\scriptsize,text=\vthreecol] at (3.45,2.86) {$\beta^i$};
-\node[anchor=west,font=\small,text=\vthreecol] at (5.35,3.26) {$+\dfrac{1}{\hbar}\displaystyle\int_{\mathbb C^2}\Omega_v\,\bigl(i\,\gamma_j(t_A)^j{}_ic^A\beta^i\bigr)$};
-
-% Row 6: Superpotential vertex Wbar(gamma, bar w)
-\coordinate (vw) at (2.35,1.88);
-\draw[fmline] (1.25,2.26)--(vw);
-\draw[fmline] (1.25,1.50)--(vw);
-\draw[fgline] (vw)--(3.45,2.26);
-\draw[fgline] (vw)--(3.45,1.50);
+\node[above=0pt,font=\scriptsize] at (2.35,3.63) {$c^A$};
+\node[left,font=\scriptsize] at (1.25,2.71) {$\gamma_j$};
+\node[right,font=\scriptsize] at (3.45,2.71) {$\beta^i$};
+\node[anchor=west,font=\small] at (5.35,3.36)
+  {$(\gamma_j,c^A,\beta^i)\;\longmapsto\;i(t_A)^j{}_i$};
+\node[anchor=west,font=\small] at (5.35,2.84)
+  {$(\gamma_j,\beta^i,c^A)\;\longmapsto\;-i(t_A)^j{}_i$};
+% The outgoing ghost legs each carry a holomorphic derivative.
+\coordinate (vw) at (2.35,1.60);
+\draw[fmline] (1.25,2.03)--(vw);
+\draw[fmline] (1.25,1.17)--(vw);
+\draw[fgline] (vw)--(3.53,2.03) node[pos=.78,above=2pt,font=\tiny] {$e_1$};
+\draw[fgline] (vw)--(3.53,1.17) node[pos=.78,below=2pt,font=\tiny] {$e_s$};
 \node[frdot] at (vw) {};
-\node[below=3pt,font=\tiny,text=\vthreecol] at (vw) {$z_{(v)}$};
-\node[left,font=\scriptsize,text=\vthreecol] at (1.25,2.26) {$\gamma$};
-\node[left,font=\scriptsize,text=\vthreecol] at (1.25,1.50) {$\gamma$};
-\node[font=\tiny,text=\vthreecol] at (1.35,1.88) {$\vdots$};
-\node[right,font=\scriptsize,text=\vthreecol] at (3.45,2.26) {$\bar w_{\dot a}^A$};
-\node[right,font=\scriptsize,text=\vthreecol] at (3.45,1.50) {$\bar w_{\dot b}^B$};
-\node[anchor=west,font=\small,text=\vthreecol] at (5.35,1.88) {$+\dfrac{1}{\hbar}\displaystyle\int_{\mathbb C^2}\Omega_v\,\bar W(\gamma,\bar w),\qquad \bar w_{\dot a}^A=-\frac12\,\partial_{+\dot a}c^A$};
-
+\node[left,font=\scriptsize] at (1.25,2.03) {$\gamma_{j_1}$};
+\node[left,font=\scriptsize] at (1.25,1.17) {$\gamma_{j_r}$};
+\node[font=\tiny] at (1.14,1.65) {$\vdots$};
+\node[font=\tiny] at (3.72,1.65) {$\vdots$};
+\node[right,font=\scriptsize] at (3.53,2.03) {$c^{A_1}$};
+\node[right,font=\scriptsize] at (3.53,1.17) {$c^{A_s}$};
+\node[anchor=west,font=\scriptsize] at (5.35,2.14)
+  {$r$ matter legs and $s$ outgoing ghost jets $\longmapsto$};
+\node[anchor=west,font=\small] at (5.35,1.28)
+  {$\displaystyle
+    \left.\frac{\partial_L}{\partial\bar w_{\dot a_s}^{A_s}}\cdots
+    \frac{\partial_L}{\partial\bar w_{\dot a_1}^{A_1}}
+    \frac{\partial^r\bar W}{\partial\gamma_{j_r}\cdots\partial\gamma_{j_1}}
+    \right|_{\gamma=\bar w=0}
+    \prod_{\ell=1}^{s}(-y_{e_\ell,+\dot a_\ell})$};
+\begin{scope}[yshift=-.46cm]
 % Row 7: Local operator root O(0)
 \coordinate (vo) at (2.35,0.62);
 \draw[fplain] (1.30,0.92)--(vo);
@@ -807,22 +819,23 @@ Figure~\ref{fig-ch3-feynman-rules} lists the propagators and vertices of the act
 \draw[fdplain] (vo)--(3.40,0.32);
 \node[frsq] at (vo) {};
 \node[below=4pt,font=\tiny,text=\vthreecol] at (vo) {$0$};
-\node[anchor=west,font=\small,text=\vthreecol] at (5.35,0.62) {$\mathcal O(0)$ at the origin (fixed unintegrated operator vertex)};
+\node[anchor=west,font=\small,text=\vthreecol] at (5.35,0.62) {$\mathcal O(0)$, fixed insertion without a vertex measure};
+\end{scope}
 \end{tikzpicture}
-\caption{\chg{Feynman rules of the holomorphic--Dolbeault BV theory~\eqref{eq-B-8}--\eqref{eq-B-10}. Solid arrows denote $(c,b)$ gauge--ghost propagators, dashed arrows denote $(\beta,\gamma)$ matter propagators, and the double slash denotes the heat-kernel cut $[K_\varepsilon]_\Omega$ appearing in $Q_n$ and the higher brackets~\eqref{eq-A-28}.}}
+\caption{\chg{Feynman rules for~\eqref{eq-B-10}. Take one left derivative per leg in the displayed order, then set the fields to zero. Interchanging two odd legs reverses the sign. For $\bar W$, the $\ell$th contracted ghost leg carries $\partial/\partial z_{e_\ell}^{+\dot a_\ell}$ on its own outgoing propagator or heat kernel, equivalently $-y_{e_\ell,+\dot a_\ell}$ in~\eqref{eq-C-current-delta-integral}. For an open jet, differentiate the external field instead. Either $r$ or $s$ may vanish.}}
 \label{fig-ch3-feynman-rules}
 \end{figure}
 \FloatBarrier
 
-For a correlation function or an effective amplitude, draw all graphs with these propagators and vertices, divide each unlabelled graph by $|\operatorname{Aut}\Gamma|$, and keep the signs from the odd fields and from the odd one-forms $[P]_\Omega$.
+For correlators and effective amplitudes, divide each unlabelled graph by $|\operatorname{Aut}\Gamma|$. Keep the signs from odd fields and one-forms as in Appendix~\ref{sec-not-wick}.
 
-For $Q_n\mathcal O(0)$ the rules change as follows.
+For $Q_n\mathcal O(0)$ use the same vertex tensors with the bracket contractions $+\Delta_{vw}$ of~\eqref{eq-W-fibre-explicit} in place of the Wick contractions $-\Delta_{vw}$. Strip off the powers of $\hbar$ from the outset.
 \begin{enumerate}[itemsep=1pt,topsep=3pt]
 \item Draw the connected $n$-loop graphs with $n+1$ interaction vertices $\mathcal I(z_{(v)})$, one root $\mathcal O(0)$ and $2n+1$ edges. Divide by the symmetry factor that fixes the root.
 \item Replace the product of propagators by the cut sum~\eqref{eq-C-heat-edge-cut}, in which one edge at a time carries $K_\varepsilon$.
 \item Integrate the positions with $\bigwedge_v\Omega_v$, take $\varepsilon\downarrow0$, and reduce the remaining letters to $H(\bar\partial)$.
 \end{enumerate}
-The powers of $\hbar$ combine to $\hbar^n$. The ordering rule that fixes all signs is in Appendix~\ref{sec-not-wick}.
+The $2n+1$ lines and $n+1$ vertices give $\hbar^{2n+1-(n+1)}=\hbar^n$.
 
 \subsection{Positive Schwinger times and the operatope}\label{positive-schwinger-times-and-the-operatope}
 
