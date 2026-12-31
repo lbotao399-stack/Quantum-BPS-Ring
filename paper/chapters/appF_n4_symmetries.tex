@@ -16,7 +16,7 @@ where undotted and dotted indices are raised and lowered with $\epsilon^{+-}=\ep
 \begin{equation}\label{eq-appF-F-decomp}
 F_{b\dot b,a\dot a}^A:=\partial_{b\dot b}A_{a\dot a}^A-\partial_{a\dot a}A_{b\dot b}^A+C^A{}_{BC}A_{b\dot b}^BA_{a\dot a}^C=-\epsilon_{\dot b\dot a}f_{ba}^A-\epsilon_{ba}\bar f_{\dot b\dot a}^A.
 \end{equation}
-In Section~\ref{canonical-changes-of-variables}, integrating out $D^A=g^2\bar\phi_j(t_A)^j{}_i\phi^i=-ig^2C^A{}_{BC}\bar\phi_I{}^B\phi^{IC}$ and $\mathcal F^{IA}=-\delta^{AB}\partial\bar W_{\mathrm{phys}}/\partial\bar\phi_I{}^B$ makes the scalar potential $SO(6)_R\cong SU(4)_R$ invariant when $\bar W_{\mathrm{phys}}(\bar\phi)=\frac{i\sqrt2\,g}{3!}\varepsilon_{IJK}C_{ABC}\delta^{AD}\delta^{BE}\delta^{CF}(\bar\phi_I)_D(\bar\phi_J)_E(\bar\phi_K)_F$. This coincides directly with the unit-coefficient superpotential~\eqref{b-01022} at $2g^2=1$---equivalently, pulling an overall $1/g_{\mathrm{YM}}^2$ out of the full $\mathcal N=4$ action sets $2g^2=1$ in the unit-normalized classical Lagrangian while $\hbar=g_{\mathrm{YM}}^2$ counts loops, so on the physical Lagrangian subspace~\eqref{eq-B-13} gives $\delta^{AB}b_B^{(0)}\leftrightarrow-\frac12 f_{++}^A$ (keeping $g$ explicit in~\eqref{eq-B-13} inserts the factor $2g^2$ via $\delta^{AB}b_B^{(0)}\leftrightarrow-\frac1{4g^2}f_{++}^A$).
+In Section~\ref{canonical-changes-of-variables}, integrating out $D^A=g^2\bar\phi_j(t_A)^j{}_i\phi^i=-ig^2C^A{}_{BC}\bar\phi_I{}^B\phi^{IC}$ and $\mathcal F^{IA}=-\delta^{AB}\partial\bar W_{\mathrm{phys}}/\partial\bar\phi_I{}^B$ makes the scalar potential $\mathrm{Spin}(6)_R\cong SU(4)_R$ invariant when $\bar W_{\mathrm{phys}}(\bar\phi)=\frac{i\sqrt2\,g}{3!}\varepsilon_{IJK}C_{ABC}\delta^{AD}\delta^{BE}\delta^{CF}(\bar\phi_I)_D(\bar\phi_J)_E(\bar\phi_K)_F$. This coincides directly with the unit-coefficient superpotential~\eqref{b-01022} at $2g^2=1$---equivalently, pulling an overall $1/g_{\mathrm{YM}}^2$ out of the full $\mathcal N=4$ action sets $2g^2=1$ in the unit-normalized classical Lagrangian while $\hbar=g_{\mathrm{YM}}^2$ counts loops, so on the physical Lagrangian subspace~\eqref{eq-B-13} gives $\delta^{AB}b_B^{(0)}\leftrightarrow-\frac12 f_{++}^A$ (keeping $g$ explicit in~\eqref{eq-B-13} inserts the factor $2g^2$ via $\delta^{AB}b_B^{(0)}\leftrightarrow-\frac1{4g^2}f_{++}^A$).
 
 Let $\mathcal I,\mathcal J\in\{1,2,3,4\}$ be fundamental $SU(4)_R$ indices with $\varepsilon^{1234}=\varepsilon_{1234}=1$. At $2g^2=1$, the six real scalars assemble into an antisymmetric $SU(4)_R$ tensor $\Phi_{\mathcal I\mathcal J}^A=-\Phi_{\mathcal J\mathcal I}^A$ obeying $\Phi^{\mathcal I\mathcal J,A}=\frac12\varepsilon^{\mathcal I\mathcal J\mathcal K\mathcal L}\Phi_{\mathcal K\mathcal L}^A$, and the four chiral and four antichiral Weyl fermions assemble into $\Psi_{a,\mathcal I}^A$ ($\bar{\mathbf 4}$) and $\bar\Psi_{\dot a}^{\mathcal I A}$ ($\mathbf 4$):
 \begin{equation}\label{eq-appF-su4-assembly}
@@ -42,17 +42,26 @@ Q_b^{\mathcal I}\Psi_{a,\mathcal J}^A=\frac1{\sqrt2}\,\delta^{\mathcal I}{}_{\ma
 \bar Q_{\dot b,\mathcal I}\bar\Psi_{\dot a}^{\mathcal J A}=\sqrt2\,\delta_{\mathcal I}{}^{\mathcal J}\,\bar f_{\dot b\dot a}^A+\frac1{\sqrt2}\,\epsilon_{\dot b\dot a}\,C^A{}_{BC}\Phi_{\mathcal I\mathcal K}^B\Phi^{\mathcal J\mathcal K,C}.
 \end{gathered}
 \end{equation}
-Comparing $\mathcal I=4$ in~\eqref{eq-appF-16-supercharges} with Section~\ref{sec-BV}, Table~\ref{b-00904}, \eqref{eq-B-7} and~\eqref{eq-CY-component-equations} gives $Q_a=2Q_a^4$, $\bar Q_{\dot a}=-i\bar Q_{\dot a,4}$ on shell. Before Wick rotation $\bar\Psi_{\dot a}^{\mathcal I A}=-i(\Psi_{a,\mathcal I}^A)^\dagger$. We keep $Q_+^I$ ($I=1,2,3$) normalized so that $Q_+^I C^A=\partial_L C^A/\partial\theta_I$ in~\eqref{eq-A-13}. Modulo the Dirac equations $\nabla^c{}_{\dot b}\Psi_{c,\mathcal K}^A+iC^A{}_{BC}\bar\Psi_{\dot b}^{\mathcal M B}\Phi_{\mathcal K\mathcal M}^C=0$ and $\nabla_b{}^{\dot c}\bar\Psi_{\dot c}^{\mathcal K A}+\frac{i}{2}C^A{}_{BC}\Psi_{b,\mathcal M}^B\Phi^{\mathcal K\mathcal M,C}=0$, the transformations~\eqref{eq-appF-16-supercharges} close onto the four-dimensional $\mathcal N=4$ super-Poincar\'e algebra with field-dependent Wess--Zumino gauge transformations $\delta_{\mathrm{gauge}}(\Lambda)A_{c\dot c}^A=-\nabla_{c\dot c}\Lambda^A$, $\delta_{\mathrm{gauge}}(\Lambda)X^A=C^A{}_{BC}\Lambda^B X^C$:
+Comparing $\mathcal I=4$ in~\eqref{eq-appF-16-supercharges} with Section~\ref{sec-BV}, Table~\ref{b-00904}, \eqref{eq-B-7} and~\eqref{eq-CY-component-equations} gives $Q_a=2Q_a^4$, $\bar Q_{\dot a}=-i\bar Q_{\dot a,4}$ on shell. Before Wick rotation $\bar\Psi_{\dot a}^{\mathcal I A}=-i(\Psi_{a,\mathcal I}^A)^\dagger$. We keep $Q_+^I$ ($I=1,2,3$) normalized so that $Q_+^I C^A=\partial_L C^A/\partial\theta_I$ in~\eqref{eq-A-13}. The Dirac equations in this normalization are
+\[
+\begin{aligned}
+\nabla^c{}_{\dot b}\Psi_{c,\mathcal K}^A-iC^A{}_{BC}\bar\Psi_{\dot b}^{\mathcal M B}\Phi_{\mathcal K\mathcal M}^C&=0,\\
+\nabla_b{}^{\dot c}\bar\Psi_{\dot c}^{\mathcal K A}+iC^A{}_{BC}\Psi_{b,\mathcal M}^B\Phi^{\mathcal K\mathcal M,C}&=0 .
+\end{aligned}
+\]
+For $\mathcal K=4$ the second equation reads
+$\sqrt2\,\nabla_{b\dot c}\bar\lambda^{A\dot c}=-iC^A{}_{BC}\bar\phi_I{}^B\psi_b^{IC}$, as in~\eqref{eq-CY-component-equations} at $2g^2=1$. The first follows by the Lorentzian adjoint.
+Modulo these equations the transformations~\eqref{eq-appF-16-supercharges} close onto the four-dimensional $\mathcal N=4$ super-Poincar\'e algebra with field-dependent Wess--Zumino gauge transformations $\delta_{\mathrm{gauge}}(\Lambda)A_{c\dot c}^A=-\nabla_{c\dot c}\Lambda^A$, $\delta_{\mathrm{gauge}}(\Lambda)X^A=C^A{}_{BC}\Lambda^B X^C$:
 \begin{equation}\label{eq-appF-4d-algebra}
 \begin{gathered}
 \bigl\{Q_a^{\mathcal I},\,Q_b^{\mathcal J}\bigr\}=\delta_{\mathrm{gauge}}\Bigl(\frac{i}{2}\epsilon_{ab}\Phi^{\mathcal I\mathcal J}\Bigr),\qquad
 \bigl\{\bar Q_{\dot a,\mathcal I},\,\bar Q_{\dot b,\mathcal J}\bigr\}=\delta_{\mathrm{gauge}}\bigl(-2i\epsilon_{\dot a\dot b}\Phi_{\mathcal I\mathcal J}\bigr),\\
-\bigl\{Q_a^{\mathcal I},\,\bar Q_{\dot a,\mathcal J}\bigr\}=\delta^{\mathcal I}{}_{\mathcal J}\,\nabla_{a\dot a}+\delta_{\mathrm{gauge}}\bigl(-\delta^{\mathcal I}{}_{\mathcal J}A_{a\dot a}\bigr)\equiv \delta^{\mathcal I}{}_{\mathcal J}\,\partial_{a\dot a}.
+\bigl\{Q_a^{\mathcal I},\,\bar Q_{\dot a,\mathcal J}\bigr\}=\delta^{\mathcal I}{}_{\mathcal J}\bigl(\partial_{a\dot a}+\delta_{\mathrm{gauge}}(A_{a\dot a})\bigr).
 \end{gathered}
 \end{equation}
-On gauge-invariant local operators modulo equations of motion, $\{Q_a^{\mathcal I},Q_b^{\mathcal J}\}=\{\bar Q_{\dot a,\mathcal I},\bar Q_{\dot b,\mathcal J}\}=0$ and $\{Q_a^{\mathcal I},\bar Q_{\dot a,\mathcal J}\}=\delta^{\mathcal I}{}_{\mathcal J}\partial_{a\dot a}$.
+In the mixed bracket, $\partial_{a\dot a}+\delta_{\mathrm{gauge}}(A_{a\dot a})$ acts on $X$ by $\nabla_{a\dot a}X$ and on $A_{c\dot c}$ by $\partial_{a\dot a}A_{c\dot c}-\nabla_{c\dot c}A_{a\dot a}=F_{a\dot a,c\dot c}$. On gauge-invariant local operators modulo equations of motion, $\{Q_a^{\mathcal I},Q_b^{\mathcal J}\}=\{\bar Q_{\dot a,\mathcal I},\bar Q_{\dot b,\mathcal J}\}=0$ and $\{Q_a^{\mathcal I},\bar Q_{\dot a,\mathcal J}\}=\delta^{\mathcal I}{}_{\mathcal J}\partial_{a\dot a}$.
 
-Under the conserved Cartan charges $(E;\,R_1,R_2,R_3;\,J_L,J_R)$ of~\eqref{eq-E-charges} and Table~\ref{appE2-0020}, the orthogonal $SO(6)_R\cong SU(4)_R$ spinor weights of $\mathbf 4$ are
+Under the conserved Cartan charges $(E;\,R_1,R_2,R_3;\,J_L,J_R)$ of~\eqref{eq-E-charges} and Table~\ref{appE2-0020}, the orthogonal $\mathrm{Spin}(6)_R\cong SU(4)_R$ spinor weights of $\mathbf 4$ are
 \begin{equation}\label{eq-appF-su4-weights}
 w_1=\bigl(\tfrac12,-\tfrac12,-\tfrac12\bigr),\qquad
 w_2=\bigl(-\tfrac12,\tfrac12,-\tfrac12\bigr),\qquad

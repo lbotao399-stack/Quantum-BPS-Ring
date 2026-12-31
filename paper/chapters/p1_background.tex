@@ -33,9 +33,9 @@ This section derives the holomorphic twist of a four-dimensional $\mathcal N=1$ 
 
 \subsection{Canonical changes of variables and the reduced BV action}\label{canonical-changes-of-variables}
 
-We work in the Batalin--Vilkovisky (BV) formalism on $\mathbb R^4\cong\mathbb C^2$ with path-integral weight $e^{-S_{\mathrm{BV}}/\hbar}$. The off-shell theory~\cite[Chapters 26--27]{Weinberg} has a vector multiplet $(A_\mu,\lambda_a,\bar\lambda_{\dot a},D)$ with ghost $c_{\mathrm{gh}}$, chiral multiplets $(\phi^i,\psi^i_a,\mathcal F^i)$ and antichiral multiplets $(\bar\phi_i,\bar\psi_{i\dot a},\bar{\mathcal F}_i)$. We write $\Phi^{\mathcal A}$ for all of these fields, $\Phi^\ddagger_{\mathcal A}$ for their antifields and $s$ for the gauge BRST differential. A vertical bar denotes the lowest component of a superfield. We twist by $Q_-$ and study its cohomology. This supercharge obeys $Q_-^2=0$ and acts by $Q_-(X\big|)=(\nabla_-X)\big|$, with $Q_-A_{+\dot a}=-2\bar\lambda_{\dot a}$ and $Q_-A_{-\dot a}=0$. Since $\{Q_-,\bar Q_{\dot a}\}=-2i\partial_{-\dot a}$ on gauge invariants, the antiholomorphic translations are $Q_-$-exact on closed operators, and correlators of cohomology classes are holomorphic in $x^{+\dot a}$.
+We work in the Batalin--Vilkovisky (BV) formalism on $\mathbb R^4\cong\mathbb C^2$ with formal weight $e^{-S_{\mathrm{BV}}/\hbar}$. We continue the two chiralities independently and assume vanishing boundary flux. The off-shell theory~\cite[Chapters 26--27]{Weinberg} has a vector multiplet $(A_\mu,\lambda_a,\bar\lambda_{\dot a},D)$ with ghost $c_{\mathrm{gh}}$, chiral multiplets $(\phi^i,\psi^i_a,\mathcal F^i)$ and antichiral multiplets $(\bar\phi_i,\bar\psi_{i\dot a},\bar{\mathcal F}_i)$. We write $\Phi^{\mathcal A}$ for all of these fields, $\Phi^\ddagger_{\mathcal A}$ for their antifields and $s$ for the gauge BRST differential. A vertical bar sets $\theta=\bar\theta=0$. In Wess--Zumino gauge the spinor connections and the compensating gauge parameter vanish there. For a given covariant superfield $X$, the gauge-preserving supersymmetry acts by $Q_b(X|)=(\nabla_bX)|$ and $\bar Q_{\dot b}(X|)=(\bar\nabla_{\dot b}X)|$. A descendant includes its connection. We twist by $Q_-$ with $Q_-^2=0$, $Q_-c_{\mathrm{gh}}=0$, $Q_-A_{+\dot a}=-2\bar\lambda_{\dot a}$ and $Q_-A_{-\dot a}=0$. Since $\{Q_-,\bar Q_{\dot a}\}=-2i\partial_{-\dot a}$ on gauge invariants, the antiholomorphic translations are $Q_-$-exact on closed operators, and correlators of cohomology classes are holomorphic in $x^{+\dot a}$.
 
-The action is
+The even gauge singlets $W$ and $\bar W$ include the gauge kinetic terms. The off-shell action is
 \begin{equation}\label{eq-ch3-Sphys-superspace}
 S_{\mathrm{phys}}
 =\int d^4x\,\Bigl[
@@ -44,7 +44,33 @@ S_{\mathrm{phys}}
 +\frac14\bar\nabla^2\bar W(\bar\Phi,\bar W_{\dot a})
 \Bigr]\Big|.
 \end{equation}
-Lower and upper indices on $K$ denote derivatives with respect to $\phi^i$ and $\bar\phi_j$, respectively. We evaluate $K,W,\bar W$ at $(\bar\phi,\phi),(\phi,\lambda),(\bar\phi,\bar\lambda)$ and use left fermionic derivatives. Up to spacetime total derivatives, the component action is
+Lower and upper indices on $K$ denote derivatives in $\Phi^i$ and $\bar\Phi_j$, respectively. To derive both the action and its $Q_-$ primitive, leave one undotted derivative unapplied. Chirality gives
+\[
+\bar\nabla^2K=K^j\bar\nabla^2\bar\Phi_j
+ +K^{jl}(\bar\nabla_{\dot a}\bar\Phi_j)(\bar\nabla^{\dot a}\bar\Phi_l).
+\]
+By~\eqref{eq-ch3-superspace-algebra}, commuting $\nabla_b$ past $\bar\nabla^2$ on the dual row gives
+$-4i\nabla_{b\dot a}\bar\nabla^{\dot a}\bar\Phi_j+8\bar\Phi_m(t_A)^m{}_j W_b^A$.
+Extracting the divergence differentiates $K^j$. Its $K^{jl}\nabla_{b\dot a}\bar\Phi_l$ term cancels the contributions from differentiating the two odd factors above. Thus
+\begingroup\small
+\[
+\begin{aligned}
+\nabla_b\bar\nabla^2K={}&-4i\partial_{b\dot a}(K^j\bar\nabla^{\dot a}\bar\Phi_j)
++4iK_i{}^j(\nabla_{b\dot a}\Phi^i)\bar\nabla^{\dot a}\bar\Phi_j\\
+&+K_i{}^j(\nabla_b\Phi^i)\bar\nabla^2\bar\Phi_j
++K_i{}^{jl}(\nabla_b\Phi^i)(\bar\nabla_{\dot a}\bar\Phi_j)(\bar\nabla^{\dot a}\bar\Phi_l)\\
+&+8K^j\bar\Phi_m(t_A)^m{}_jW_b^A,\\
+\nabla_b W={}&(\nabla_b\Phi^i)\frac{\partial W}{\partial\Phi^i}
++(\nabla_bW_a^A)\frac{\partial_LW}{\partial W_a^A}.
+\end{aligned}
+\]
+\endgroup
+Apply $\nabla^b/16$ and $\nabla^b/4$, respectively. In the first line,
+$\nabla^b\nabla_{b\dot a}\Phi^i=\nabla_{b\dot a}\nabla^b\Phi^i+4i\bar W_{\dot a}^A(t_A)^i{}_m\Phi^m$.
+In the last line $\nabla_b W_a^A$ is even, so the two mixed derivatives add. In the dotted calculation the square has the reverse index order. We use left fermionic derivatives throughout.
+
+\needspace{24\baselineskip}
+\noindent Using~\eqref{eq-ch3-component-projections} at $(\bar\phi,\phi),(\phi,\lambda),(\bar\phi,\bar\lambda)$ gives, up to the displayed divergence,
 \begingroup\small
 \begin{equation*}
 \begin{aligned}
@@ -76,7 +102,9 @@ S_{\mathrm{phys}}=\int d^4x\,\Biggl[
 \end{aligned}
 \end{equation*}
 \endgroup
-It is $Q_-$-exact up to the antichiral superpotential. Define the odd functional
+The antichiral singlet satisfies
+$Q_-(\tfrac14\bar\nabla^2\bar W|)=-i\partial_{-\dot a}(\bar\nabla^{\dot a}\bar W|)$.
+The first two terms of~\eqref{eq-ch3-Sphys-superspace} are $Q_-$-exact. Their odd primitive is
 \begin{equation}\label{eq-Psi}
 \Psi=\int d^4x\left[\frac18\nabla_+\bar\nabla^2K(\bar\Phi,\Phi)
 +\frac12\nabla_+W(\Phi,W_a)\right]\Big|.
@@ -123,7 +151,14 @@ S_{\mathrm{BV,new}}
 \end{equation}
 then removes $Q_-\Psi$ from the action.
 
-With $\bar Q_{\dot b}(X|)=(\bar\nabla_{\dot b}X)|$, the matter transformations from~\eqref{eq-ch3-component-projections} are
+The matter transformations follow from~\eqref{eq-ch3-component-projections}. The two curvature terms in the auxiliary variations come from
+\[
+\begin{aligned}
+[\bar\nabla_{\dot b},\nabla^2]&=4i\nabla_{a\dot b}\nabla^a-8\bar W_{\dot b}^A\rho(t_A),\\
+[\nabla_b,\bar\nabla^2]&=-4i\nabla_{b\dot a}\bar\nabla^{\dot a}-8 W_b^A\rho(t_A).
+\end{aligned}
+\]
+The dual generator acts on $\bar\Phi_j$ with a minus sign. Thus
 \begingroup\small
 \begin{equation*}
 \begin{aligned}
@@ -141,7 +176,7 @@ Q_b\bar{\mathcal F}_j&=-\sqrt2\,\nabla_{b\dot a}\bar\psi_j^{\dot a}+2\bar\phi_m(
 \end{aligned}
 \end{equation*}
 \endgroup
-For the vector multiplet,
+For the connection, $[Q_b,\nabla_{a\dot a}]=-i(Q_b A_{a\dot a}^A)\rho(t_A)=[\nabla_b,\nabla_{a\dot a}]|$. For $D^A=-\tfrac12\nabla^aW_a^A|$ the Bianchi identity gives $Q_bD^A=\tfrac14\nabla^2W_b^A|$. Together with the dotted identities this gives
 \begingroup\small
 \begin{equation*}
 \begin{aligned}
@@ -155,6 +190,8 @@ Q_b\bar\lambda_{\dot a}^A=\bar Q_{\dot b}\lambda_a^A=0 .
 \end{aligned}
 \end{equation*}
 \endgroup
+The two $D$ terms cancel in $\{Q_b,\bar Q_{\dot b}\}A_{a\dot a}^A=-2iF_{b\dot b,a\dot a}^A$, with curvature as in~\eqref{eq-appF-F-decomp}. On covariant fields the bracket is $-2i\nabla_{b\dot b}$.
+
 Most component fields now form the four pairs $(u,v)$ of Table~\ref{b-00904}, with $(S_{\mathrm{BV}},u)=av$ for a nonzero constant $a$ and $(S_{\mathrm{BV}},v)=0$. Let $\mathcal T$ be the set of these pairs with their derivatives and antifields. The remaining fields $\mathcal S=\{c_{\mathrm{gh}},A_-,\lambda_-;\bar\phi,\bar\psi,\bar{\mathcal F}\}$ transform among themselves.
 
 \needspace{8\baselineskip}
@@ -240,7 +277,7 @@ The proof is a comparison of components (Appendix~\ref{app-twist-details}). A ga
 =-\frac1{16g^2}\delta_{AB}\partial_{+\dot a}
   (c^A\partial_+{}^{\dot a}c^B),
 \end{equation}
-and drops out, so gauge kinetic terms contribute only when $\bar w$ multiplies matter fields. We take $\bar W$ to be a polynomial, or a formal power series read coefficient by coefficient. Superpotentials with covariant derivatives reduce to the same action (Appendix~\ref{app-covariant-derivatives}).
+and drops out. The same integration by parts differentiates any field-dependent coefficient. We take $\bar W$ to be a polynomial, or a formal power series read coefficient by coefficient. Superpotentials with covariant derivatives reduce to the same action (Appendix~\ref{app-covariant-derivatives}).
 
 We split $S_{\mathrm{BV}}=S_{\mathrm{free}}+I$ with
 \begin{equation}\label{eq-BV-free-action}
@@ -261,7 +298,7 @@ The density $\mathcal I$ is a polynomial in the full forms $(c,b,\gamma,\beta)$.
 
 \subsection{The BPS letters and the classical differential}\label{bv-completion-of-the-changyin-letters}
 
-The physical BPS letters of Chang and Yin~\cite[Section 2]{ChangYin} are $\bar\phi_i$, $\psi_+^i$, $f_{++}^A$ and $\bar\lambda_{\dot a}^A$. For canonical kinetic terms they correspond to the zero-form parts of $(\gamma,\beta,b,\partial_{+\dot a}c)$. The fermion and the curvature are completed by antifields, which implement the equations of motion of $\bar{\mathcal F}$ and $\lambda_-$:
+The physical BPS letters of Chang and Yin~\cite[Section 2]{ChangYin} are $\bar\phi_i$, $\psi_+^i$, $f_{++}^A$ and $\bar\lambda_{\dot a}^A$. For $K=\bar\Phi_i\Phi^i$ with the field-strength dependence of $W,\bar W$ confined to constant quadratic gauge terms, they correspond to the zero-form parts of $(\gamma,\beta,b,\partial_{+\dot a}c)$. The fermion and the curvature are completed by antifields, which implement the equations of motion of $\bar{\mathcal F}$ and $\lambda_-$:
 \begin{equation}\label{eq-CY-completed-letters}
 \psi_+^i+i\sqrt2\bar{\mathcal F}_{\mathrm{old}}^{\ddagger i}
 =i\sqrt2\beta^{(0)i},\qquad
@@ -287,17 +324,19 @@ Physical operators are gauge-invariant polynomials without the undifferentiated 
 \partial_{+\dot a_0}\cdots\partial_{+\dot a_n}c^{A(0)}.
 \end{aligned}
 \end{equation}
-where round brackets denote symmetrization with weight one. Appendix~\ref{app-twist-details} derives this dictionary and extends it to derivatives in any order. From now on we drop the superscript $(0)$. The induced classical differential acts by
+where round brackets denote symmetrization with weight one. Appendix~\ref{app-twist-details} derives this dictionary and extends it to derivatives in any order. From now on we drop the superscript $(0)$. For the general interaction~\eqref{eq-B-10}, the classical differential on the reduced fields is
 \begin{equation}\label{eq-B-15}
 \begin{aligned}
-Q_0c^A&=\frac12C^A{}_{BC}c^Bc^C,
-&Q_0\gamma_i&=i\gamma_j(t_A)^j{}_ic^A,\\
+Q_0c^A&=\tfrac12 C^A{}_{BC}c^Bc^C,\qquad
+Q_0\gamma_i=i\gamma_j(t_A)^j{}_ic^A,\\
 Q_0\beta^i&=-ic^A(t_A)^i{}_j\beta^j
--\frac{\partial\bar W(\gamma,0)}{\partial\gamma_i},
-&Q_0b_A&=b_BC^B{}_{AC}c^C+i\gamma_j(t_A)^j{}_i\beta^i,
+-\frac{\partial\bar W(\gamma,\bar w)}{\partial\gamma_i},\\
+Q_0b_A&=b_BC^B{}_{AC}c^C+i\gamma_j(t_A)^j{}_i\beta^i
++\frac12\partial_{+\dot a}\left(\frac{\partial_L\bar W(\gamma,\bar w)}
+{\partial\bar w_{\dot a}^A}\right).
 \end{aligned}
 \end{equation}
-and commutes with $\partial_{+\dot a}$. The undifferentiated ghost can be set to zero.
+Indeed, by~\eqref{eq-A-8} the $\bar W$ contributions to $Q_0\beta^i$ and $Q_0b_A$ are the negative $\gamma_i$ derivative and the left variational derivative in $c^A$, respectively. The latter follows by integrating $-\tfrac12(\partial_{+\dot a}\delta c^A)\partial_L\bar W/\partial\bar w_{\dot a}^A$ by parts. For~\eqref{b-00931}, $\partial_{+\dot a}\bar w^{A\dot a}=0$, so the last term vanishes and one may use $\bar W(\gamma,0)$ in $Q_0\beta^i$. The differential commutes with $\partial_{+\dot a}$. On gauge invariants one may set the undifferentiated ghost to zero after differentiation.
 
 \subsection{Holomorphic local operators}\label{dolbeault-contraction-and-wick-derivatives}
 
