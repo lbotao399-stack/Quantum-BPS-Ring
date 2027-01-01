@@ -163,3 +163,31 @@ belian and nonconformal N = 2 theories have lifts at two, three and four loops.
 **Review note**
 
 Finding 6 in the extract mentions very low levels.
+
+## pdf-b2844eba41e4
+
+**Page 3 of 27** · 2027-01-01T04:17:52.799Z · Rectangle (454, 550, 28, 10) on 595 × 842 pt
+
+**Author comment**
+
+```text
+this part should explain a little bit, since what is window and what is table
+```
+
+**Additional request**
+
+```text
+and waht is powers
+```
+
+**Selected text**
+
+```text
+Details
+```
+
+**Reviewed PDF SHA-256** `0cc8757cb4f28b692ff571a68260a59dc92285311acb7a57293287d0b03d715e`
+
+**Review note**
+
+The caption of Table 9.1 in the standalone extract explains the window, tables and powers links. The table entries and link destinations are unchanged.
