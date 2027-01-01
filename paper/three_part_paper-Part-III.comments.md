@@ -191,3 +191,25 @@ Details
 **Review note**
 
 The caption of Table 9.1 in the standalone extract explains the window, tables and powers links. The table entries and link destinations are unchanged.
+
+## pdf-622209e173b6
+
+**Page 5 of 27** · 2027-01-01T08:25:15.202Z · Rectangle (298, 588, 48, 15) on 595 × 842 pt
+
+**Author comment**
+
+```text
+define tilde Q^r=Q^r-d_r =O(\hbar)and use this
+```
+
+**Selected text**
+
+```text
+Q(r) − dr)
+```
+
+**Reviewed PDF SHA-256** `91ab9555122174409e82f095f623c50fe6006af805571dc2e442f9b87e2769dc`
+
+**Review note**
+
+Proposition 10.2 defines the positive-order part of the differential. Equation (10.10) and the proof use the tilde notation. Equation (10.11) retains the full differential. This edit applies to the standalone extract.
