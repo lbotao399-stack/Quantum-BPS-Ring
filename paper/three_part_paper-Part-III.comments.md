@@ -257,3 +257,17 @@ Let ∆ be the discriminant of the characteristic polynomial of the scalar γ1 i
 **Review note**
 
 Rewrote the proof of Proposition 10.6 in the standalone extract. Any one scalar suffices. The eigenvalue differences explain the denominators and the discriminant. Equation (A.22) gives the individual flavour shifts. Cancellation takes place in the polynomial coefficients after Cartan restriction.
+
+## pdf-79bb6c87022a
+
+**Page 8 of 27** · 2027-01-01T10:53:28.297Z · [Follow-up](#pdf-b50ac42e51a3)
+
+**Author comment**
+
+```text
+感觉很奇怪，约化Cartan后为零应该是特别显然的事情，毕竟都含C_abc，你怎么搞这么复杂混乱
+```
+
+**Review note**
+
+The proof now explains why Cartan restriction alone does not kill the internal colour contraction in (8.2). Proposition 10.6 applies to the images of the induced differentials on survivors.
