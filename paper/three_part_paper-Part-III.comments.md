@@ -213,3 +213,25 @@ Q(r) − dr)
 **Review note**
 
 Proposition 10.2 defines the positive-order part of the differential. Equation (10.10) and the proof use the tilde notation. Equation (10.11) retains the full differential. This edit applies to the standalone extract.
+
+## pdf-ce52da0cf856
+
+**Page 8 of 27** · 2027-01-01T10:28:59.715Z · Rectangle (126, 440, 140, 14) on 595 × 842 pt
+
+**Author comment**
+
+```text
+这个式子极其微妙啊，我的quantum fortuitous几乎就是它的反例。主要是，A_0B_0可能早在最开始就不被视为一个representative （Q_0 exact）
+```
+
+**Selected text**
+
+```text
+[A0]ℏr−1 [B0]ℏr−1 = [A0B0]ℏr−1
+```
+
+**Reviewed PDF SHA-256** `ed2bccc49bb1cfb630e5f77319997c5a1605a726174b0666d25c8ea7ec9e0acf`
+
+**Review note**
+
+Equation (10.23) gives the product on the page of survivors. A Q₀-exact product represents zero there. The full quantum product can still have a nonzero divided remainder, as in (12.2) and the Sp(3) example (12.16). Discussion only. The manuscript is unchanged.
