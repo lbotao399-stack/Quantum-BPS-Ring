@@ -235,3 +235,25 @@ Proposition 10.2 defines the positive-order part of the differential. Equation (
 **Review note**
 
 Equation (10.23) gives the product on the page of survivors. A Q₀-exact product represents zero there. The full quantum product can still have a nonzero divided remainder, as in (12.2) and the Sp(3) example (12.16). Discussion only. The manuscript is unchanged.
+
+## pdf-b50ac42e51a3
+
+**Page 8 of 27** · 2027-01-01T10:34:52.536Z · Rectangle (79, 638, 437, 68) on 595 × 842 pt
+
+**Author comment**
+
+```text
+这太怪了完全看不懂，这段重写。并chat中英混合解释。不要突然gamma1这么奇怪特殊，discriminant of characteristic polynominal也不知道啥意思
+```
+
+**Selected text**
+
+```text
+Let ∆ be the discriminant of the characteristic polynomial of the scalar γ1 in the defining representation. It is gauge invariant, so Q0∆ = 0. It contains neither θ2, θ3 nor derivatives, so Qn∆ = 0 for n ≥ 1 by (A.19). A generic Cartan element has distinct eigenvalues in the defining representation, hence ρ0([∆]ℏ0 ) is a nonzero even polynomial and not a zero divisor
+```
+
+**Reviewed PDF SHA-256** `ed2bccc49bb1cfb630e5f77319997c5a1605a726174b0666d25c8ea7ec9e0acf`
+
+**Review note**
+
+Rewrote the proof of Proposition 10.6 in the standalone extract. Any one scalar suffices. The eigenvalue differences explain the denominators and the discriminant. Equation (A.22) gives the individual flavour shifts. Cancellation takes place in the polynomial coefficients after Cartan restriction.
