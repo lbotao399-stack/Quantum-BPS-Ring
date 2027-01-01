@@ -1,0 +1,165 @@
+# Author comments on `three_part_paper-Part-III.pdf`
+
+The reviewed PDF is a standalone extract of [Part III](three_part_paper.pdf). Pages are numbered within the extract. Notes about changes to the extract do not imply corresponding changes to the full paper.
+
+Page numbers, page counts and excerpts refer to the copy reviewed at the time. A rectangle gives left, top, width and height in PDF points from the top left. Selected text is preserved as captured and may end mid-word. Author comments are verbatim. Review notes are separate.
+
+## pdf-57fbc7874a0b
+
+**Page 1 of 27** · 2027-01-01T02:56:38.752Z · Rectangle (120, 416, 351, 31) on 595 × 842 pt
+
+**Author comment**
+
+```text
+解释一句这里下标[]_hbar r是什么意思
+```
+
+**Selected text**
+
+```text
+r[O0]ℏr−1 = [Rr]ℏr−1 , BPSℏr = H(BPSℏr−1 , dr) (r ≥ 1), d1[O0]ℏ0 = [Q1O0]ℏ0 , d2[O0]ℏ = [Q2O0 + Q1O1]ℏ, Q0O1 = −Q1O0
+```
+
+**Review note**
+
+The page index and the freedom to adjust a partial completion were discussed.
+
+## pdf-1078c227d138
+
+**Page 2 of 27** · 2027-01-01T03:05:01.253Z · Rectangle (71, 143, 381, 13) on 595 × 842 pt
+
+**Author comment**
+
+```text
+proof一下
+```
+
+**Selected text**
+
+```text
+The series stops at loop order 2m − 3, for any trace lengths and derivatives [80]
+```
+
+**Review note**
+
+The loop bound was discussed using the odd delta functions.
+
+## pdf-f9129851c924
+
+**Page 2 of 27** · 2027-01-01T03:08:13.145Z · Rectangle (99, 377, 6, 13) on 595 × 842 pt
+
+**Author comment**
+
+```text
+add: for example:
+```
+
+**Selected text**
+
+```text
+I
+```
+
+**Review note**
+
+The example now begins with “For example” in the standalone extract.
+
+## pdf-e711218dec60
+
+**Page 3 of 27** · 2027-01-01T03:57:15.722Z · Rectangle (275, 111, 41, 13) on 595 × 842 pt
+
+**Author comment**
+
+```text
+讲一下G_2
+```
+
+**Selected text**
+
+```text
+In G2 th
+```
+
+**Review note**
+
+The group and the level-36 example were explained in the discussion.
+
+## pdf-78776c73a3b9
+
+**Page 3 of 27** · 2027-01-01T03:58:43.080Z · Rectangle (106, 125, 218, 13) on 595 × 842 pt
+
+**Author comment**
+
+```text
+(we highlight this because many other higehr loops lift comes from iterating Q_1 for n times)
+```
+
+**Selected text**
+
+```text
+where the direct term Q2O0 is indispensable
+```
+
+**Review note**
+
+Finding 1 in the extract points to the iterated one-loop construction in equation (13.8).
+
+## pdf-4cab9228e596
+
+**Page 3 of 27** · 2027-01-01T04:01:35.008Z · Rectangle (106, 278, 303, 13) on 595 × 842 pt
+
+**Author comment**
+
+```text
+这句话好怪，啥意思，是说SO（9）you 870个SP(4)有986个？这不是自相矛盾了吗。改成没有歧义
+```
+
+**Selected text**
+
+```text
+with 870 and 986 quantum fortuitous components on each side.
+```
+
+**Review note**
+
+Finding 3 in the extract gives a separate count for each dual pair.
+
+## pdf-751eac25c874
+
+**Page 3 of 27** · 2027-01-01T04:03:32.072Z · Rectangle (87, 367, 437, 53) on 595 × 842 pt
+
+**Author comment**
+
+```text
+Some classical fortuitous calsses..
+```
+
+**Selected text**
+
+```text
+Cartan restriction does not separate the two kinds. Some fortuitous classes are visible on the Cartan subalgebra, for example the SU (3) threshold class. Some monotone classes vanish there, for example [S3] in G2 and [S5] in F4, with S the gaugino bilinear, and these survive to all orders.
+```
+
+**Review note**
+
+Finding 5 in the extract specifies classical fortuitous classes.
+
+## pdf-6e735b49ffc0
+
+**Page 3 of 27** · 2027-01-01T04:04:47.026Z · Rectangle (89, 441, 436, 26) on 595 × 842 pt
+
+**Author comment**
+
+```text
+also in very low levels
+```
+
+**Selected text**
+
+```text
+belian and nonconformal N = 2 theories have lifts at two, three and four loops.
+```
+
+**Review note**
+
+Finding 6 in the extract mentions very low levels.
