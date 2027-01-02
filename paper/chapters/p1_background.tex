@@ -12,7 +12,7 @@ This section derives the holomorphic twist of a four-dimensional $\mathcal N=1$ 
   starr/.style={-{Stealth[length=2.0mm,width=1.45mm]},line width=0.65pt,draw=black!85}
 }
 \node[stg] (s1) at (1.88,1.31) {\scriptsize\textbf{4D $\mathcal N=1$ BV}\\[-1pt]
-  \scriptsize$S_{\mathrm{phys}}+((s+Q_-)\Phi)\Phi^\ddagger$\\[-1pt]
+  \scriptsize$-S_E+((s+Q_-)\Phi)\Phi^\ddagger$\\[-1pt]
   \tiny shifts $\Psi,\Psi'$; cut $\mathcal T$ (\S\ref{canonical-changes-of-variables})};
 \node[stg] (s2) at (5.76,1.31) {\scriptsize\textbf{Dolbeault on $\mathbb C^2$}\\[-1pt]
   \scriptsize$(c,b,\gamma,\beta),\;Q_{\mathrm{BV}}=\bar\partial$\\[-1pt]
@@ -33,17 +33,19 @@ This section derives the holomorphic twist of a four-dimensional $\mathcal N=1$ 
 
 \subsection{Canonical changes of variables and the reduced BV action}\label{canonical-changes-of-variables}
 
-We work in the Batalin--Vilkovisky (BV) formalism on $\mathbb R^4\cong\mathbb C^2$ with formal weight $e^{-S_{\mathrm{BV}}/\hbar}$. We continue the two chiralities independently and assume vanishing boundary flux. The off-shell theory~\cite[Chapters 26--27]{Weinberg} has a vector multiplet $(A_\mu,\lambda_a,\bar\lambda_{\dot a},D)$ with ghost $c_{\mathrm{gh}}$, chiral multiplets $(\phi^i,\psi^i_a,\mathcal F^i)$ and antichiral multiplets $(\bar\phi_i,\bar\psi_{i\dot a},\bar{\mathcal F}_i)$. We write $\Phi^{\mathcal A}$ for all of these fields, $\Phi^\ddagger_{\mathcal A}$ for their antifields and $s$ for the gauge BRST differential. A vertical bar sets $\theta=\bar\theta=0$. In Wess--Zumino gauge the spinor connections and the compensating gauge parameter vanish there. For a given covariant superfield $X$, the gauge-preserving supersymmetry acts by $Q_b(X|)=(\nabla_bX)|$ and $\bar Q_{\dot b}(X|)=(\bar\nabla_{\dot b}X)|$. A descendant includes its connection. We twist by $Q_-$ with $Q_-^2=0$, $Q_-c_{\mathrm{gh}}=0$, $Q_-A_{+\dot a}=-2\bar\lambda_{\dot a}$ and $Q_-A_{-\dot a}=0$. Since $\{Q_-,\bar Q_{\dot a}\}=-2i\partial_{-\dot a}$ on gauge invariants, the antiholomorphic translations are $Q_-$-exact on closed operators, and correlators of cohomology classes are holomorphic in $x^{+\dot a}$.
+We work in the Batalin--Vilkovisky (BV) formalism on $\mathbb R^4\cong\mathbb C^2$ with formal weight $e^{-S_{\mathrm{BV}}/\hbar}$. We assume vanishing boundary flux. The off-shell theory~\cite[Chapters 26--27]{Weinberg} has a vector multiplet $(A_\mu,\lambda_a,\bar\lambda_{\dot a},D)$ with ghost $c_{\mathrm{gh}}$, chiral multiplets $(\phi^i,\psi^i_a,\mathcal F^i)$ and antichiral multiplets $(\bar\phi_i,\bar\psi_{i\dot a},\bar{\mathcal F}_i)$. We write $\Phi^{\mathcal A}$ for all of these fields, $\Phi^\ddagger_{\mathcal A}$ for their antifields and $s$ for the gauge BRST differential. A vertical bar sets $\theta=\bar\theta=0$. In Wess--Zumino gauge the spinor connections and the compensating gauge parameter vanish there. For a given covariant superfield $X$, the gauge-preserving supersymmetry acts by $Q_b(X|)=(\nabla_bX)|$ and $\bar Q_{\dot b}(X|)=(\bar\nabla_{\dot b}X)|$. A descendant includes its connection. We twist by $Q_-$ with $Q_-^2=0$, $Q_-c_{\mathrm{gh}}=0$, $Q_-A_{+\dot a}=-2\bar\lambda_{\dot a}$ and $Q_-A_{-\dot a}=0$. Since $\{Q_-,\bar Q_{\dot a}\}=-2i\partial_{-\dot a}$ on gauge invariants, the antiholomorphic translations are $Q_-$-exact on closed operators, and correlators of cohomology classes are holomorphic in $x^{+\dot a}$.
 
-The even gauge singlets $W$ and $\bar W$ include the gauge kinetic terms. The off-shell action is
+The even singlets $W,\bar W$ include the gauge kinetic terms. In Lorentzian signature $(-,+,+,+)$ take $\sigma_L^\mu=(\mathbf1_2,\vec\sigma)$. Rotate $x_L^0=-i\tau$ and use $x_E^0=-\tau$ as in Appendix~\ref{sec-notation}. Then $A_0^E=iA_0^L$, $\nabla_{L0}=-i\nabla_{E0}$ and $\sigma_E^0=-i\mathbf1_2$. With positive Euclidean measure, $dx_L^0=-i\,d\tau$ gives
 \begin{equation}\label{eq-ch3-Sphys-superspace}
-S_{\mathrm{phys}}
-=\int d^4x\,\Bigl[
-\frac{1}{16}\nabla^2\bar\nabla^2K(\bar\Phi,\Phi)
-+\frac14\nabla^2W(\Phi,W_a)
-+\frac14\bar\nabla^2\bar W(\bar\Phi,\bar W_{\dot a})
-\Bigr]\Big|.
+\begin{aligned}
+\mathcal L_L&=\left[\tfrac1{16}\nabla^2\bar\nabla^2 K(\bar\Phi,\Phi)
++\tfrac14\nabla^2 W(\Phi,W_a)
++\tfrac14\bar\nabla^2\bar W(\bar\Phi,\bar W_{\dot a})\right]\Big|,\\
+S_L&=\int d^4x_L\,\mathcal L_L,\qquad
+S_E=-i S_L\big|_{\rm Wick}=-\int d^4x_E\,\mathcal L_L\big|_{\rm Wick}.
+\end{aligned}
 \end{equation}
+The Wick substitution in the density continues the two Weyl spinors independently and leaves the auxiliary fields unrotated.
 Lower and upper indices on $K$ denote derivatives in $\Phi^i$ and $\bar\Phi_j$, respectively. To derive both the action and its $Q_-$ primitive, leave one undotted derivative unapplied. Chirality gives
 \[
 \bar\nabla^2K=K^j\bar\nabla^2\bar\Phi_j
@@ -69,42 +71,59 @@ Apply $\nabla^b/16$ and $\nabla^b/4$, respectively. In the first line,
 $\nabla^b\nabla_{b\dot a}\Phi^i=\nabla_{b\dot a}\nabla^b\Phi^i+4i\bar W_{\dot a}^A(t_A)^i{}_m\Phi^m$.
 In the last line $\nabla_b W_a^A$ is even, so the two mixed derivatives add. In the dotted calculation the square has the reverse index order. We use left fermionic derivatives throughout.
 
-\needspace{24\baselineskip}
-\noindent Using~\eqref{eq-ch3-component-projections} at $(\bar\phi,\phi),(\phi,\lambda),(\bar\phi,\bar\lambda)$ gives, up to the displayed divergence,
+We use~\eqref{eq-ch3-component-projections} at $(\bar\phi,\phi),(\phi,\lambda),(\bar\phi,\bar\lambda)$.
+
+Since $\sigma_E^\mu{}_{a\dot a}\sigma_E^{\nu\,a\dot a}=-2\delta^{\mu\nu}$, the scalar kinetic term changes sign on passing from the continued density to the Euclidean action. For odd spinors,
+\[
+ (\nabla_{a\dot a}\psi^{ia})\bar\psi_j^{\dot a}
+ =-\bar\psi_{j\dot a}\nabla^{a\dot a}\psi_a^i,\qquad
+ \psi^{ia}\lambda_a^A=\lambda^{Aa}\psi_a^i.
+\]
+Integrate the derivative on $\bar\psi$ by parts. By gauge invariance of $K$,
+\[
+ \nabla^{a\dot a}K_i{}^j
+ =K_{ik}{}^j\nabla^{a\dot a}\phi^k
+ +(\nabla^{a\dot a}\bar\phi_l)K_i{}^{jl}.
+\]
+The $\nabla\bar\phi$ terms cancel and the two $\nabla\phi$ terms add. We discard the boundary term.
+\par The full off-shell Euclidean action is
 \begingroup\small
 \begin{equation*}
 \begin{aligned}
-S_{\mathrm{phys}}=\int d^4x\,\Biggl[
-&\tfrac12K_i{}^j(\nabla_{a\dot a}\phi^i)(\nabla^{a\dot a}\bar\phi_j)
-+K_i{}^j\mathcal F^i\bar{\mathcal F}_j
--D^AK^j\bar\phi_m(t_A)^m{}_j\\
-&-\tfrac i2K_i{}^j(\nabla_{a\dot a}\psi^{ia})\bar\psi_j^{\dot a}
-+\tfrac i2K_i{}^j\psi^{ia}(\nabla_{a\dot a}\bar\psi_j^{\dot a})\\
-&-\tfrac i2K_{ik}{}^j(\nabla_{a\dot a}\phi^i)\psi^{ka}\bar\psi_j^{\dot a}
-+\tfrac i2K_i{}^{jl}(\nabla_{a\dot a}\bar\phi_l)\psi^{ia}\bar\psi_j^{\dot a}\\
-&+i\sqrt2\,K_i{}^j(t_A)^i{}_m\phi^m\bar\lambda_{\dot a}^A\bar\psi_j^{\dot a}
--i\sqrt2\,K_i{}^j\bar\phi_m(t_A)^m{}_j\psi^{ia}\lambda_a^A\\
-&-\tfrac12K_{ik}{}^j\bar{\mathcal F}_j(\psi^{ia}\psi_a^k)
--\tfrac12K_i{}^{jl}\mathcal F^i(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})
-+\tfrac14K_{ik}{}^{jl}(\psi^{ia}\psi_a^k)(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})\\
-&+\mathcal F^i\frac{\partial W}{\partial\phi^i}
--\tfrac12(\psi^{ia}\psi_a^k)\frac{\partial^2W}{\partial\phi^i\partial\phi^k}
--i(\nabla_{a\dot a}\bar\lambda^{A\dot a})\frac{\partial_LW}{\partial\lambda_a^A}\\
-&-\frac i{\sqrt2}\bigl(if_{ba}^A-\epsilon_{ba}D^A\bigr)\psi^{ib}\frac{\partial^2_LW}{\partial\phi^i\partial\lambda_a^A}\\
-&+\tfrac14\bigl(if_{ba}^A-\epsilon_{ba}D^A\bigr)\bigl(if^{Bb}{}_c-\delta^b{}_cD^B\bigr)
-\frac{\partial_L}{\partial\lambda_c^B}\frac{\partial_LW}{\partial\lambda_a^A}\\
-&+\bar{\mathcal F}_j\frac{\partial\bar W}{\partial\bar\phi_j}
--\tfrac12(\bar\psi_{j\dot b}\bar\psi_l^{\dot b})\frac{\partial^2\bar W}{\partial\bar\phi_j\partial\bar\phi_l}
--i(\nabla^a{}_{\dot a}\lambda_a^A)\frac{\partial_L\bar W}{\partial\bar\lambda_{\dot a}^A}\\
-&+\frac1{\sqrt2}\bigl(\bar f_{\dot b\dot a}^A-i\epsilon_{\dot b\dot a}D^A\bigr)\bar\psi_j^{\dot b}\frac{\partial^2_L\bar W}{\partial\bar\phi_j\partial\bar\lambda_{\dot a}^A}\\
-&+\tfrac14\bigl(\bar f_{\dot b\dot a}^A-i\epsilon_{\dot b\dot a}D^A\bigr)\bigl(\bar f^{B\dot b}{}_{\dot c}-i\delta^{\dot b}{}_{\dot c}D^B\bigr)
+S_E=\int d^4x_E\,\Biggl[
+&(\nabla_\mu\bar\phi_j)K_i{}^j\nabla^\mu\phi^i
+-\bar{\mathcal F}_jK_i{}^j\mathcal F^i
++\bar\phi_m D^A(t_A)^m{}_j K^j\\
+&-i\bar\psi_{j\dot a}K_i{}^j\nabla^{a\dot a}\psi_a^i
+-i\bar\psi_{j\dot a}K_{ik}{}^j(\nabla^{a\dot a}\phi^k)\psi_a^i\\
+&-i\sqrt2\,\bar\psi_{j\dot a}\bar\lambda^{A\dot a}K_i{}^j(t_A)^i{}_m\phi^m
++i\sqrt2\,\bar\phi_m(t_A)^m{}_j K_i{}^j\lambda^{Aa}\psi_a^i\\
+&+\tfrac12\bar{\mathcal F}_j K_{ik}{}^j(\psi^{ia}\psi_a^k)
++\tfrac12(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})K_i{}^{jl}\mathcal F^i
+-\tfrac14(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})K_{ik}{}^{jl}(\psi^{ia}\psi_a^k)\\[3pt]
+&-\frac{\partial W}{\partial\phi^i}\mathcal F^i
++\tfrac12\frac{\partial^2W}{\partial\phi^i\partial\phi^k}(\psi^{ia}\psi_a^k)
+-i\frac{\partial_LW}{\partial\lambda_a^A}\nabla_{a\dot a}\bar\lambda^{A\dot a}\\
+&-\frac i{\sqrt2}\frac{\partial^2_LW}{\partial\phi^i\partial\lambda_a^A}
+\psi^{ib}(if_{ba}^A-\epsilon_{ba}D^A)\\
+&-\tfrac14\left(\frac{\partial_L}{\partial\lambda_c^B}\frac{\partial_LW}{\partial\lambda_a^A}\right)
+(if^{Bb}{}_c-\delta^b{}_cD^B)(if_{ba}^A-\epsilon_{ba}D^A)\\[3pt]
+&-\bar{\mathcal F}_j\frac{\partial\bar W}{\partial\bar\phi_j}
++\tfrac12(\bar\psi_{j\dot b}\bar\psi_l^{\dot b})\frac{\partial^2\bar W}{\partial\bar\phi_j\partial\bar\phi_l}
++i(\nabla^a{}_{\dot a}\lambda_a^A)\frac{\partial_L\bar W}{\partial\bar\lambda_{\dot a}^A}\\
+&-\frac i{\sqrt2}(-i\bar f_{\dot b\dot a}^A-\epsilon_{\dot b\dot a}D^A)\bar\psi_j^{\dot b}
+\frac{\partial^2_L\bar W}{\partial\bar\phi_j\partial\bar\lambda_{\dot a}^A}\\
+&+\tfrac14(-i\bar f_{\dot b\dot a}^A-\epsilon_{\dot b\dot a}D^A)
+(-i\bar f^{B\dot b}{}_{\dot c}-\delta^{\dot b}{}_{\dot c}D^B)
 \frac{\partial_L}{\partial\bar\lambda_{\dot c}^B}\frac{\partial_L\bar W}{\partial\bar\lambda_{\dot a}^A}\Biggr].
 \end{aligned}
 \end{equation*}
 \endgroup
+For $W_{\rm gauge}=-\delta_{AB}W^{Aa}W_a^B/(4g^2)$ and its Lorentzian adjoint, the Euclidean bosonic gauge density is
+$\delta_{AB}(F_{\mu\nu}^AF^{B\mu\nu}-2D^AD^B)/(4g^2)$, where $[\nabla_\mu,\nabla_\nu]=-iF_{\mu\nu}^A\rho(t_A)$. The negative auxiliary squares are off shell.
 The antichiral singlet satisfies
 $Q_-(\tfrac14\bar\nabla^2\bar W|)=-i\partial_{-\dot a}(\bar\nabla^{\dot a}\bar W|)$.
-The first two terms of~\eqref{eq-ch3-Sphys-superspace} are $Q_-$-exact. Their odd primitive is
+From now on $d^4x=d^4x_E$. We use the primitive of the first two terms of the continued $\mathcal L_L$,
 \begin{equation}\label{eq-Psi}
 \Psi=\int d^4x\left[\frac18\nabla_+\bar\nabla^2K(\bar\Phi,\Phi)
 +\frac12\nabla_+W(\Phi,W_a)\right]\Big|.
@@ -114,12 +133,12 @@ Up to a spacetime total derivative,
 \begin{equation*}
 \begin{aligned}
 \Psi=\int d^4x\,\Biggl[
-&\frac1{\sqrt2}K_i{}^j(\nabla_{+\dot a}\phi^i)\bar\psi_j^{\dot a}
--\frac i{\sqrt2}K_i{}^j\bar{\mathcal F}_j\psi_+^i
-+\frac i{2\sqrt2}K_i{}^{jl}\psi_+^i(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})
-+K^j\bar\phi_m(t_A)^m{}_j\lambda_+^A\\
-&-\frac i{\sqrt2}\psi_+^i\frac{\partial W}{\partial\phi^i}
-+\frac12\bigl(if_{+a}^A-\epsilon_{+a}D^A\bigr)\frac{\partial_LW}{\partial\lambda_a^A}
+&-\frac1{\sqrt2}\bar\psi_{j\dot a}K_i{}^j\nabla_+{}^{\dot a}\phi^i
+-\frac i{\sqrt2}\bar{\mathcal F}_j K_i{}^j\psi_+^i
++\frac i{2\sqrt2}(\bar\psi_{j\dot a}\bar\psi_l^{\dot a})K_i{}^{jl}\psi_+^i\\
+&+\bar\phi_m\lambda_+^A(t_A)^m{}_j K^j
+-\frac i{\sqrt2}\frac{\partial W}{\partial\phi^i}\psi_+^i
++\frac12\frac{\partial_LW}{\partial\lambda_a^A}(if_{+a}^A-\epsilon_{+a}D^A)
 \Biggr].
 \end{aligned}
 \end{equation*}
@@ -127,14 +146,21 @@ Up to a spacetime total derivative,
 Write $[\bar W]_{\bar{\mathcal F}}=\tfrac14\bar\nabla^2\bar W\big|$ for the top component. Because $\nabla_-\nabla_+=\tfrac12\nabla^2$, we have
 \begin{equation}\label{eq-B-1}
 \begin{aligned}
-S_{\mathrm{phys}}
-&=Q_-\Psi+\int d^4x\,[\bar W(\bar\Phi,\bar W_{\dot a})]_{\bar{\mathcal F}},\\
+S_E
+&=-Q_-\Psi-\int d^4x\,[\bar W(\bar\Phi,\bar W_{\dot a})]_{\bar{\mathcal F}},\\
 S_{\mathrm{BV}}
-&=S_{\mathrm{phys}}+\int d^4x\,((s+Q_-)\Phi^{\mathcal A})\Phi_{\mathcal A}^{\ddagger},\\
+&=-S_E+\int d^4x\,((s+Q_-)\Phi^{\mathcal A})\Phi_{\mathcal A}^{\ddagger},\\
 Q_{\mathrm{BV}}&=(S_{\mathrm{free}},\,\cdot),\qquad
 s\Psi=0,\qquad(s+Q_-)^2=0.
 \end{aligned}
 \end{equation}
+To compare the formal graph convention with the physical Euclidean weight, reverse the antifields in the BV extension of $S_E$,
+\[
+ S_E+\int d^4x\,((s+Q_-)\Phi^{\mathcal A})(-\Phi^\ddagger_{\mathcal A})
+ =-S_{\mathrm{BV}}(\Phi,\Phi^\ddagger).
+\]
+This reversal changes the sign of the odd bracket, so the Hamiltonian differential is preserved. At zero antifields, $e^{iS_L/\hbar}|_{\rm Wick}=e^{-S_E/\hbar}=e^{-S_{\mathrm{BV}}(\Phi,0)/(-\hbar)}$. For field insertions independent of $\hbar$, the coefficient of $\hbar^n$ therefore acquires $(-1)^n$ when converted to the physical weight.
+
 The canonical transformation generated by $\Psi$,
 \begin{equation}\label{eq-B-2}
 \begin{aligned}
@@ -149,7 +175,7 @@ S_{\mathrm{BV,new}}
 +((s+Q_-)\Phi^{\mathcal A})\Phi_{\mathcal A,\mathrm{new}}^{\ddagger}\right),
 \end{aligned}
 \end{equation}
-then removes $Q_-\Psi$ from the action.
+removes $Q_-\Psi$ from the action.
 
 The matter transformations follow from~\eqref{eq-ch3-component-projections}. The two curvature terms in the auxiliary variations come from
 \[

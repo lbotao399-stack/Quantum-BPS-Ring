@@ -532,3 +532,26 @@ The coordinate conversion is isolated in the dictionary.
 **Review note**
 
 The coefficient is written with the heat-kernel factor separated.
+
+## pdf-28376686e118
+
+**Page 7 of 117** · 2027-01-02T09:38:30.748Z · Rectangle (124, 480, 346, 283) on 595 × 842 pt
+
+**Author comment**
+
+```text
+1. 这里很多spinor contract的规则和习惯的不同。例如dot先下后上，然后很多可以写例如\bar\psi \nabla\psi这种顺序，或者\bar\phi D K这种顺序，链条问题
+2. 从2.1开始，你就混乱了S_Euclidean 和S_lorentz，从这个式子看，这很类似S_lorentz，你需要仔细调节正负号重来。
+```
+
+**Selected text**
+
+```text
+Sphys = ∫ d4x [ 1 2 Kij (∇a ˙aϕi)(∇a ˙a ¯ϕj ) + Kij Fi ¯Fj − DAKj ¯ϕm(tA)mj − i 2 Kij (∇a ˙aψia) ¯ψ ˙a j + i 2 Kij ψia(∇a ˙a ¯ψ ˙a j ) − i 2 Kikj (∇a ˙aϕi)ψka ¯ψ ˙a j + i 2 Kijl(∇a ˙a ¯ϕl)ψia ¯ψ ˙a j + i√2 Kij (tA)imϕm ¯λA ˙a ¯ψ ˙a j − i√2 Kij ¯ϕm(tA)mj ψiaλA a − 1 2 Kikj ¯Fj (ψiaψk a ) − 1 2 KijlFi( ¯ψj ˙a ¯ψ ˙a l ) + 1 4 Kikjl(ψiaψk a )( ¯ψj ˙a ¯ψ ˙a l ) + Fi ∂W ∂ϕi − 1 2 (ψiaψk a ) ∂2W ∂ϕi∂ϕk − i(∇a ˙a ¯λA ˙a) ∂LW ∂λA a − i √2 (if A ba − ϵbaDA)ψib ∂2 LW ∂ϕi∂λA a + 1 4 (if A ba − ϵbaDA)(if Bbc
+```
+
+**Reviewed PDF SHA-256** `69808f56b2f07ebdea78d82fbcdf9338a80947deaa56e2287390b56a39f57f66`
+
+**Review note**
+
+Separated the Lorentzian superspace density and the Euclidean action in (2.1). Reordered the odd factors and integrated the fermion kinetic term by parts. Equations (2.2)–(2.4) distinguish the physical weight from the formal BV convention used for the graphs.
