@@ -555,3 +555,25 @@ Sphys = ∫ d4x [ 1 2 Kij (∇a ˙aϕi)(∇a ˙a ¯ϕj ) + Kij Fi ¯Fj − DAKj 
 **Review note**
 
 Separated the Lorentzian superspace density and the Euclidean action in (2.1). Reordered the odd factors and integrated the fermion kinetic term by parts. Equations (2.2)–(2.4) distinguish the physical weight from the formal BV convention used for the graphs.
+
+## pdf-c8a875d8cd96
+
+**Page 7 of 118** · 2027-01-02T11:49:55.495Z · Rectangle (71, 545, 387, 112) on 595 × 842 pt
+
+**Author comment**
+
+```text
+delete
+```
+
+**Selected text**
+
+```text
+or odd spinors, (∇a ˙aψia) ¯ψ ˙a j = − ¯ψj ˙a∇a ˙aψi a, ψiaλA a = λAaψi a. Integrate the derivative on ¯ψ by parts. By gauge invariance of K, ∇a ˙aKij = Kikj ∇a ˙aϕk + (∇a ˙a ¯ϕl)Kijl. The ∇ ¯ϕ terms cancel and the two ∇ϕ terms add. We discard the boundary term
+```
+
+**Reviewed PDF SHA-256** `e9592ed30a251d84e22b4213dd93e2daf06b6bf35e00ef8d6eeef38ff8c184af`
+
+**Review note**
+
+Removed the selected spinor identities and integration by parts discussion. The component action is unchanged.
